@@ -1,1 +1,11 @@
-Welcome to the dart wiki!
+# Dynamics and Articulated Robotics Toolbox
+
+# Getting Started
+* [[Git Setup]]
+* [[Installation]]
+
+# Contribute
+* [[Bugs|https://github.com/golems/rst/issues]]
+
+# Stay updated
+* Subscribe to our [[commit feed|https://github.com/golems/dart/commits/master.atom]]
