@@ -14,15 +14,13 @@ Use the Ubuntu APT tool to install the prerequisites.
 ### Using https on github
 1. To clone the dart repository `git clone https://<username>@github.com/golems/dart.git`. Use your github account password while performing push/pull operations.
 
-
 # Windows
+
 ## Downloads
 Download the appropriate versions of BOTH of these for your system:
 
 1. Git: [[http://code.google.com/p/msysgit/downloads/list]]
-
 2. Tortoise Git: [[http://code.google.com/p/tortoisegit/downloads/list]]
-
 
 ## Install
 1. Install mysgit with all the default settings.
