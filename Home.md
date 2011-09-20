@@ -1,4 +1,4 @@
-# Dynamic Animation and Robotics Toolbox
+# Dynamics Animation and Robotics Toolbox
 
 # Getting Started
 * [[Git Setup]]
