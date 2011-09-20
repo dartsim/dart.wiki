@@ -1,10 +1,10 @@
 # Linux
+
 ## Common Prerequisites
 Use the Ubuntu APT tool to install the prerequisites.
 
 1. `sudo apt-get install git-core`. 
 2. `sudo apt-get install libwxgtk2.8-dev libwxgtk2.8-dbg cmake cmake-curses-gui`.
-
 ## Install and Compiling
 
 ### Using ssh on github
