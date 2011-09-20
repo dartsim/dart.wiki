@@ -17,9 +17,9 @@ Use the Ubuntu APT tool to install the prerequisites.
 
 # Windows
 ## Downloads
-Download the appropriate versions of BOTH of these for your system:
-1. Git: [[http://code.google.com/p/msysgit/downloads/list]].
-2. Tortoise Git: [[http://code.google.com/p/tortoisegit/downloads/list]].
+Download the appropriate versions of BOTH of these for your system:.
+1. Git: [[http://code.google.com/p/msysgit/downloads/list]] .
+2. Tortoise Git: [[http://code.google.com/p/tortoisegit/downloads/list]] .
 
 ## Install
 1. Install mysgit with all the default settings.
