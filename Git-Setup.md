@@ -36,6 +36,6 @@ Download the appropriate versions of BOTH of these for your system:
 3. Enter 'https://**username**@github.com/golems/dart.git' in the first field.
 4. Press OK, it will ask for your password and then copy the directory.
 
-## Other Functions
+### Other Functions
 
 Now you have the versioned directory on your computer. You can right click on any of the files in it and do commits, as well as pushes and pulls form the repository.
