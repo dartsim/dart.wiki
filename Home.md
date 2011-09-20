@@ -1,3 +1,5 @@
+## Dynamic Animation and Robotics Toolkit
+
 ## Getting Started
 * [[Git Setup]]
 * [[Installation]]
