@@ -9,7 +9,7 @@ Use the Ubuntu APT tool to install the prerequisites.
 
 ### Using ssh on github
 1. You need to setup ssh keys before you clone the repo. A tutorial for Linux is given at http://help.github.com/linux-set-up-git/
-2. To clone the dart repository use `git clone git://github.com/golems/dart.git`. You should be able to push/pull now.
+2. To clone the dart repository use `git clone git@github.com:golems/dart.git`. You should be able to push/pull now.
 
 ### Using https on github
 1. To clone the dart repository `git clone https://<username>@github.com/golems/dart.git`. Use your github account password while performing push/pull operations.
