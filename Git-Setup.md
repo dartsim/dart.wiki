@@ -35,7 +35,7 @@ Download the appropriate versions of BOTH of these for your system:
 1. Right-click on the desktop or some folder.
 2. Choose "Git Clone...".
 3. Enter 'https://**username**@github.com/golems/dart.git' in the first field.
-4. Press OK.
+4. Press OK, it will ask for your password and then copy the directory.
 
 ## Other Functions
 
