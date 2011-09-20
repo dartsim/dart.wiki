@@ -8,4 +8,4 @@
 * [[Bugs|https://github.com/golems/rst/issues]]
 
 # Stay updated
-* Subscribe to our [[commit feed|https://github.com/golems/dart/commits/master.atom]]
+* Subscribe to our [[commit feed|https://github.com/golems/dart/commits/master.atom]] (This will work once we opensource this).
