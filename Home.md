@@ -1,11 +1,11 @@
-# Dynamic Animation and Robotics Toolkit
+## Dynamic Animation and Robotics Toolkit
 
-# Getting Started
+## Getting Started
 * [[Git Setup]]
 * [[Installation]]
 
-# Contribute
+## Contribute
 * [[Bugs|https://github.com/golems/dart/issues]]
 
-# Stay updated
+## Stay updated
 * Subscribe to our [[commit feed|https://github.com/golems/dart/commits/master.atom]] (This will work once we opensource this).
