@@ -51,59 +51,40 @@ Well, the big picture is:
 ## How to use it quick and dirty?
 
 1. Create a Skeleton object:
-
-   .. code-block:: cpp
-
       kinematics::Skeleton robot;
 
 2. Create a bunch of bodyNodes. For instance:
-
-   .. code-block:: cpp
-
       kinematics::BodyNode *node0 = robot.createBodyNode( "Node0" ) ;
       kinematics::BodyNode *node1 = robot.createBodyNode( "Node1" ) ;
 
 
 3. Create joints connecting two bodyNodes:
-
-   .. code-block:: cpp
-
       kinematics::Joint* joint0 = new kinematics::Joint( node0, node1, "joint0" )
 
 4. Add some transforms to the joints:
 
    a. If the transforms are fixed:
 
-      .. code-block:: cpp
-
-         kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
+      kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
          joint0->addTransform( trans, false );
 
    b. If the transform is variable (DOF):
-   
-      .. code-block:: cpp
 
-         kinematics::Transformation *trans = new kinematics::TrfmRotateEulerX(new kinematics::Dof(0));   
+      kinematics::Transformation *trans = new kinematics::TrfmRotateEulerX(new kinematics::Dof(0));   
          joints[0]->addTransform( trans, true );
          robot.addTransform( trans );
 
-      Notice two important things:
+   Notice two important things:
     
-      * When the transform is fixed we use **false** as second argument of *addTransform*
-      * When the transform is not fixe we use **true** as second argument of *addTransform*. This automatically adds the DOF to the joint.
-      * You have to manually ADD the Transform to the skeleton, at least as far as I know    
+   * When the transform is fixed we use **false** as second argument of *addTransform*
+   * When the transform is not fixe we use **true** as second argument of *addTransform*. This automatically adds the DOF to the joint.
+   * You have to manually ADD the Transform to the skeleton, at least as far as I know    
 
 5. Now, you have created the BodyNodes. Now you have to really ADD them to the robot (your skeleton):
-
-   .. code-block:: cpp
-
       robot.addNode( node0 );
       robot.addNode( node1 );
 
 6. Finally, initialize your skeleton, so all the Transforms are updated, etc
-
-   .. code-block:: cpp
-
       robot.initSkel();
    
 7. There is still some more explanation needed but this is the broad idea.
@@ -112,26 +93,23 @@ Well, the big picture is:
 ## Sample Code
 
 Copy paste the snippet below. It works, I have tested it. It is sort of a copy of old LWA3
+    /**
+     * @file Ex0.cpp
+     * @brief Dart for Dummies Tutorial (Linux only)
+     */
 
-.. code-block:: cpp
+    #include "kinematics/Skeleton.h" 
+    #include "kinematics/BodyNode.h"
+    #include "kinematics/Joint.h"
+    #include "kinematics/Dof.h"
+    #include "kinematics/TrfmRotateEuler.h"
+    #include "kinematics/TrfmTranslate.h"
+    #include <iostream>
+    #include <stdio.h>
+    #include <string>
 
-   /**
-    * @file Ex0.cpp
-    * @brief Dart for Dummies Tutorial (Linux only)
-    */
-
-   #include "kinematics/Skeleton.h" 
-   #include "kinematics/BodyNode.h"
-   #include "kinematics/Joint.h"
-   #include "kinematics/Dof.h"
-   #include "kinematics/TrfmRotateEuler.h"
-   #include "kinematics/TrfmTranslate.h"
-   #include <iostream>
-   #include <stdio.h>
-   #include <string>
-
-   using namespace std;
-   using namespace Eigen;
+    using namespace std;
+    using namespace Eigen;
 
    /**
     * @function main
