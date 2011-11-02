@@ -84,8 +84,8 @@ Well, the big picture is:
 
 5. Now, you have created the BodyNodes. Now you have to really ADD them to the robot (your skeleton):
 
-      robot.addNode( node0 );
-      robot.addNode( node1 );
+        robot.addNode( node0 );
+        robot.addNode( node1 );
 
 6. Finally, initialize your skeleton, so all the Transforms are updated, etc
 
