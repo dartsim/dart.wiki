@@ -26,8 +26,8 @@ Setting up DART in Linux
  
     * **Go to the third-party folder (we were in bin)**
 
-           cd ..
-           cd thirdparty
+         cd ..
+         cd thirdparty
 
     * **Install glog**:
       
