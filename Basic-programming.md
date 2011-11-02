@@ -66,13 +66,13 @@ Well, the big picture is:
    a. If the transforms are fixed:
 
       kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
-         joint0->addTransform( trans, false );
+      joint0->addTransform( trans, false );
 
    b. If the transform is variable (DOF):
 
       kinematics::Transformation *trans = new kinematics::TrfmRotateEulerX(new kinematics::Dof(0));   
-         joints[0]->addTransform( trans, true );
-         robot.addTransform( trans );
+      joints[0]->addTransform( trans, true );
+      robot.addTransform( trans );
 
    Notice two important things:
     
@@ -111,11 +111,8 @@ Copy paste the snippet below. It works, I have tested it. It is sort of a copy o
     using namespace std;
     using namespace Eigen;
 
-   /**
-    * @function main
-    */
-   int main( int argc, char* argv[] )
-   {
+    int main( int argc, char* argv[] )
+    {
       //-- Create a skeleton (mySkeleton)
       kinematics::Skeleton robot;
 
@@ -232,28 +229,25 @@ Copy paste the snippet below. It works, I have tested it. It is sort of a copy o
 
       return 0;  
 
-   } 
-
+    } 
 
 In case you want to see a CMake file for this, here is mine:
 
-.. code-block:: cmake
+    cmake_minimum_required( VERSION 2.8 )
 
-   cmake_minimum_required( VERSION 2.8 )
+    project( Ex0 )
+    include_directories( . 
+                         /home/ana/Software/dart/src
+                         /home/ana/Software/dart/thirdparty/eigen-3.0.1 )
 
-   project( Ex0 )
-   include_directories( . 
-                     /home/ana/Software/dart/src
-                     /home/ana/Software/dart/thirdparty/eigen-3.0.1 )
+    set (CMAKE_CXX_FLAGS "-L /home/ana/Software/dart/lib" )
 
-   set (CMAKE_CXX_FLAGS "-L /home/ana/Software/dart/lib" )
+    set ( DART_LIBS collision
+                    geometry
+                    kinematics
+ 	    	    utils )
 
-   set ( DART_LIBS collision
-                   geometry
-                   kinematics
-	   	   utils )
+    SET( SRC_FILES Ex0 )
 
-   SET( SRC_FILES Ex0 )
-
-   add_executable ( Ex0 ${SRC_FILES} ) 
-   target_link_libraries( Ex0 ${DART_LIBS} )
+    add_executable ( Ex0 ${SRC_FILES} ) 
+    target_link_libraries( Ex0 ${DART_LIBS} )
