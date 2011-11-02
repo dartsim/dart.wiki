@@ -1,4 +1,3 @@
-
 # DART Structure
 
 So, how is DART organized?
@@ -13,20 +12,14 @@ Well, the big picture is:
 * *Skeleton* is the structure of highest level in DART ( we use it to represent Robots and Objects )
 * Composed primarily of BodyNodes.
 
-BodyNode
-----------
-
-.. container:: enumeratevisibleitemswithsquare
+### BodyNode
 
    * *BodyNode* is more and less the equivalent of **LINK** in our old RST. 
    * A *BodyNode* connect to other *BodyNode* by using a *Joint*. Hence, it contains one *JointParent* and one or more *JointsChild*
    * Additionally, a *BodyNode* may contain a *Primitive* object, for rendering purposes
 
  
-Joint
-------
-
-.. container:: enumeratevisibleitemswithsquare
+### Joint
 
    * A Joint connects two *BodyNodes*. This connection can  be fixed or not.
    * A Joint is composed mainly of Transforms. If the Joint is fixed, these Transforms are fixed too. This is useful to indicate constant geometric relations 
@@ -38,10 +31,7 @@ Joint
      #. Exclusively variable transforms.
 
 
-Transforms
-------------
-
-.. container:: enumeratevisibleitemswithsquare
+### Transforms
 
    * Exactly the same as we all know. DART has various types, however, I will be using mainly:
   
@@ -53,16 +43,12 @@ Transforms
      #. *TrfmRotateEulerY* : Rotation with respect to Y axis
      #. *TrfmRotateEulerZ* : Rotation with respect to z axis
 
-Dof
------
-
-.. container:: enumeratevisibleitemswithsquare
+### Dof
 
    * Degrees of Freedom. This are actually the old Joints in RST. You set a value and they change the configuration of your robot.
 
 
-How to use it quick and dirty?
-================================
+## How to use it quick and dirty?
 
 #. Create a Skeleton object:
 
@@ -123,8 +109,8 @@ How to use it quick and dirty?
 #. There is still some more explanation needed but this is the broad idea.
 
 
-Sample Code
-============
+## Sample Code
+
 
 You can grab it from `here <http://www.prism.gatech.edu/~ahuaman3/docs/GripDocs/Dart-Basics/code/Ex0.cpp>`_ or copy paste the snippet below. It works, I have tested it. It is sort of a copy of old LWA3
 
