@@ -2,8 +2,6 @@
 
 Setting up DART in Linux
 *************************
-; sphinx-build -b html  . _build
-
 
    #. Grab the latest Dart release from `github <https://github.com/golems/dart>`_
 
