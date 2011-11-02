@@ -66,7 +66,7 @@ Setting up DART in Linux
            make 
 
     * **Install snopt**:
-      They are a bunch of fortran files, but do not be afraid, we will use gfortran. You can make your own Makefile (generating a library libsnopt.a)
+      They are a bunch of fortran files, but do not be afraid, we will use gfortran. You can make your own Makefile (generating a library libsnopt.a). Here is a template [Makefile](http://rip.golems.org/Makefile.snopt).
 
            cd snopt
            make
