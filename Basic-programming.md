@@ -1,23 +1,17 @@
-.. _DART-Structure:
 
-DART Structure
-***************
+# DART Structure
 
 So, how is DART organized?
 
 Well, the big picture is:
 
 
-Components
-===========
+## Components
 
-Skeleton
----------
+###Skeleton
 
-.. container:: enumeratevisibleitemswithsquare
-
-   * *Skeleton* is the structure of highest level in DART ( we use it to represent Robots and Objects )
-   * Composed primarily of BodyNodes.
+* *Skeleton* is the structure of highest level in DART ( we use it to represent Robots and Objects )
+* Composed primarily of BodyNodes.
 
 BodyNode
 ----------
