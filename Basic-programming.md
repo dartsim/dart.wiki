@@ -21,42 +21,42 @@ Well, the big picture is:
  
 ### Joint
 
-   * A Joint connects two *BodyNodes*. This connection can  be fixed or not.
-   * A Joint is composed mainly of Transforms. If the Joint is fixed, these Transforms are fixed too. This is useful to indicate constant geometric relations 
-   * If the Joint is not fixed, then it has to have some *Degree of Freedom*. The joint is still formed by Transforms (variables)
-   * So, summarizing, a joint can be formed by:
+* A Joint connects two *BodyNodes*. This connection can  be fixed or not.
+* A Joint is composed mainly of Transforms. If the Joint is fixed, these Transforms are fixed too. This is useful to indicate constant geometric relations 
+* If the Joint is not fixed, then it has to have some *Degree of Freedom*. The joint is still formed by Transforms (variables)
+* So, summarizing, a joint can be formed by:
 
-     #. Exclusively fixed transforms 
-     #. Some fixed transforms and some variable transforms (at least 1 DOF)
-     #. Exclusively variable transforms.
+  1. Exclusively fixed transforms 
+  2. Some fixed transforms and some variable transforms (at least 1 DOF)
+  3. Exclusively variable transforms.
 
 
 ### Transforms
 
-   * Exactly the same as we all know. DART has various types, however, I will be using mainly:
+* Exactly the same as we all know. DART has various types, however, I will be using mainly:
   
-     #. *TrfmTranslate* : Express a translation in three axis (x, y and z)
-     #. *TrfmTranslateX* : Translation only in x
-     #. *TrfmTranslateY* : Translation only in y
-     #. *TrfmTranslateZ* : Translation only in z
-     #. *TrfmRotateEulerX* : Rotation with respect to X axis
-     #. *TrfmRotateEulerY* : Rotation with respect to Y axis
-     #. *TrfmRotateEulerZ* : Rotation with respect to z axis
+  1. *TrfmTranslate* : Express a translation in three axis (x, y and z)
+  2. *TrfmTranslateX* : Translation only in x
+  3. *TrfmTranslateY* : Translation only in y
+  4. *TrfmTranslateZ* : Translation only in z
+  5. *TrfmRotateEulerX* : Rotation with respect to X axis
+  6. *TrfmRotateEulerY* : Rotation with respect to Y axis
+  7. *TrfmRotateEulerZ* : Rotation with respect to z axis
 
-### Dof
+## Dof
 
-   * Degrees of Freedom. This are actually the old Joints in RST. You set a value and they change the configuration of your robot.
+* Degrees of Freedom. This are actually the old Joints in RST. You set a value and they change the configuration of your robot.
 
 
 ## How to use it quick and dirty?
 
-#. Create a Skeleton object:
+1. Create a Skeleton object:
 
    .. code-block:: cpp
 
       kinematics::Skeleton robot;
 
-#. Create a bunch of bodyNodes. For instance:
+2. Create a bunch of bodyNodes. For instance:
 
    .. code-block:: cpp
 
@@ -64,13 +64,13 @@ Well, the big picture is:
       kinematics::BodyNode *node1 = robot.createBodyNode( "Node1" ) ;
 
 
-#. Create joints connecting two bodyNodes:
+3. Create joints connecting two bodyNodes:
 
    .. code-block:: cpp
 
       kinematics::Joint* joint0 = new kinematics::Joint( node0, node1, "joint0" )
 
-#. Add some transforms to the joints:
+4. Add some transforms to the joints:
 
    a. If the transforms are fixed:
 
@@ -93,26 +93,25 @@ Well, the big picture is:
       * When the transform is not fixe we use **true** as second argument of *addTransform*. This automatically adds the DOF to the joint.
       * You have to manually ADD the Transform to the skeleton, at least as far as I know    
 
-#. Now, you have created the BodyNodes. Now you have to really ADD them to the robot (your skeleton):
+5. Now, you have created the BodyNodes. Now you have to really ADD them to the robot (your skeleton):
 
    .. code-block:: cpp
 
       robot.addNode( node0 );
       robot.addNode( node1 );
 
-#. Finally, initialize your skeleton, so all the Transforms are updated, etc
+6. Finally, initialize your skeleton, so all the Transforms are updated, etc
 
    .. code-block:: cpp
 
       robot.initSkel();
    
-#. There is still some more explanation needed but this is the broad idea.
+7. There is still some more explanation needed but this is the broad idea.
 
 
 ## Sample Code
 
-
-You can grab it from `here <http://www.prism.gatech.edu/~ahuaman3/docs/GripDocs/Dart-Basics/code/Ex0.cpp>`_ or copy paste the snippet below. It works, I have tested it. It is sort of a copy of old LWA3
+Copy paste the snippet below. It works, I have tested it. It is sort of a copy of old LWA3
 
 .. code-block:: cpp
 
