@@ -1,7 +1,7 @@
 Setting up DART in Linux
 =========================
 
-1. Grab the latest Dart release from `github <https://github.com/golems/dart>`_
+1. Grab the latest Dart release from github (https://github.com/golems/dart)
 
         git clone git@github.com:golems/dart.git
 
@@ -73,7 +73,7 @@ Setting up DART in Linux
 
 5. We are done. Now if you execute make in dart/bin you should get no errors and see a nice screen like this one:
 
-   ![Final result]  (http://www.prism.gatech.edu/~ahuaman3/docs/GripDocs/_images/Dart_Install_Linux_built3.png)
+    ![Final result]  (http://www.prism.gatech.edu/~ahuaman3/docs/GripDocs/_images/Dart_Install_Linux_built3.png)
 
 
        
