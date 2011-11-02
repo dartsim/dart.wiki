@@ -65,14 +65,14 @@ Well, the big picture is:
 
    a. If the transforms are fixed:
 
-      kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
-      joint0->addTransform( trans, false );
+    kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
+    joint0->addTransform( trans, false );
 
    b. If the transform is variable (DOF):
 
-      kinematics::Transformation *trans = new kinematics::TrfmRotateEulerX(new kinematics::Dof(0));   
-      joints[0]->addTransform( trans, true );
-      robot.addTransform( trans );
+    kinematics::Transformation *trans = new kinematics::TrfmRotateEulerX(new kinematics::Dof(0));   
+    joints[0]->addTransform( trans, true );
+    robot.addTransform( trans );
 
    Notice two important things:
     
