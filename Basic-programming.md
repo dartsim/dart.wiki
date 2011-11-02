@@ -56,13 +56,12 @@ Well, the big picture is:
 
 2. Create a bunch of bodyNodes. For instance:
 
-      kinematics::BodyNode *node0 = robot.createBodyNode( "Node0" ) ;
-      kinematics::BodyNode *node1 = robot.createBodyNode( "Node1" ) ;
-
+        kinematics::BodyNode *node0 = robot.createBodyNode( "Node0" ) ;
+        kinematics::BodyNode *node1 = robot.createBodyNode( "Node1" ) ;
 
 3. Create joints connecting two bodyNodes:
 
-      kinematics::Joint* joint0 = new kinematics::Joint( node0, node1, "joint0" )
+        kinematics::Joint* joint0 = new kinematics::Joint( node0, node1, "joint0" )
 
 4. Add some transforms to the joints:
 
@@ -90,7 +89,7 @@ Well, the big picture is:
 
 6. Finally, initialize your skeleton, so all the Transforms are updated, etc
 
-      robot.initSkel();
+        robot.initSkel();
    
 7. There is still some more explanation needed but this is the broad idea.
 
