@@ -63,10 +63,10 @@ Well, the big picture is:
 
 4. Add some transforms to the joints:
 
-   * If the transforms are fixed:
+   a. If the transforms are fixed:
 
-    kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
-    joint0->addTransform( trans, false );
+         kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
+         joint0->addTransform( trans, false );
 
    b. If the transform is variable (DOF):
 
@@ -81,10 +81,12 @@ Well, the big picture is:
    * You have to manually ADD the Transform to the skeleton, at least as far as I know    
 
 5. Now, you have created the BodyNodes. Now you have to really ADD them to the robot (your skeleton):
-    robot.addNode( node0 );
+
+      robot.addNode( node0 );
       robot.addNode( node1 );
 
 6. Finally, initialize your skeleton, so all the Transforms are updated, etc
+
       robot.initSkel();
    
 7. There is still some more explanation needed but this is the broad idea.
