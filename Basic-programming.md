@@ -52,7 +52,7 @@ Well, the big picture is:
 
 1. Create a Skeleton object:
 
-      kinematics::Skeleton robot;
+        kinematics::Skeleton robot;
 
 2. Create a bunch of bodyNodes. For instance:
 
