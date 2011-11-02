@@ -3,6 +3,7 @@
 ## Getting Started
 * [[Git Setup]]
 * [[Installation]]
+* [[Basic Programming]]
 
 ## Contribute
 * [[Bugs|https://github.com/golems/dart/issues]]
