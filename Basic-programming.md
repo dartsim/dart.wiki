@@ -70,9 +70,9 @@ Well, the big picture is:
 
    b. If the transform is variable (DOF):
 
-    kinematics::Transformation *trans = new kinematics::TrfmRotateEulerX(new kinematics::Dof(0));   
-    joints[0]->addTransform( trans, true );
-    robot.addTransform( trans );
+         kinematics::Transformation *trans = new kinematics::TrfmRotateEulerX(new kinematics::Dof(0));   
+         joints[0]->addTransform( trans, true );
+         robot.addTransform( trans );
 
    Notice two important things:
     
