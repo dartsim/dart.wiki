@@ -51,14 +51,17 @@ Well, the big picture is:
 ## How to use it quick and dirty?
 
 1. Create a Skeleton object:
+
       kinematics::Skeleton robot;
 
 2. Create a bunch of bodyNodes. For instance:
+
       kinematics::BodyNode *node0 = robot.createBodyNode( "Node0" ) ;
       kinematics::BodyNode *node1 = robot.createBodyNode( "Node1" ) ;
 
 
 3. Create joints connecting two bodyNodes:
+
       kinematics::Joint* joint0 = new kinematics::Joint( node0, node1, "joint0" )
 
 4. Add some transforms to the joints:
