@@ -74,11 +74,11 @@ Well, the big picture is:
          joints[0]->addTransform( trans, true );
          robot.addTransform( trans );
 
-   Notice two important things:
+     Notice two important things:
     
-   * When the transform is fixed we use **false** as second argument of *addTransform*
-   * When the transform is not fixe we use **true** as second argument of *addTransform*. This automatically adds the DOF to the joint.
-   * You have to manually ADD the Transform to the skeleton, at least as far as I know    
+     * When the transform is fixed we use **false** as second argument of *addTransform*
+     * When the transform is not fixe we use **true** as second argument of *addTransform*. This automatically adds the DOF to the joint.
+     * You have to manually ADD the Transform to the skeleton, at least as far as I know    
 
 5. Now, you have created the BodyNodes. Now you have to really ADD them to the robot (your skeleton):
 
