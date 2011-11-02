@@ -65,8 +65,8 @@ Well, the big picture is:
 
    * If the transforms are fixed:
 
-         kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
-         joint0->addTransform( trans, false );
+    kinematics::Transformation *trans = new kinematics::TrfmTranslateX( new kinematics::Dof(L0), "null" );   
+    joint0->addTransform( trans, false );
 
    b. If the transform is variable (DOF):
 
