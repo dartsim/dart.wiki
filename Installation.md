@@ -1,29 +1,25 @@
-.. _Setting-DART-in-Linux:
 
 Setting up DART in Linux
-*************************
+=========================
 
-   #. Grab the latest Dart release from `github <https://github.com/golems/dart>`_
+1. Grab the latest Dart release from `github <https://github.com/golems/dart>`_
 
-      .. code-block:: bash
+        git clone git@github.com:golems/dart.git
 
-         git clone git@github.com:golems/dart.git
+2. Call CMake
 
-   #. Call CMake
+        cd dart
+        cd bin
+        cmake ..
 
-      .. code-block:: bash
-  
-         cd dart
-         cd bin
-         cmake ..
+3. Now proceed to execute the makefile generated. Since DART depends on a number of third-party libraries, the make process will give you errors, i.e.:
 
-   #. Now proceed to execute the makefile generated. Since DART depends on a number of third-party libraries, the make process will give you errors, i.e.:
+        make
 
-      .. code-block:: bash
+![Dart Install Make screen](http://www.prism.gatech.edu/~ahuaman3/docs/GripDocs/_images/Dart_Install_Linux_make.png)
 
-         make
 
-   #. Do not worry, from the messages we can see that we are missing to install some stuff, i.e. *glog*. All the third-party libraries come with Dart. You probably have some installed on your machine, some other will need to be installed from the Dart folder. Here what worked for me:
+4. Do not worry, from the messages we can see that we are missing to install some stuff, i.e. *glog*. All the third-party libraries come with Dart. You probably have some installed on your machine, some other will need to be installed from the Dart folder. Here what worked for me:
 
       .. DANGER::
         
@@ -31,15 +27,11 @@ Setting up DART in Linux
 
          I will avoid mentioning the "remember copying the library in thirdparty/lib", so be sure to do it. Check the output of make to check what libraries you have to install. PS.- The hell with headers, it looks like Dart read them from the src of the thirdparty folders, so only be sure to relocate the libraries.   
  
-       
-      .. container:: enumeratevisibleitemswithsquare
 
-         + **Go to the third-party folder (we were in bin)**
+    + **Go to the third-party folder (we were in bin)**
 
-           .. code-block:: bash
-
-              cd ..
-              cd thirdparty
+           cd ..
+           cd thirdparty
 
          + **Install glog**:
       
