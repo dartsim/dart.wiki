@@ -24,13 +24,12 @@ Setting up DART in Linux
 
     I will avoid mentioning the "remember copying the library in thirdparty/lib", so be sure to do it. Check the output of make to check what libraries you have to install. PS.- The hell with headers, it looks like Dart read them from the src of the thirdparty folders, so only be sure to relocate the libraries.   
  
-
     * **Go to the third-party folder (we were in bin)**
 
-         cd ..
-         cd thirdparty
+           cd ..
+           cd thirdparty
 
-    + **Install glog**:
+    * **Install glog**:
       
            cd glog-0.3.1
            ./configure --prefix="/home/ana/Research/Grip/dart/thirdparty/BUILD"
