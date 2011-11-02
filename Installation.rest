@@ -29,9 +29,9 @@ Setting up DART in Linux
 
    #. Do not worry, from the messages we can see that we are missing to install some stuff, i.e. *glog*. All the third-party libraries come with Dart. You probably have some installed on your machine, some other will need to be installed from the Dart folder. Here what worked for me:
 
-      .. note::
+.. note::
         
-         In the following steps we will be generating third-party libraries. Dart will look for them in the folder **thirdparty/lib**. Hence, you have to **copy** the libraries generated in each folder (.a, .so) and put them in **thirdparty/lib** respectively. It is preferable if you change the prefix in configure so you don't install the libraries in /usr/local, unless you want to do so.
+   In the following steps we will be generating third-party libraries. Dart will look for them in the folder **thirdparty/lib**. Hence, you have to **copy** the libraries generated in each folder (.a, .so) and put them in **thirdparty/lib** respectively. It is preferable if you change the prefix in configure so you don't install the libraries in /usr/local, unless you want to do so.
 
          I will avoid mentioning the "remember copying the library in thirdparty/lib", so be sure to do it. Check the output of make to check what libraries you have to install. PS.- The hell with headers, it looks like Dart read them from the src of the thirdparty folders, so only be sure to relocate the libraries.   
  
