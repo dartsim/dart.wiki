@@ -72,7 +72,8 @@ Setting up DART in Linux
            make
 
 5. We are done. Now if you execute make in dart/bin you should get no errors and see a nice screen like this one:
-   ![Final result](http://www.prism.gatech.edu/~ahuaman3/docs/GripDocs/_images/Dart_Install_Linux_built3.png)
+
+   ![Final result]  (http://www.prism.gatech.edu/~ahuaman3/docs/GripDocs/_images/Dart_Install_Linux_built3.png)
 
 
        
