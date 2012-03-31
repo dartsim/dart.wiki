@@ -26,50 +26,50 @@ Setting up DART in Linux
  
     * **Go to the third-party folder (we were in bin)**
 
-         cd ..
-         cd thirdparty
+        cd ..
+        cd thirdparty
 
     * **Install glog**:
       
-           cd glog-0.3.1
-           ./configure --prefix="/home/ana/Research/Grip/dart/thirdparty/BUILD"
-           make
-           make install
+        cd glog-0.3.1
+        ./configure --prefix="/home/ana/Research/Grip/dart/thirdparty/BUILD"
+        make
+        make install
 
     * **Install gflags**:
        For some reason, the usual *configure, make and make install* did not work for me, I got an error of "no target configure.ac to makefile.in" or something. My workaround was just download a fresh version of gflags (as today the newest is 1.6.0) and replace the old one. Then the usual steps
 
 
-           cd gflags-1.6
-           ./configure --prefix="/home/ana/Research/Grip/dart/thirdparty/BUILD"
-           make
-           make install
+        cd gflags-1.6
+        ./configure --prefix="/home/ana/Research/Grip/dart/thirdparty/BUILD"
+        make
+        make install
 
        **Note:** For some crazy reason you have to keep as the name of the folder *gflags-1.5*, so if you have made this step, be sure to put back the old name (gflags-1.5 instead of gflags-1.6), probably something must be changed in the CMakeLists.txt file but I am not in charge of that :). By now, do this dirty trick           
           
     * **Install ticpp**:
       For this guy we have to use premake. An executable of premake came shipped with Dart so don't worry.        
 
-           cd libticpp
-           premake4 gmake 
-           make config=debug
-           make config=release
+        cd libticpp
+        premake4 gmake 
+        make config=debug
+        make config=release
 
       Yes, build both build and release. And yes, do NOT write config=Release (As specified in the build_instructions.txt) but **config=release**, otherwise it will not generate the release version.
 
     * **Install gtest**:
 
-           cd gtest-1.6.0
-           mkdir MyBuild
-           cd MyBuild
-           cmake .
-           make 
+        cd gtest-1.6.0
+        mkdir MyBuild
+        cd MyBuild
+        cmake .
+        make 
 
     * **Install snopt**:
       They are a bunch of fortran files, but do not be afraid, we will use gfortran. You can make your own Makefile (generating a library libsnopt.a). Here is a template [Makefile](http://rip.golems.org/Makefile.snopt).
 
-           cd snopt
-           make
+        cd snopt
+        make
 
 5. We are done. Now if you execute make in dart/bin you should get no errors and see a nice screen like this one:
 
