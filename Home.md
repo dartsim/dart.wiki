@@ -2,8 +2,8 @@
 
 ## Getting Started
 * [[Git Setup]]
-* [[Installation]]
-* [[Basic Programming]]
+* Windows Installation | [[Linux Installation]]
+* [[Basic Programming]] - Outdated
 
 ## Contribute
 * [[Bugs|https://github.com/golems/dart/issues]]
