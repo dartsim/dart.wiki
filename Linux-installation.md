@@ -12,15 +12,13 @@ We borrow the Flann binary from the [PCL repositories](http://www.pointclouds.or
     sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
     sudo apt-get install libflann-dev
 
-### Pre-make configurations
-
-We use the [GRIP](https://github.com/golems/grip/wiki) frontend. So, we switch off old DART UI related code.
+### CMake configurations
 
     cd dart 
     cmake .
     ccmake .
 
-Set <code>DART_UI=OFF</code>. Press 'c' and 'g' to configure and generate the new Makefile.
+Press 'c' and 'g' to configure and generate the new Makefile.
 
 ### Make and Install
 
@@ -29,8 +27,8 @@ Make should compile all the required dependencies, the main source code and unit
     make
     sudo make install 
 
+You should now be able to run the sample applications included in the DART package
+
 Optionally, to get a more cleaner install do a checkinstall
 
     sudo checkinstall
-
-Now you should be done with DART. Go over to [GRIP](https://github.com/golems/grip/wiki) installation.
