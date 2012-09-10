@@ -8,6 +8,8 @@ DART requires OpenGL libraries, Boost and Flann libraries. It also requires othe
 
 We borrow the Boost and Flann binaries from the [PCL repositories]. Please install these two libraries. (http://www.pointclouds.org/downloads/windows.html).
 
+For visualization you will need Glut. This does not come with windows. You can download and install these binaries: (http://mike.golems.org/glutSetup.msi)
+
 You will also need CMake to create the build environment for your system. Download the latest binaries for CMake for your system here:
 (http://www.cmake.org/cmake/resources/software.html).
 
