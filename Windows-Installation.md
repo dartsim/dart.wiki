@@ -19,7 +19,7 @@ After installing the dependencies
 
 Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a directory where you want Visual Studio or your preferred compiler to place the project files. You should probably place it under the DART directory, so something like ([path...]/dart/VS2010) when your DART download is in ([path...]/dart/).
 
-Click "Configure" and choose your development environment.
+Click "Configure" and choose your development environment (Visual Studio x64).
 
 Click "Generate"
 
