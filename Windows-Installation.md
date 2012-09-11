@@ -1,6 +1,6 @@
 ### Supported Platforms
 
-1. Windows 7 64 bit (probably works on 32 bit as well)
+1. Windows 7 64 bit
 
 ### Pre-requisites 
 
