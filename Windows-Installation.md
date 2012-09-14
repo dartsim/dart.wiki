@@ -1,6 +1,6 @@
 ### Supported Platforms
 
-1. Windows 7 64 bit
+1. Windows 7 32/64 bit (Visual Studio 10)
 
 ### Pre-requisites 
 
@@ -8,7 +8,7 @@ DART requires OpenGL libraries, Boost and Flann libraries. It also requires othe
 
 We borrow the Boost and Flann binaries from the [PCL repositories]. Please install these two libraries. (http://www.pointclouds.org/downloads/windows.html).
 
-For visualization you will need Glut. This does not come with windows. You can download and install these binaries: (http://mike.golems.org/glutSetup.msi)
+For visualization you will need Glut. This does not come with windows. You can download and install these binaries: (http://mike.golems.org/WinGlut.msi)
 
 You will also need CMake to create the build environment for your system. Download the latest binaries for CMake for your system here:
 (http://www.cmake.org/cmake/resources/software.html).
@@ -19,7 +19,7 @@ After installing the dependencies
 
 Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a directory where you want Visual Studio or your preferred compiler to place the project files. You should probably place it under the DART directory, so something like ([path...]/dart/VS2010) when your DART download is in ([path...]/dart/).
 
-Click "Configure" and choose your development environment (Visual Studio x64).
+Click "Configure" and choose your development environment (Visual Studio 10).
 
 Click "Generate"
 
