@@ -25,4 +25,6 @@ Click "Generate"
 
 ### Make and Install
 
-The previous process should create a working environment. you can now go to the project directory, open the project or solution file and compile it. There are a number of sample applications that will help you get started using DART.
+The previous process should create a working environment. you can now go to the project directory, open the project or solution file and compile it. There are a number of sample applications that will help you get started using DART. 
+
+You can also "make install." In Visual Studio this is implemented by building the "INSTALL" project in the dart.sln solution. This will place the DART libraries and includes under C:/Golems/lib and C:/Golems/include/dart. Now you can create DART project files anywhere by including these directories as additional library and include directories.
