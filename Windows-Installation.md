@@ -6,7 +6,9 @@
 
 ##### Boost
 
-Install Boost 1.51 using the installer linked below. You can also install a different version, but then the PATH environment variable does not get set correctly by the Golems installer below.
+Install Boost 1.51 using the installer provided by boostpro linked below. The installer lets you choose which variants to install. Select at least "Visual C++ 10.0", "Multithreaded debug DLL" and Multithreaded DLL".
+
+You can also install a different boost version, but then the PATH environment variable does not get set correctly by the Golems installer below.
 
 http://boostpro.com/download/boost_1_51_setup.exe
 
