@@ -2,7 +2,7 @@
 
 1. Windows 7 32/64 bit (Visual Studio 10)
 
-### Pre-requisites 
+### Prerequisites 
 
 DART requires OpenGL libraries, Boost and Flann libraries. It also requires other dependencies (tinyxml2, gtest,...), but they are compiled as a part of the make process.
 
@@ -14,13 +14,15 @@ For visualization you will need Glut. This does not come with windows. You can d
 
 http://boostpro.com/download/boost_1_51_setup.exe
 
-##### Other prerequisites
+##### Other Prerequisites
 
 https://github.com/downloads/golems/dart/Golems.msi
 
+##### CMake
 
 You will also need CMake to create the build environment for your system. Download the latest binaries for CMake for your system here:
-(http://www.cmake.org/cmake/resources/software.html).
+
+http://www.cmake.org/cmake/resources/software.html
 
 ### Pre-make configurations
 
