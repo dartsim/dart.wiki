@@ -6,6 +6,8 @@
 
 ##### Boost
 
+Install Boost 1.51 using the installer linked below. You can also install a different version, but then the PATH environment variable does not get set correctly by the Golems installer below.
+
 http://boostpro.com/download/boost_1_51_setup.exe
 
 ##### Other Prerequisites
