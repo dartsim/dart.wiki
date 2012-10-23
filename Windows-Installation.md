@@ -14,6 +14,8 @@ http://boostpro.com/download/boost_1_51_setup.exe
 
 ##### Other Prerequisites
 
+The installer provided below installs GLUT and assimp and sets the PATH environment variable for boost.
+
 https://github.com/downloads/golems/dart/Golems.msi
 
 ##### CMake
@@ -21,6 +23,11 @@ https://github.com/downloads/golems/dart/Golems.msi
 You will also need CMake to create the build environment for your system. Download the latest binaries for CMake for your system here:
 
 http://www.cmake.org/cmake/resources/software.html
+
+##### DART
+
+https://github.com/golems/dart/zipball/master
+https://github.com/golems/dart/zipball/robotics
 
 ### Pre-make configurations
 
