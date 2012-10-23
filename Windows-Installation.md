@@ -4,12 +4,6 @@
 
 ### Prerequisites 
 
-DART requires OpenGL libraries, Boost and Flann libraries. It also requires other dependencies (tinyxml2, gtest,...), but they are compiled as a part of the make process.
-
-We borrow the Boost and Flann binaries from the [PCL repositories]. Please install these two libraries. (http://www.pointclouds.org/downloads/windows.html).
-
-For visualization you will need Glut. This does not come with windows. You can download and install these binaries: (http://mike.golems.org/WinGlut.msi)
-
 ##### Boost
 
 http://boostpro.com/download/boost_1_51_setup.exe
