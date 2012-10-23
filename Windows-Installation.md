@@ -10,6 +10,15 @@ We borrow the Boost and Flann binaries from the [PCL repositories]. Please insta
 
 For visualization you will need Glut. This does not come with windows. You can download and install these binaries: (http://mike.golems.org/WinGlut.msi)
 
+#### Boost
+
+http://boostpro.com/download/boost_1_51_setup.exe
+
+#### Other prerequisites
+
+https://github.com/downloads/golems/dart/Golems.msi
+
+
 You will also need CMake to create the build environment for your system. Download the latest binaries for CMake for your system here:
 (http://www.cmake.org/cmake/resources/software.html).
 
