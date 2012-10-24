@@ -40,4 +40,4 @@ Click "Generate"
 
 ### Make and Install
 
-The previous process should create Visual Studio project files. Open "[DART directory]\build\dart.sln". Right click on the "INSTALL" project and choose "Build". Do this for the "Debug" and "Release" configurations. This will build and install DART in C:\Golems.
+The previous process should create Visual Studio project files. Open "[DART directory]\build\dart.sln". Choose the "Release" configuration. Right click on the "INSTALL" project and choose "Build". This will build and install DART in C:\Golems.
