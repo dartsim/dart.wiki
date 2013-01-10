@@ -16,7 +16,7 @@ http://boostpro.com/download/boost_1_51_setup.exe
 
 The installer provided below installs GLUT and assimp and sets the PATH environment variable for boost.
 
-https://github.com/downloads/golems/dart/Golems.msi
+http://www.prism.gatech.edu/~tkunz3/DART-Prerequisites.msi
 
 ##### CMake
 
