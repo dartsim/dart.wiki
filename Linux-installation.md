@@ -13,6 +13,7 @@ To install OpenGL and Boost libraries:
 ### Install from Debian binaries
 
 For 32 bit,
+
     wget http://dart.golems.org/downloads/libccd-1.4.2.1-i386.deb
     wget http://dart.golems.org/downloads/libfcl-0.2.7-i386.deb
     wget http://dart.golems.org/downloads/flann-1.8.3-i386.deb
