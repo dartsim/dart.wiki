@@ -18,14 +18,14 @@ For 32 bit,
 
     wget http://dart.golems.org/downloads/libassimp3_3.0~dfsg-1_i386.deb
     wget http://dart.golems.org/downloads/libassimp-dev_3.0~dfsg-1_i386.deb
-    wget http://dart.golems.org/downloads/dart-2.0.0-i386.deb
+    wget http://dart.golems.org/downloads/dart-2.1.0-i386.deb
     sudo dpkg -i libassimp3_3.0~dfsg-1_i386.deb libassimp-dev_3.0~dfsg-1_i386.deb dart-2.0.0-i386.deb
 
 For 64 bit,
 
     wget http://dart.golems.org/downloads/libassimp3_3.0~dfsg-1_amd64.deb
     wget http://dart.golems.org/downloads/libassimp-dev_3.0~dfsg-1_amd64.deb
-    wget http://dart.golems.org/downloads/dart-2.0.0-amd64.deb
+    wget http://dart.golems.org/downloads/dart-2.1.1-amd64.deb
     sudo dpkg -i libassimp3_3.0~dfsg-1_amd64.deb libassimp-dev_3.0~dfsg-1_amd64.deb dart-2.0.0-amd64.deb
 
 ### Install from source using CMake
