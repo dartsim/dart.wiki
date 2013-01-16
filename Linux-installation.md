@@ -4,18 +4,18 @@
 
 ### Pre-requisites 
 
-DART requires OpenGL libraries, Boost and Flann libraries. It also requires other dependencies (tinyxml2, gflags, glogs, assimp), but they are compiled as a part of the make process.
+DART requires OpenGL libraries, Boost, Flann, ccd and FCL libraries. It also requires other dependencies (tinyxml2, gflags, glogs, assimp), but they are compiled as a part of the make process.
 
-We borrow the Flann binary from the [PCL repositories](http://www.pointclouds.org/downloads/linux.html).  
+To install OpenGL and Boost libraries:
 
     sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui
-    sudo add-apt-repository ppa:v-launchpad-jochen-sprickerhof-de/pcl
-    sudo apt-get install libflann-dev
 
 ### Install from Debian binaries
 
 For 32 bit,
-
+    wget http://dart.golems.org/downloads/libccd-1.4.2.1-i386.deb
+    wget http://dart.golems.org/downloads/libfcl-0.2.7-i386.deb
+    wget http://dart.golems.org/downloads/flann-1.8.3-i386.deb
     wget http://dart.golems.org/downloads/libassimp3_3.0~dfsg-1_i386.deb
     wget http://dart.golems.org/downloads/libassimp-dev_3.0~dfsg-1_i386.deb
     wget http://dart.golems.org/downloads/dart-2.1.0-i386.deb
