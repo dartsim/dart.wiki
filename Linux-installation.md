@@ -4,11 +4,11 @@
 
 ### Pre-requisites 
 
-DART requires OpenGL libraries, Boost, Flann, ccd and FCL libraries. It also requires other dependencies (tinyxml2, gflags, glogs, assimp), but they are compiled as a part of the make process.
+DART requires OpenGL libraries, assimp, Eigen3, Boost, Flann, ccd and FCL libraries. It also requires other dependencies (tinyxml2, gflags, glogs, assimp), but they are compiled as a part of the make process.
 
 To install OpenGL and Boost libraries:
 
-    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui
+    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev
 
 ### Install from Debian binaries
 
