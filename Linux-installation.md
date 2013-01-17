@@ -21,7 +21,7 @@ Then you can update apt-get and install
 
 Install all the pre-requisites using
 
-    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev
+    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev
 
 Install flann, libccd and flann from debian binaries on the [download](http://dart.golems.org/) page.
 
