@@ -2,49 +2,50 @@
 
 1. Debian Ubuntu 12.04 LTS 64 bit
 
-### Pre-requisites 
+### Introduction 
 
-DART requires OpenGL libraries, assimp, Eigen3, Boost, Flann, ccd and FCL libraries. It also requires other dependencies (tinyxml2, gflags, glogs, assimp), but they are compiled as a part of the make process.
+DART requires OpenGL libraries, assimp, Eigen3, Boost, Flann, ccd and FCL libraries. Debian installers for these can be accessed through our apt-repo or [download](http://dart.golems.org/) page. A sample repository contains example programs for using this simulator.
 
-To install OpenGL and Boost libraries:
+### Install from apt repo
 
-    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev
+We have an apt repo which can provide debian binaries for the amd64 architecture. Add the following repo to your apt source
 
-### Install from Debian binaries
+    deb http://dart.golems.org/apt golems-sim main
 
-For 32 bit,
+Then you can update apt-get and install 
+    
+    sudo apt-get update
+    sudo apt-get install grip
 
-    wget http://dart.golems.org/downloads/libccd-1.4.2.1-i386.deb
-    wget http://dart.golems.org/downloads/libfcl-0.2.7-i386.deb
-    wget http://dart.golems.org/downloads/flann-1.8.3-i386.deb
-    wget http://dart.golems.org/downloads/dart-2.1.0-i386.deb
-    sudo dpkg -i dart-2.1.0-i386.deb
+### Install from source
 
-For 64 bit,
+Install all the pre-requisites using
 
-    wget http://dart.golems.org/downloads/libccd-1.4.2.1-amd64.deb
-    wget http://dart.golems.org/downloads/libfcl-0.2.7-amd64.deb
-    wget http://dart.golems.org/downloads/flann-1.8.3-amd64.deb
-    wget http://dart.golems.org/downloads/dart-2.1.1-amd64.deb
-    sudo dpkg -i dart-2.1.1-amd64.deb
+    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev
 
-### Install from source using CMake
+Install flann, libccd and flann from debian binaries on the [download](http://dart.golems.org/) page.
 
-    cd dart 
+    wget http://dart.golems.org/downloads/libccd-<version,arch>.deb
+    wget http://dart.golems.org/downloads/libfcl-<version,arch>.deb
+    wget http://dart.golems.org/downloads/flann-<version,arch>.deb
+    wget http://dart.golems.org/downloads/dart-<version,arch>.deb
+    wget http://dart.golems.org/downloads/grip-<version,arch>.deb
+
+Use the file with the latest version and correct architecture for your system. To install this file use
+
+    sudo dpkg -i <filename>.deb
+
+### Download samples code
+
+The GRIP sample code is in a git repository. You can clone the repository using
+
+    git clone git://github.com/golems/grip-samples.git
+
+For trying the cubes examples,
+
+    cd grip-samples/cubesTab
     cmake .
-    ccmake .
-
-Press 'c' and 'g' to configure and generate the new Makefile.
-
-### Make and Install
-
-Make should compile all the required dependencies, the main source code and unit-tests. To use DART with other libraries, you have to install it in your system. 
-
     make
-    sudo make install 
+    ./cubesTab
 
-You should now be able to run the sample applications included in the DART package
-
-Optionally, to get a more cleaner install do a checkinstall
-
-    sudo checkinstall
+GRIP should work now. You can load the cubes scene by using File > Load. Use scenes/cubesWorld.urdf. Three cubes should show in the world. Go in the CubesTab Tab and "Add floor". Play the Play button.
