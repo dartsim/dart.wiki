@@ -2,7 +2,8 @@
 
 ## Getting Started
 * [[Git Setup]]
-* [[Windows Installation]] | [[Linux Installation]] | [[Mac Installation]]
+* [[Windows Installation]] | [[Linux Installation]] 
+* [[Mac Installation]] - Outdated
 * [[Basic Programming]] - Outdated
 
 ## Contribute
