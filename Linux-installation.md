@@ -23,7 +23,7 @@ Install all the pre-requisites using
 
     sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev
 
-Install flann, libccd and libfcl from debian binaries on the [download](http://dart.golems.org/) page.
+Install flann, libccd and libfcl from debian binaries on the [download](http://dart.golems.org/) page. For debian users you must compile the [debian branch of fcl](https://github.com/golems/fcl/tree/debian_gen) from source.
 
     wget http://dart.golems.org/downloads/libccd-<version,arch>.deb
     wget http://dart.golems.org/downloads/libfcl-<version,arch>.deb
