@@ -49,3 +49,11 @@ For trying the cubes examples,
     ./cubesTab
 
 GRIP should work now. You can load the cubes scene by using File > Load. Use scenes/cubesWorld.urdf. Three cubes should show in the world. Go in the CubesTab Tab and "Add floor". Play the Play button.
+
+### Profiling code on Linux
+
+To profile using `gprof` build with
+
+    cmake -DCMAKE_BUILD_TYPE=Profile .
+
+on `dart`, `grip` and the samples. On termination, the program will automatically generate a `gmon.out` file.
