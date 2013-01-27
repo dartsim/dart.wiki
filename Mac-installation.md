@@ -18,10 +18,10 @@ You will need basic packages like git and cmake
 
 The rest of the dependencies can be used with these scripts
 
-   brew install https://raw.github.com/golems/homebrew/master/Library/Formula/tinyxml.rb
-   brew install https://raw.github.com/golems/homebrew/master/Library/Formula/tinyxml2.rb
-   brew install https://raw.github.com/golems/homebrew/master/Library/Formula/libccd.rb
-   brew install https://raw.github.com/golems/homebrew/master/Library/Formula/fcl.rb
-   brew install https://raw.github.com/golems/homebrew/master/Library/Formula/gtest.rb
+    brew install https://raw.github.com/golems/homebrew/master/Library/Formula/tinyxml.rb
+    brew install https://raw.github.com/golems/homebrew/master/Library/Formula/tinyxml2.rb
+    brew install https://raw.github.com/golems/homebrew/master/Library/Formula/libccd.rb
+    brew install https://raw.github.com/golems/homebrew/master/Library/Formula/fcl.rb
+    brew install https://raw.github.com/golems/homebrew/master/Library/Formula/gtest.rb
 
 After this you should be able to clone the dart repository (branch: robotics) and compile it.
