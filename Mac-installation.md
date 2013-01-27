@@ -18,11 +18,11 @@ You will need basic packages like git and cmake
 
 The rest of the dependencies can be used with these scripts
 
-    brew install http://dart.golems.org/downloads/brew/tinyxml.rb
-    brew install http://dart.golems.org/downloads/brew/tinyxml2.rb
-    brew install http://dart.golems.org/downloads/brew/assimp3.rb
-    brew install http://dart.golems.org/downloads/brew/libccd.rb
-    brew install http://dart.golems.org/downloads/brew/fcl.rb
-    brew install http://dart.golems.org/downloads/brew/gtest.rb
+    brew install https://raw.github.com/golems/dart-brew/master/tinyxml.rb
+    brew install https://raw.github.com/golems/dart-brew/master/tinyxml2.rb
+    brew install https://raw.github.com/golems/dart-brew/master/assimp3.rb
+    brew install https://raw.github.com/golems/dart-brew/master/libccd.rb
+    brew install https://raw.github.com/golems/dart-brew/master/fcl.rb
+    brew install https://raw.github.com/golems/dart-brew/master/gtest.rb
 
 After this you should be able to clone the dart repository (branch: robotics) and compile it.
