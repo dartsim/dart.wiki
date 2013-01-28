@@ -25,4 +25,4 @@ The rest of the dependencies can be installed with these scripts
     brew install https://raw.github.com/golems/dart-brew/master/fcl.rb
     brew install https://raw.github.com/golems/dart-brew/master/gtest.rb
 
-After this you should be able to clone the dart repository (branch: robotics) and compile it.
+After this you should be able to clone the dart repository and compile it.
