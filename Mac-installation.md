@@ -1,6 +1,6 @@
 ### Supported Platforms
 
-Dart has been tested to run with Mountain Lion 10.8 with CLang 
+Dart has been tested to run with Mountain Lion 10.8 with Clang 
 
 ### Installation with Homebrew
 
