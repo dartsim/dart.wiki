@@ -22,7 +22,7 @@ You will need basic packages like git and cmake
     brew install boost
     brew install eigen
 
-*NOTE:* Mac OS X ships with a default version of git in `/usr/bin`; unless you change your $PATH variable to load `/usr/local/bin` before `/usr/bin`, `which git` will continue to use the system version of git.
+**NOTE:** Mac OS X ships with a default version of git in `/usr/bin`; unless you change your $PATH variable to load `/usr/local/bin` before `/usr/bin`, `which git` will continue to use the system version of git.
 
 The rest of the dependencies can be installed with these scripts
 
