@@ -26,7 +26,7 @@ http://www.cmake.org/cmake/resources/software.html
 
 ### DART Source
 
-https://github.com/golems/dart/zipball/robotics
+https://github.com/golems/dart/archive/master.zip
 
 ### Pre-make configurations
 
