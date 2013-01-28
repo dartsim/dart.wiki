@@ -4,7 +4,7 @@ Dart has been tested to run with Mountain Lion 10.8 with Clang
 
 ### Getting headers/developer tools
 
-Mac OS does not ship with system headers and compiler tools by default; the easiest way to get it all is by installing Xcode through the app store
+Mac OS does not ship with system headers and compiler tools by default; the easiest way to get it all is by installing Xcode through the app store.
 
 Xcode is Apple's full-fledged development environment for Mac/iPhone/iPad apps, but can also be used for developing in a number of standard languages (C, C++, Ruby, web languages, etc.), so it's a great IDE to have installed anyway.
 
@@ -21,6 +21,8 @@ You will need basic packages like git and cmake
     brew install flann
     brew install boost
     brew install eigen
+
+*NOTE:* Mac OS X ships with a default version of git in `/usr/bin`; unless you change your $PATH variable to load `/usr/local/bin` before `/usr/bin`, `which git` will continue to use the system version of git.
 
 The rest of the dependencies can be installed with these scripts
 
