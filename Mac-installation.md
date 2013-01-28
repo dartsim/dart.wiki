@@ -1,6 +1,12 @@
 ### Supported Platforms
 
-Dart has been tested to run with Mountain Lion 10.8 with Clang 
+Dart has been tested to run with Mountain Lion 10.8 with Clang
+
+### Getting headers/developer tools
+
+Mac OS does not ship with system headers and compiler tools by default; the easiest way to get it all is by installing Xcode through the app store
+
+Xcode is Apple's full-fledged development environment for Mac/iPhone/iPad apps, but can also be used for developing in a number of standard languages (C, C++, Ruby, web languages, etc.), so it's a great IDE to have installed anyway.
 
 ### Installation with Homebrew
 
