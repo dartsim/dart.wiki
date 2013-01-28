@@ -19,7 +19,7 @@ The installer provided below installs prerequisites for DART and sets the PATH e
 http://www.prism.gatech.edu/~tkunz3/DART-Prerequisites.msi
 
 The prerequisites installed by this installer are:
-- assimp
+- Assimp
 - libccd
 - Eigen
 - FCL
