@@ -14,9 +14,21 @@ http://boostpro.com/download/boost_1_51_setup.exe
 
 ##### Other Prerequisites
 
-The installer provided below installs GLUT and assimp and sets the PATH environment variable for boost.
+The installer provided below installs prerequisites for DART and sets the PATH environment variable for boost.
 
 http://www.prism.gatech.edu/~tkunz3/DART-Prerequisites.msi
+
+The prerequisites installed by this installer are:
+- assimp
+- libccd
+- Eigen
+- FCL
+- FLANN
+- GLUT
+- googletest
+- tinyxml
+- tinyxml2
+
 
 ##### CMake
 
