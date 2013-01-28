@@ -16,7 +16,7 @@ You will need basic packages like git and cmake
     brew install boost
     brew install eigen
 
-The rest of the dependencies can be used with these scripts
+The rest of the dependencies can be installed with these scripts
 
     brew install https://raw.github.com/golems/dart-brew/master/tinyxml.rb
     brew install https://raw.github.com/golems/dart-brew/master/tinyxml2.rb
