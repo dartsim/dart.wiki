@@ -15,25 +15,11 @@ We have an apt repo which can provide debian binaries for the amd64 architecture
 Then you can update apt-get and install 
     
     sudo apt-get update
-    sudo apt-get install grip
-
-### Install from source
+    sudo apt-get install flann libccd fcl
 
 Install all the pre-requisites using
 
-    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev
-
-Install flann, libccd and libfcl from debian binaries on the [download](http://dart.golems.org/) page. For debian users you must compile the [debian branch of fcl](https://github.com/golems/fcl/tree/debian_gen) from source.
-
-    wget http://dart.golems.org/downloads/libccd-<version,arch>.deb
-    wget http://dart.golems.org/downloads/libfcl-<version,arch>.deb
-    wget http://dart.golems.org/downloads/flann-<version,arch>.deb
-    wget http://dart.golems.org/downloads/dart-<version,arch>.deb
-    wget http://dart.golems.org/downloads/grip-<version,arch>.deb
-
-Use the file with the latest version and correct architecture for your system. To install this file use
-
-    sudo dpkg -i <filename>.deb
+    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev
 
 ### Download samples code
 
