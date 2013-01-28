@@ -15,7 +15,7 @@ We have an apt repo which can provide debian binaries for the amd64 architecture
 Then you can update apt-get and install 
     
     sudo apt-get update
-    sudo apt-get install flann libccd fcl
+    sudo apt-get install flann libccd libfcl
 
 Install all the pre-requisites using
 
