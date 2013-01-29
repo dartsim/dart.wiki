@@ -1,12 +1,14 @@
-### Supported Platforms
+## Supported Platforms
 
 1. Debian Ubuntu 12.04 LTS 64 bit
 
-### Introduction 
+## Introduction 
 
 DART requires OpenGL libraries, assimp, Eigen3, Boost, Flann, ccd and FCL libraries. Debian installers for these can be accessed through our apt-repo or [download](http://dart.golems.org/) page. A sample repository contains example programs for using this simulator.
 
-### Install from apt repo
+## Install
+
+### From apt repo
 
 We have an apt repo which can provide debian binaries for the amd64 architecture. Add the following repo to your apt source
 
@@ -21,7 +23,7 @@ Install all the pre-requisites using
 
     sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev
 
-### Install from source
+### From source
 
 Install prerequisites as above. Get the source code from git using
 
@@ -47,7 +49,7 @@ DART is now installed on your system Since it's installed as a deb instead of fr
 
     sudo apt-get remove dart
 
-### Download samples code
+## Download samples code
 
 The GRIP sample code is in a git repository. You can clone the repository using
 
@@ -62,7 +64,7 @@ For trying the cubes examples,
 
 GRIP should work now. You can load the cubes scene by using File > Load. Use scenes/cubesWorld.urdf. Three cubes should show in the world. Go in the CubesTab Tab and "Add floor". Play the Play button.
 
-### Profiling code on Linux
+## Profiling code on Linux
 
 To profile using `gprof` build with
 
