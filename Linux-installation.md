@@ -21,6 +21,32 @@ Install all the pre-requisites using
 
     sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev
 
+### Install from source
+
+Install prerequisites as above. Get the source code from git using
+
+    git clone git://github.com/golems/dart.git
+
+Set up a build directory so that cmake output doesn't get mixed in with source code:
+
+    cd dart
+    mkdir build
+    cd build
+
+Invoke cmake and then make the project
+
+    cmake ..
+    make
+
+You should now have a working DART library. It's time to install it. We'll use cpack to build a debian package out of the library, which will make it easier to uninstall old versions when it's time to update the library.
+
+    cpack -G DEB
+    sudo dpkg -i dart-<version>-<arch>.deb
+
+DART is now installed on your system Since it's installed as a deb instead of from a makefile, you can easily remove it using the package manager when it's time to upgrade:
+
+    sudo apt-get remove dart
+
 ### Download samples code
 
 The GRIP sample code is in a git repository. You can clone the repository using
