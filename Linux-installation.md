@@ -49,6 +49,8 @@ DART is now installed on your system Since it's installed as a deb instead of fr
 
     sudo apt-get remove dart
 
+The same process (git clone, mkdir build, cmake, make, cpack, dpkg) will work for installing GRIP.
+
 ## Download samples code
 
 The GRIP sample code is in a git repository. You can clone the repository using
