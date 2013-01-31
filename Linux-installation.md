@@ -25,6 +25,10 @@ Install all the pre-requisites using
 
     sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev
 
+And finally install dart and grip using
+
+    sudo apt-get install dart grip
+
 ### From source
 
 Install prerequisites as above. Get the source code from git using
