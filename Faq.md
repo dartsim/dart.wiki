@@ -13,7 +13,7 @@ This will happen in Linux if you are using a libfcl debian is compiled on a diff
 
 1. I get flann errors while compiling Dart.
 
-You are mostly using an old version of flann that came with homebrew. Uninstall flann, update brew list and install flann again. Clear your brew cache before you install flann again. Make sure you install flann >= 1.8
+You are mostly using an old version of flann that came with homebrew. Uninstall flann, update brew list and install flann again. Clear your brew cache before you install flann again. Make sure you install flann >= 1.8.
 
     brew uninstall flann
     brew update
