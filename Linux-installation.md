@@ -4,7 +4,7 @@
 
 ## Introduction 
 
-DART requires OpenGL libraries, assimp, Eigen3, Boost, Flann, ccd and FCL libraries. Debian installers for these can be accessed through our apt-repo or [download](http://dart.golems.org/) page. A sample repository contains example programs for using this simulator.
+DART requires OpenGL libraries, assimp (>=3.0), eigen3, boost (>=1.49), flann (>=1.8), ccd and fcl (compiled with boost 1.49+) libraries. Debian installers for these can be accessed through our apt-repo or [download](http://dart.golems.org/) page. A sample repository contains example programs for using this simulator.
 
 If you have any issues refer the [[FAQ]] section.
 
