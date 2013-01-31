@@ -10,6 +10,10 @@ If you have any issues refer the [[FAQ]] section.
 
 ## Install
 
+No matter if you install with apt or from source you'll need some external libraries
+
+    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev
+
 ### From apt repo
 
 We have an apt repo which can provide debian binaries for the amd64 architecture. Add the following repo to your apt source
@@ -20,10 +24,6 @@ Then you can update apt-get and install
     
     sudo apt-get update
     sudo apt-get install flann libccd libfcl
-
-Install all the pre-requisites using
-
-    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev
 
 And finally install dart using
 
