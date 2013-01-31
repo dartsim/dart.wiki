@@ -25,9 +25,9 @@ Install all the pre-requisites using
 
     sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev
 
-And finally install dart and grip using
+And finally install dart using
 
-    sudo apt-get install dart grip
+    sudo apt-get install dart 
 
 ### From source
 
@@ -51,26 +51,9 @@ You should now have a working DART library. It's time to install it. We'll use c
     cpack -G DEB
     sudo dpkg -i dart-<version>-<arch>.deb
 
-DART is now installed on your system Since it's installed as a deb instead of from a makefile, you can easily remove it using the package manager when it's time to upgrade:
+DART is now installed on your system Since it's installed as a deb instead of from a makefile, you can easily remove it using the package manager.
 
     sudo apt-get remove dart
-
-The same process (git clone, mkdir build, cmake, make, cpack, dpkg) will work for installing GRIP.
-
-## Download samples code
-
-The GRIP sample code is in a git repository. You can clone the repository using
-
-    git clone git://github.com/golems/grip-samples.git
-
-For trying the cubes examples,
-
-    cd grip-samples/cubesTab
-    cmake .
-    make
-    ./cubesTab
-
-GRIP should work now. You can load the cubes scene by using File > Load. Use scenes/cubesWorld.urdf. Three cubes should show in the world. Go in the CubesTab Tab and "Add floor". Play the Play button.
 
 ## Profiling code on Linux
 
@@ -78,4 +61,4 @@ To profile using `gprof` build with
 
     cmake -DCMAKE_BUILD_TYPE=Profile .
 
-on `dart`, `grip` and the samples. On termination, the program will automatically generate a `gmon.out` file.
+On termination, the program will automatically generate a `gmon.out` file.
