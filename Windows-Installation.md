@@ -1,6 +1,6 @@
 ### Supported Platforms
 
-1. Windows 7 32/64 bit (Visual Studio 10 32 bit)
+1. Windows 7 32/64 bit (Visual Studio 2010 32 bit)
 
 ### Prerequisites 
 
