@@ -29,16 +29,23 @@ The prerequisites installed by this installer are:
 - tinyxml
 - tinyxml2
 
-
 ##### CMake
 
 You will also need CMake to create the build environment for your system. Download the latest binaries for CMake for your system here:
 
 http://www.cmake.org/cmake/resources/software.html
 
+##### TortoiseGit (optional)
+
+To download the source code using GIT we recommend using TortoiseGit.
+
+http://code.google.com/p/tortoisegit/wiki/Download
+
 ### DART Source
 
-https://github.com/golems/dart/archive/master.zip
+If you have a GIT client installed, clone the DART repository from https://github.com/golems/dart.git
+
+Otherwise, you can download the sources as a zip file: https://github.com/golems/dart/archive/master.zip
 
 ### Pre-make configurations
 
