@@ -44,7 +44,7 @@ https://github.com/golems/dart/archive/master.zip
 
 After installing the dependencies
 
-Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a directory where you want Visual Studio or your preferred compiler to place the project files. You should probably place it under the DART directory, e. g. "[DART directory]\build"
+Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a directory where you want the project files to be places. You should probably place it under the DART directory, e. g. "[DART directory]\build"
 
 Click "Configure" and choose your development environment (Visual Studio 10).
 
@@ -52,4 +52,4 @@ Click "Generate"
 
 ### Make and Install
 
-The previous process should create Visual Studio project files. Open "[DART directory]\build\dart.sln". Choose the "Release" configuration. Right click on the "INSTALL" project and choose "Build". This will build and install DART in C:\Golems.
+The previous process should create Visual Studio project files. Open "[DART directory]\build\dart.sln". Choose the "Release" configuration. Right click on the "INSTALL" project and choose "Build". This will build and install DART in C:\Golems. Do the same for the "Debug" configuration.
