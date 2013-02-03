@@ -49,9 +49,7 @@ Otherwise, you can download the sources as a zip file: https://github.com/golems
 
 ### Pre-make configurations
 
-After installing the dependencies
-
-Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a directory where you want the project files to be places. You should probably place it under the DART directory, e. g. "[DART directory]\build"
+Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a directory where you want the Visual Studio project files to be placed. You should probably place it under the DART directory, e. g. "[DART directory]\build"
 
 Click "Configure" and choose your development environment (Visual Studio 10).
 
