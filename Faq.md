@@ -2,7 +2,7 @@
 
 1. I get Boost errors in FCL while compiling Dart.
 
-This will happen in Linux if you are using a libfcl debian is compiled on a different system or architecture than the one you are trying to use it on. To fix it download fcl from source and install it manually.
+This will happen in Linux if you are using a libfcl debian is compiled on a different system or architecture than the one you are trying to use it on. The libfcl debian we provide through our apt repo is compiled on Ubuntu 12.04 with Boost 1.49. To fix it download fcl from source and install it manually.
 
     git clone git@github.com:golems/fcl.git
     git checkout debian_gen
