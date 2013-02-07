@@ -22,9 +22,13 @@ Now you can install dart!
 
     brew install dartsim
 
-### Manual installation with Homebrew
+Or if you you want the latest from the master branch
 
-You can manually install dependencies for control over the versions.
+    brew install --HEAD dartsim
+
+## Manual installation with Homebrew
+
+If you really want to, you can manually install dependencies. You really won't gain anything unless you need to use specific version of dependencies.
 
     brew install git
     brew install cmake
