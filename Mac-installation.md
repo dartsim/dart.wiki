@@ -8,7 +8,9 @@ Mac OS does not ship with system headers and compiler tools by default; the easi
 
 Xcode is Apple's full-fledged development environment for Mac/iPhone/iPad apps, but can also be used for developing in a number of standard languages (C, C++, Ruby, web languages, etc.), so it's a great IDE to have installed anyway.
 
-### Installation with Homebrew
+## Installation
+
+### The *best* way (with Homebrew stable)
 
 Install homebrew (http://mxcl.github.com/homebrew/) using 
 
@@ -26,7 +28,7 @@ Or if you you want the latest from the master branch
 
     brew install --HEAD dartsim
 
-## Manual installation with Homebrew
+### Manual installation with Homebrew
 
 If you really want to, you can manually install dependencies. You really won't gain anything unless you need to use specific version of dependencies.
 
