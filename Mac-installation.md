@@ -14,7 +14,17 @@ Install homebrew (http://mxcl.github.com/homebrew/) using
 
     ruby -e "$(curl -fsSkL raw.github.com/mxcl/homebrew/go)"
 
-You will need basic packages like git and cmake
+Add the golems/homebrew-dart repo as a tap so the formulae will be found
+
+    brew tap golems/dart
+
+Now you can install dart!
+
+    brew install dartsim
+
+### Manual installation with Homebrew
+
+You can manually install dependencies for control over the versions.
 
     brew install git
     brew install cmake
@@ -26,16 +36,16 @@ You will need basic packages like git and cmake
 
 The rest of the dependencies can be installed with these scripts
 
-    brew install https://raw.github.com/golems/dart-brew/master/tinyxml.rb
-    brew install https://raw.github.com/golems/dart-brew/master/tinyxml2.rb
-    brew install https://raw.github.com/golems/dart-brew/master/assimp3.rb
-    brew install https://raw.github.com/golems/dart-brew/master/libccd.rb
-    brew install https://raw.github.com/golems/dart-brew/master/fcl.rb
-    brew install https://raw.github.com/golems/dart-brew/master/gtest.rb
+    brew install https://raw.github.com/golems/homebrew-dart/master/tinyxml.rb
+    brew install https://raw.github.com/golems/homebrew-dart/master/tinyxml2.rb
+    brew install https://raw.github.com/golems/homebrew-dart/master/assimp3.rb
+    brew install https://raw.github.com/golems/homebrew-dart/master/libccd.rb
+    brew install https://raw.github.com/golems/homebrew-dart/master/fcl.rb
+    brew install https://raw.github.com/golems/homebrew-dart/master/gtest.rb
 
 After this you should be able to clone the DART repository and compile it. If you don't need to work on DART development, you can install the latest stable version of DART through brew as well (preferred):
 
     # Install latest stable
-    brew install https://raw.github.com/golems/dart-brew/master/dartsim.rb
+    brew install https://raw.github.com/golems/homebrew-dart/master/dartsim.rb
     # Install from HEAD (latest on github master branch)
-    brew install --HEAD https://raw.github.com/golems/dart-brew/master/dartsim.rb
+    brew install --HEAD https://raw.github.com/golems/homebrew-dart/master/dartsim.rb
