@@ -33,7 +33,7 @@ The rest of the dependencies can be installed with these scripts
     brew install https://raw.github.com/golems/dart-brew/master/fcl.rb
     brew install https://raw.github.com/golems/dart-brew/master/gtest.rb
 
-After this you should be able to clone the dart repository and compile it. If you don't need to work on development, you can install the latest stable version of dart through brew as well (preferred):
+After this you should be able to clone the DART repository and compile it. If you don't need to work on DART development, you can install the latest stable version of DART through brew as well (preferred):
 
     # Install latest stable
     brew install https://raw.github.com/golems/dart-brew/master/dartsim.rb
