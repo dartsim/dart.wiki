@@ -43,9 +43,13 @@ http://code.google.com/p/tortoisegit/wiki/Download
 
 ### DART Source
 
-If you have a GIT client installed, clone the DART repository from https://github.com/golems/dart.git
+##### Using GIT
 
-Otherwise, you can download the sources as a zip file: https://github.com/golems/dart/archive/master.zip
+If you have a GIT client installed, clone the DART repository from https://github.com/golems/dart.git. Checkout the tagged version with the highest version number (currently v2.3). To do that, choose "Switch/Checkout..." from the TortoiseGit context menu. In the window that appears select the "Tags" option and choose the highest version number from the drop-down menu.
+
+##### Download as zip file
+
+Go to https://github.com/golems/dart/tags and download the source code for the highest version number. Unpack it.
 
 ### Generate Project Files
 
