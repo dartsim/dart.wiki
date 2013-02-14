@@ -1,61 +1,73 @@
 ## Supported Platforms
 
-1. Debian Ubuntu 12.04 LTS 64 bit
+We support Ubuntu 12.04 and 12.10 64 bit. At the same time we have a CI system that builds Dart on a 32 bit machine regularly. It says currently Dart is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status. 
 
 ## Introduction 
 
-DART requires OpenGL libraries, assimp (>=3.0), eigen3, boost (>=1.49), flann (>=1.8), ccd (>=1.4) and fcl (>= 0.2.7, compiled with boost 1.49+) libraries. Debian installers for these can be accessed through our apt-repo or [download](http://dart.golems.org/) page. A sample repository contains example programs for using this simulator.
+DART requires the following dependencies:
 
-If you have any issues refer the [[FAQ]] section.
+* OpenGL libraries
+* libassimp3, libassimp-dev (>=3.0)
+* libeigen3-dev
+* libboost-all-dev (>=1.49)
+* flann (>=1.8)
+* libccd (>=1.4) 
+* libfcl (>= 0.2.7, compiled with boost 1.49+) libraries
 
-## Install
+If you have any issues during installation refer the [[FAQ]] section.
 
-No matter if you install with apt or from source you'll need some external libraries
-
-    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev
-
-### From apt repo
-
-We have an apt repo which can provide debian binaries for the amd64 architecture. Add the following repo to your apt source
+We have an apt repo which can provide debian binaries for the i386 and amd64 architecture. Add the following repo to your apt source
 
     deb http://dart.golems.org/apt golems-sim main
 
-Then you can update apt-get and install 
-    
-    sudo apt-get update
+## Install Dependencies
+
+The base dependencies are provided by Canonical repositories that Ubuntu comes with. 
+
+    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev 
+
+### From apt-repo
+
+There are some dependencies (flann, libccd and libfcl) that we provide from our repository.
+
     sudo apt-get install flann libccd libfcl
-
-And finally install dart using
-
-    sudo apt-get install dart 
 
 ### From source
 
-Install prerequisites as above. Get the source code from git using
+If you have any problems with installing dependencies from the repositories, install them from source. We provide source installation for libtinyxml-dev, libtinyxml2-dev, assimp, flann, libccd and libfcl. These instructions are to install all of these from source, but you can choose to install only the ones you choose to.
+
+    git clone git://github.com/golems/tinyxml2.git
+    git clone git://github.com/golems/assimp.git
+    git clone git://github.com/golems/flann.git
+    git clone git://github.com/golems/libccd.git
+    git clone git://github.com/golems/fcl.git
+    cd tinyxml2; cmake .; make && sudo make install; cd ..
+    cd assimp; cmake .; make && sudo make install ; cd ..
+    cd flann; cmake .; make && sudo make install ; cd ..
+    cd libccd; cmake .; make && sudo make install ; cd ..
+    cd fcl; cmake .; make && sudo make install ; cd ..
+
+## Install Dart
+
+### From apt-get
+
+    sudo apt-get install dart
+
+### From source
 
     git clone git://github.com/golems/dart.git
-
-Set up a build directory so that cmake output doesn't get mixed in with source code:
-
     cd dart
-    mkdir build
-    cd build
-
-Invoke cmake and then make the project
-
-    cmake ..
-    make
-
-You should now have a working DART library. It's time to install it. We'll use cpack to build a debian package out of the library, which will make it easier to uninstall old versions when it's time to update the library.
-
+    cmake . && make
     cpack -G DEB
-    sudo dpkg -i dart-<version>-<arch>.deb
+    sudo dpkg -i *.deb
 
-DART is now installed on your system Since it's installed as a deb instead of from a makefile, you can easily remove it using the package manager.
+To uninstall Dart,
 
     sudo apt-get remove dart
 
-## Profiling code on Linux
+## Extras
+
+### Profiling code on Linux
 
 To profile using `gprof` build with
 
