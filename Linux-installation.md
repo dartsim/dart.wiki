@@ -47,17 +47,27 @@ If you have any problems with installing dependencies from the repositories, ins
     cd libccd; cmake .; make && sudo make install ; cd ..
     cd fcl; cmake .; make && sudo make install ; cd ..
 
-## Install Dart
+## Install Dart 
 
-### From apt-get
+### From apt repo
 
     sudo apt-get install dart
 
 ### From source
 
+To compile dart
+
     git clone git://github.com/golems/dart.git
     cd dart
     cmake . && make
+
+To install/uninstall dart in your system 
+
+    sudo make install
+    sudo make uninstall
+
+But we advise you to use `cpack`
+
     cpack -G DEB
     sudo dpkg -i *.deb
 
