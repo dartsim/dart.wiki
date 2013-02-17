@@ -24,7 +24,8 @@ We have an apt repo which can provide debian binaries for the i386 and amd64 arc
 
 The base dependencies are provided by Canonical repositories that Ubuntu comes with. 
 
-    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev libtinyxml-dev libtinyxml2-dev 
+    sudo apt-get install freeglut3 freeglut3-dev libglu1-mesa-dev libboost-all-dev cmake cmake-curses-gui libeigen3-dev libassimp3 libassimp-dev libxmu-dev libxi-dev libwxgtk2.8-dev libgtest-dev
+    sudo apt-get install libtinyxml2-dev || sudo apt-get install libtinyxml-dev 
 
 ### From apt-repo
 
