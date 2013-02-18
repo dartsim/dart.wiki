@@ -18,7 +18,7 @@ If you have any issues during installation refer the [[FAQ]] section.
 
 We have an apt repo which can provide debian binaries for the i386 and amd64 architecture. Add the golems apt repository to your apt source by running the following command in a terminal:
 
-    sudo -c sh 'echo "deb http://dart.golems.org/apt golems-sim main" > /etc/apt/sources.list.d/golems.list'
+    sudo sh -c 'echo "deb http://dart.golems.org/apt golems-sim main" > /etc/apt/sources.list.d/golems.list'
 
 ## Install Dependencies
 
