@@ -16,9 +16,9 @@ DART requires the following dependencies:
 
 If you have any issues during installation refer the [[FAQ]] section.
 
-We have an apt repo which can provide debian binaries for the i386 and amd64 architecture. Add the following repo to your apt source
+We have an apt repo which can provide debian binaries for the i386 and amd64 architecture. Add the golems apt repository to your apt source by running the following command in a terminal:
 
-    deb http://dart.golems.org/apt golems-sim main
+    sudo -c sh 'echo "deb http://dart.golems.org/apt golems-sim main" > /etc/apt/sources.list.d/golems.list'
 
 ## Install Dependencies
 
