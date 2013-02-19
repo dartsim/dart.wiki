@@ -44,7 +44,7 @@ If you have any problems with installing dependencies from the repositories, ins
     git clone git://github.com/golems/fcl.git
     cd tinyxml2; cmake .; make && sudo make install; cd ..
     cd assimp; cmake .; make && sudo make install ; cd ..
-    cd flann; cmake .; make && sudo make install ; cd ..
+    cd flann; cmake . -DLATEX_OUTPUT_PATH="./latex_output" ; make && sudo make install ; cd ..
     cd libccd; cmake .; make && sudo make install ; cd ..
     cd fcl; cmake .; make && sudo make install ; cd ..
 
