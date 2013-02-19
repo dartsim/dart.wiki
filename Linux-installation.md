@@ -12,7 +12,7 @@ DART requires the following dependencies:
 * libboost-all-dev (>=1.49)
 * flann (>=1.8)
 * libccd (>=1.4) 
-* libfcl (>= 0.2.7, compiled with boost 1.49+) libraries
+* libfcl (>= 0.2.7, compiled with boost 1.48 in precise and 1.50 in quantal) libraries
 
 If you have any issues during installation refer the [[FAQ]] section.
 
