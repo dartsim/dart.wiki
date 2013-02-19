@@ -35,7 +35,7 @@ There are some dependencies (flann, libccd and libfcl) that we provide from our 
 
 ### From source
 
-If you have any problems with installing dependencies from the repositories, install them from source. We provide source installation for libtinyxml-dev, libtinyxml2-dev, assimp, flann, libccd and libfcl. These instructions are to install all of these from source, but you can choose to install only the ones you choose to.
+If you have any problems with installing dependencies from the repositories, install them from source. We provide source installation for libtinyxml-dev, libtinyxml2-dev, assimp, flann, libccd and libfcl. These instructions are to install all of these from source, but you can choose to install only the ones you choose to. Optionally, you can install the "checkinstall" tool and replace each "sudo make install" with a "sudo checkinstall"; although the checkinstall tool requires human interaction, it will ensure that the package manager can be used to easily update or remove the libraries in the future.
 
     git clone git://github.com/golems/tinyxml2.git
     git clone git://github.com/golems/assimp.git
