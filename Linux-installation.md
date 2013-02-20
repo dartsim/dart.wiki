@@ -1,6 +1,6 @@
 ## Supported Platforms
 
-We support Ubuntu 12.04 and 12.10 64 bit. At the same time we have a CI system that builds Dart on a 32 bit machine regularly. It says currently Dart is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status. 
+We support Ubuntu 32 and 64 bit 12.04 and 12.10 systems. At the same time we have a CI system that builds Dart on a 32 bit machine regularly. It says currently Dart is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status. 
 
 ## Introduction 
 
@@ -12,21 +12,19 @@ DART requires the following dependencies:
 * libboost-all-dev (>=1.49)
 * flann (>=1.8)
 * libccd (>=1.4) 
-* libfcl (>= 0.2.7, compiled with boost 1.48 in precise and 1.50 in quantal) libraries
+* libfcl (>= 0.2.7, compiled with boost 1.46 in precise and 1.49 in quantal) libraries
 
 If you have any issues during installation refer the [[FAQ]] section.
 
 ## Setup your sources.list 
 
-We are changing the location of the sources. We will finalize it on Feb 20. Even then these lists should work.
-
 ### Ubuntu 12.04 
 
-    sudo sh -c 'echo "deb http://dart.golems.org/aptnew precise main" > /etc/apt/sources.list.d/golems.list'
+    sudo sh -c 'echo "deb http://dart.golems.org/apt precise main" > /etc/apt/sources.list.d/golems.list'
 
 ### Ubuntu 12.10
 
-    sudo sh -c 'echo "deb http://dart.golems.org/aptnew quantal main" > /etc/apt/sources.list.d/golems.list'
+    sudo sh -c 'echo "deb http://dart.golems.org/apt quantal main" > /etc/apt/sources.list.d/golems.list'
 
 
 ## Installation
