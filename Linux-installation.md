@@ -22,11 +22,11 @@ This approach is much faster, easier, and cleaner. It allows you to uninstall DA
 
 ### Set up apt sources
 
-* Ubuntu 12.04 (Precise Pangolin)
+#### Ubuntu 12.04 (Precise Pangolin)
 
     sudo sh -c 'echo "deb http://dart.golems.org/apt precise main" > /etc/apt/sources.list.d/golems.list'
 
-*  Ubuntu 12.10 (Quantal Quetzal)
+#### Ubuntu 12.10 (Quantal Quetzal)
 
     sudo sh -c 'echo "deb http://dart.golems.org/apt quantal main" > /etc/apt/sources.list.d/golems.list'
 
