@@ -37,9 +37,9 @@ Update the cache and the install dart. This will pull in all of the dependencies
     sudo apt-get update
     sudo apt-get install dart
 
-### Developing
+### Making changes in DART
 
-The following instructions will download the most recent DART source code, compile it into a debian package, and install the package, replacing the one that you installed from the repositories in the last step. You can now make changes and install them by repeating the make, cpack, and dpkg steps.
+The following instructions will download the most recent DART source code, compile it into a debian package, and install the package, replacing the one that you installed from the repositories in the last step. The make, cpack, and dpkg steps will take any changes you made to DART and install them.
 
     git clone git://github.com/golems/dart.git
     cd dart; mkdir -p build; cd build; cmake ..; make && cpack -G DEB && sudo dpkg -i *.deb; cd ..;
