@@ -39,37 +39,23 @@ Update the cache and the install dart. This will pull in all of the dependencies
 
 ### Making changes in DART
 
-The following instructions will download the most recent DART source code, compile it into a debian package, and install the package, replacing the one that you installed from the repositories in the last step. The make, cpack, and dpkg steps will take any changes you made to DART and install them.
+To download the most recent DART source code
 
     git clone git://github.com/golems/dart.git
-    cd dart; mkdir -p build; cd build; cmake ..; make && cpack -G DEB && sudo dpkg -i *.deb; cd ..;
 
-## Installing DART using the source
+To compile dart
 
-We provide source installation for libtinyxml-dev, libtinyxml2-dev, assimp, flann, libccd and libfcl. You may replace the `sudo make install` steps below with `sudo checkinstall` if you install the checkinstall package using aptitude; this will make the install slightly cleaner, though still not as clean as if you'd installed from the repositories.
+    cmake .
+    make
 
-    git clone git://github.com/golems/tinyxml2.git
-    git clone git://github.com/golems/assimp.git
-    git clone git://github.com/golems/flann.git
-    git clone git://github.com/golems/libccd.git
-    git clone git://github.com/golems/fcl.git
-    git clone git://github.com/golems/dart.git
-    cd tinyxml2; cmake .; make && sudo make install; cd ..
-    cd assimp; cmake .; make && sudo make install ; cd ..
-    cd flann; cmake . -DLATEX_OUTPUT_PATH="./latex_output" ; make && sudo make install ; cd ..
-    cd libccd; cmake .; make && sudo make install ; cd ..
-    cd fcl; git checkout origin/cmake .; make && sudo make install ; cd ..
-    cd dart; cmake .; make && sudo make install ; cd ..
+To convert it into a debian package, and install the package
 
-## Uninstalling Dart 
+    ./auto.sh debs <precise/quantal>
+    sudo dpkg -i *.deb (or the generated deb file)
 
-If you installed Dart using `apt-get` or `checkinstall`:
+To uninstall dart 
 
     sudo apt-get remove dart
-
-If you installed it using `make install`:
-
-    sudo make uninstall
 
 ## Extras
 
@@ -80,6 +66,10 @@ To profile using `gprof` build with
     cmake -DCMAKE_BUILD_TYPE=Profile .
 
 On termination, the program will automatically generate a `gmon.out` file.
+
+### Install/Uninstall for expert users
+
+The Dart CMake supports `sudo make install` and `sudo make uninstall` commands.
 
 ## Install GRIP
 DART can be used on its own, but the easiest way to get started is by [installing GRIP](https://github.com/golems/grip/wiki/Linux-installation), a cross-platform user interface framework for developing applications that use DART.
