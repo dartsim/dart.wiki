@@ -16,9 +16,7 @@ DART requires the following dependencies:
 
 If you have any issues during installation refer the [[FAQ]] section.
 
-## Installing DART using the package manager
-
-This approach is much faster, easier, and cleaner. It allows you to uninstall DART and all of its dependencies cleanly if required, and it goes a long way toward stopping bit rot as build systems change. This is the recommended way to install and develop with DART.
+## Installing and developing on DART
 
 ### Set up apt sources
 
@@ -37,23 +35,28 @@ Update the cache and the install dart. This will pull in all of the dependencies
     sudo apt-get update
     sudo apt-get install dart
 
+Dart is now installed and you should be able to use it for simulation.
+
 ### Making changes in DART
+
+If GRIP or the grip-samples fail to build, or if you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages.
 
 To download the most recent DART source code
 
     git clone git://github.com/golems/dart.git
 
-To compile dart
+You can leave this alone to get a clean and up-to-date version of dart, or you can make any changes you find necessary. To compile dart
 
+    cd dart
     cmake .
     make
 
-To convert it into a debian package, and install the package
+To build a debian package and install it
 
     ./auto.sh debs <precise/quantal>
     sudo dpkg -i *.deb (or the generated deb file)
 
-To uninstall dart 
+This will safely replace the package that you previously installed using apt-get. It will include any changes you made to DART. To uninstall, run
 
     sudo apt-get remove dart
 
