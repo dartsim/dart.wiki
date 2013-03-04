@@ -53,7 +53,7 @@ You can leave this alone to get a clean and up-to-date version of dart, or you c
 
 To build a debian package and install it
 
-    ./auto.sh debs <precise/quantal>
+    sudo ./auto.sh debs <precise/quantal>
     sudo dpkg -i *.deb (or the generated deb file)
 
 This will safely replace the package that you previously installed using apt-get. It will include any changes you made to DART. To uninstall, run
