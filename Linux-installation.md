@@ -9,10 +9,10 @@ DART requires the following dependencies:
 * OpenGL libraries
 * libassimp3, libassimp-dev (>=3.0)
 * libeigen3-dev
-* libboost-all-dev (>=1.49)
+* libboost-all-dev (=1.46 if precise or =1.49 if quantal)
 * flann (>=1.8)
 * libccd (>=1.4) 
-* libfcl (>= 0.2.7, compiled with boost 1.46 in precise and 1.49 in quantal) libraries
+* libfcl (>=0.2.7, compiled with boost 1.46 in precise and 1.49 in quantal) libraries
 
 If you have any issues during installation refer the [[FAQ]] section.
 
