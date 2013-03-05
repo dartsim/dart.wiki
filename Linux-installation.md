@@ -62,13 +62,15 @@ This will safely replace the package that you previously installed using apt-get
 
 ## Extras
 
-### Profiling code on Linux
+### Build flags on Linux
 
-To profile using `gprof` build with
+Use the following flags to control how `cmake` builds the source:
+
+    Debug Release RelWithDebInfo Profile
+
+For instance, to profile using `gprof` build with
 
     cmake -DCMAKE_BUILD_TYPE=Profile .
-
-On termination, the program will automatically generate a `gmon.out` file.
 
 ### Install/Uninstall for expert users
 
