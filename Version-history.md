@@ -6,7 +6,7 @@
 - Improved URDF support
   - Support for non-mesh shapes
   - Does not create dummy root nodes anymore
-  - Supports for continuous joints
+  - Support for continuous joints
   - Support for arbitrary joint axes for revolute joints (but not for prismatic joints) instead of only axis-aligned joint axes
   - Support for relative mesh paths even if the robot and world URDF files are in different directories
   - All supported joint types can be root joints
