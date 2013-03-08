@@ -28,6 +28,11 @@ If you have any issues during installation refer the [[FAQ]] section.
 
     sudo sh -c 'echo "deb http://dart.golems.org/apt quantal main" > /etc/apt/sources.list.d/golems.list'
 
+#### Setup your keys
+
+    wget http://dart.golems.org/dart.key
+    sudo apt-key add dart.key
+
 ### Install dependencies
 
 Update the cache and the install dart. This will pull in all of the dependencies and ensure that your system will actually install dart when you compile it.
