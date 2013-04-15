@@ -53,8 +53,7 @@ First, install dependecies. Then download the most recent DART source code
 You can leave this alone to get a clean and up-to-date version of dart, or you can make any changes you find necessary. To compile dart
 
     cd dart
-    mkdir build && cd build 
-    cmake ..
+    cmake .
     make
 
 To build a debian package and install it
