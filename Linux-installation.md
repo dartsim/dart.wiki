@@ -33,7 +33,7 @@ If you have any issues during installation refer the [[FAQ]] section.
     wget http://dart.golems.org/dart.key
     sudo apt-key add dart.key
 
-### Install dependencies
+## Install dependencies
 
 Update the cache and the install dart. This will pull in all of the dependencies and ensure that your system will actually install dart when you compile it.
 
@@ -44,9 +44,9 @@ Dart is now installed and you should be able to use it for simulation.
 
 ### Making changes in DART
 
-If GRIP or the grip-samples fail to build, or if you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages.
+If GRIP or the grip-samples fail to build, or if you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages. 
 
-To download the most recent DART source code
+First, install dependecies. Then download the most recent DART source code
 
     git clone git://github.com/golems/dart.git
 
