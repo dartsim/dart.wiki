@@ -22,6 +22,10 @@ Add the golems/homebrew-dart repo as a tap so the formulae will be found
 
     brew tap golems/dart
 
+Also add homebrew's science tap for the FLANN formula
+
+    brew tap homebrew/science
+
 Now you can install dart!
 
     brew install dartsim
