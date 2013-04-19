@@ -48,7 +48,7 @@ If GRIP or the grip-samples fail to build, or if you want to make changes to DAR
 
 First, install dependecies. Then download the most recent DART source code
 
-    git clone git://github.com/golems/dart.git
+    git clone git://github.com/dartsim/dart.git
 
 You can leave this alone to get a clean and up-to-date version of dart, or you can make any changes you find necessary. To compile dart
 
