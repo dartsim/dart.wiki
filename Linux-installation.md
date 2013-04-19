@@ -84,4 +84,4 @@ For instance, to profile using `gprof` build with
 The Dart CMake supports `sudo make install` and `sudo make uninstall` commands.
 
 ## Install GRIP
-DART can be used on its own, but the easiest way to get started is by [installing GRIP](https://github.com/golems/grip/wiki/Linux-installation), a cross-platform user interface framework for developing applications that use DART.
+DART can be used on its own, but the easiest way to get started is by [installing GRIP](https://github.com/dartsim/grip/wiki/Linux-installation), a cross-platform user interface framework for developing applications that use DART.
