@@ -20,7 +20,7 @@ But go to the brew homepage for the latest method. http://mxcl.github.com/homebr
 
 Add the golems/homebrew-dart repo as a tap so the formulae will be found
 
-    brew tap golems/dart
+    brew tap dartsim/dart
 
 Also add homebrew's science tap for the FLANN formula
 
