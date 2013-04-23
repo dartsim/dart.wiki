@@ -18,7 +18,14 @@ Install homebrew (http://mxcl.github.com/homebrew/). The install should look som
 
 But go to the brew homepage for the latest method. http://mxcl.github.com/homebrew/
 
-Add the golems/homebrew-dart repo as a tap so the formulae will be found
+**If you installed from the prior golems/dartsim,** uninstall dartsim, grip, and the tap:
+
+    brew uninstall grip
+    brew uninstall dart
+    brew untap golems/dart
+    brew cleanup
+
+Add the dartsim/homebrew-dart repo as a tap so the formulae will be found
 
     brew tap dartsim/dart
 
