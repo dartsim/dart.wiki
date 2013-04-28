@@ -54,16 +54,16 @@ If you really want to, you can manually install dependencies. You really won't g
 
 The rest of the dependencies can be installed with these scripts
 
-    brew install https://raw.github.com/golems/homebrew-dart/master/tinyxml.rb
-    brew install https://raw.github.com/golems/homebrew-dart/master/tinyxml2.rb
-    brew install https://raw.github.com/golems/homebrew-dart/master/assimp3.rb
-    brew install https://raw.github.com/golems/homebrew-dart/master/libccd.rb
-    brew install https://raw.github.com/golems/homebrew-dart/master/fcl.rb
-    brew install https://raw.github.com/golems/homebrew-dart/master/gtest.rb
+    brew install https://raw.github.com/dartsim/homebrew-dart/master/tinyxml.rb
+    brew install https://raw.github.com/dartsim/homebrew-dart/master/tinyxml2.rb
+    brew install https://raw.github.com/dartsim/homebrew-dart/master/assimp3.rb
+    brew install https://raw.github.com/dartsim/homebrew-dart/master/libccd.rb
+    brew install https://raw.github.com/dartsim/homebrew-dart/master/fcl.rb
+    brew install https://raw.github.com/dartsim/homebrew-dart/master/gtest.rb
 
 After this you should be able to clone the DART repository and compile it. If you don't need to work on DART development, you can install the latest stable version of DART through brew as well (preferred):
 
     # Install latest stable
-    brew install https://raw.github.com/golems/homebrew-dart/master/dartsim.rb
+    brew install https://raw.github.com/dartsim/homebrew-dart/master/dartsim.rb
     # Install from HEAD (latest on github master branch)
-    brew install --HEAD https://raw.github.com/golems/homebrew-dart/master/dartsim.rb
+    brew install --HEAD https://raw.github.com/dartsim/homebrew-dart/master/dartsim.rb
