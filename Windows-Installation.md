@@ -67,4 +67,4 @@ The previous process should create Visual Studio project files. Open "[DART dire
 
 ### Install GRIP
 
-DART can be used on its own, but the easiest way to get started is by [installing GRIP](https://github.com/dartsim/grip/wiki/Linux-installation), a cross-platform user interface framework for developing applications that use DART.
+DART can be used on its own, but the easiest way to get started is by [installing GRIP](https://github.com/dartsim/grip/wiki/Windows-installation), a cross-platform user interface framework for developing applications that use DART.
