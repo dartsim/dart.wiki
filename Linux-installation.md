@@ -13,7 +13,7 @@ DART requires the following dependencies:
 * flann (>=1.8)
 * libccd (>=1.4) 
 * libfcl (>=0.2.7, compiled with boost 1.46 in precise and 1.49 in quantal) libraries
-* urdfdom_headers : Available here: https://bitbucket.org/osrf/urdfdom_headers
+* urdfdom_headers : Available [here](https://bitbucket.org/osrf/urdfdom_headers) 
 * urdfdom : Available here: https://bitbucket.org/osrf/urdfdom . This depends on console_bridge, which can be found here: https://github.com/ros/console_bridge (ROS-independent package)
 
 If you have any issues during installation refer the [[FAQ]] section.
