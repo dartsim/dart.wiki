@@ -28,6 +28,9 @@ The prerequisites installed by this installer are:
 - googletest
 - tinyxml
 - tinyxml2
+- urdfdom
+- urdfdom_headers
+- console_bridge
 
 ##### CMake
 
