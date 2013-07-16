@@ -32,8 +32,7 @@ If you have any issues during installation refer the [[FAQ]] section.
 
 #### Setup your keys
 
-    wget http://dart.golems.org/dart.key
-    sudo apt-key add dart.key
+    wget -O - http://dart.golems.org/dart.key | sudo apt-key add -
 
 ## Install dependencies
 
