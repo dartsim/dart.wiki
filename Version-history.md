@@ -1,3 +1,9 @@
+### Head
+
+- Renamed DART_INCLUDEDIR to the standard-compliant DART_INCLUDE_DIRS in CMake files
+
+### Version 2.5
+
 ### Version 2.4 (2013-03-05)
 
 - Mass and inertia are no longer stored in Shape but in BodyNode.
