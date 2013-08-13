@@ -1,8 +1,10 @@
 ### Head
 
-- Renamed DART_INCLUDEDIR to the standard-compliant DART_INCLUDE_DIRS in CMake files
+- Renamed DART_INCLUDEDIR to the standard-compliant DART_INCLUDE_DIRS in CMake files. Users need to adapt their CMake files for this change.
 
-### Version 2.5
+### Version 2.5 (2013-07-16)
+
+[...]
 
 ### Version 2.4 (2013-03-05)
 
