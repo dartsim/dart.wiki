@@ -17,7 +17,7 @@ DART requires the following dependencies:
 * urdfdom
 * console_bridge
 
-If you have any issues during installation refer the [[FAQ]] section.
+The installation procedure below will install all these dependencies. If you have any issues during installation refer the [[FAQ]] section.
 
 ## Installing and developing on DART
 
