@@ -32,6 +32,8 @@ The prerequisites installed by this installer are:
 - urdfdom_headers
 - console_bridge
 
+We recommend not changing the default install location.
+
 ##### CMake
 
 You will also need CMake to create the build environment for your system. Download the latest binaries for CMake for your system here:
@@ -62,11 +64,13 @@ Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a di
 
 Click "Configure" and choose your development environment (Visual Studio 10).
 
+If you did not install the DART prerequisites at the default install location, you need to change CMAKE_INSTALL_PREFIX to your install location, and click "Configure" again.
+
 Click "Generate"
 
 ### Build and Install
 
-The previous process should create Visual Studio project files. Open "[DART directory]\build\dart.sln". Choose the "Release" configuration. Right click on the "INSTALL" project and choose "Build". This will build and install DART in C:\Golems. Do the same for the "Debug" configuration.
+The previous process should create Visual Studio project files. Open "[DART directory]\build\dart.sln". Choose the "Release" configuration. Right click on the "INSTALL" project and choose "Build". This will build and install DART. Do the same for the "Debug" configuration.
 
 ### Install GRIP
 
