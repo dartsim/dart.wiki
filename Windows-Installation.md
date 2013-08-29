@@ -64,7 +64,7 @@ Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a di
 
 Click "Configure" and choose your development environment (Visual Studio 10).
 
-If you did not install the DART prerequisites at the default install location, you need to change CMAKE_INSTALL_PREFIX to your install location, and click "Configure" again.
+If you did not install the DART prerequisites in the default install location, you need to change CMAKE_INSTALL_PREFIX to your install location, and click "Configure" again.
 
 Click "Generate"
 
