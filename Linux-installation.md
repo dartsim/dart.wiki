@@ -1,6 +1,6 @@
 ## Supported Platforms
 
-We support Ubuntu 32 and 64 bit 12.04 and 12.10 systems. At the same time we have a CI system that builds Dart on a 32 bit machine regularly. It says currently Dart is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status. 
+We support Ubuntu 32 and 64 bit 12.04 (Precise), 12.10 (Quantal), 13.04 (Raring) and 13.10 (Saucy) systems. At the same time we have a CI system that builds Dart on a 32 bit machine regularly. It says currently Dart is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status. 
 
 ## Dependencies
 
@@ -23,24 +23,16 @@ The installation procedure below will install all these dependencies. If you hav
 
 ### Set up apt sources
 
-#### Ubuntu 12.04 (Precise Pangolin)
-
-    sudo sh -c 'echo "deb http://dart.golems.org/apt precise main" > /etc/apt/sources.list.d/golems.list'
-
-#### Ubuntu 12.10 (Quantal Quetzal)
-
-    sudo sh -c 'echo "deb http://dart.golems.org/apt quantal main" > /etc/apt/sources.list.d/golems.list'
-
-#### Setup your keys
-
-    wget -O - http://dart.golems.org/dart.key | sudo apt-key add -
+    sudo add-apt-repository ppa:libccd-debs/ppa
+    sudo add-apt-repository ppa:fcl-debs/ppa
+    sudo add-apt-repository ppa:dartsim/ppa
+    sudo apt-get update
 
 ## Install dependencies
 
 Update the cache and the install dart. This will pull in all of the dependencies and ensure that your system will actually install dart when you compile it.
 
-    sudo apt-get update
-    sudo apt-get install dart
+    sudo apt-get install libdart3-dev
 
 Dart is now installed and you should be able to use it for simulation.
 
