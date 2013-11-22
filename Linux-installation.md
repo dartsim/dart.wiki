@@ -19,22 +19,13 @@ DART requires the following dependencies:
 
 The installation procedure below will install all these dependencies. If you have any issues during installation refer the [[FAQ]] section.
 
-## Installing and developing on DART
-
-### Set up apt sources
+## Install DART
 
     sudo add-apt-repository ppa:libccd-debs/ppa
     sudo add-apt-repository ppa:fcl-debs/ppa
     sudo add-apt-repository ppa:dartsim/ppa
     sudo apt-get update
-
-## Install dependencies
-
-Update the cache and the install dart. This will pull in all of the dependencies and ensure that your system will actually install dart when you compile it.
-
     sudo apt-get install libdart3-dev
-
-Dart is now installed and you should be able to use it for simulation.
 
 ### Making changes in DART
 
