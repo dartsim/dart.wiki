@@ -1,6 +1,6 @@
 ## Supported Platforms
 
-We support Ubuntu 32 and 64 bit 12.04 (Precise), 12.10 (Quantal), 13.04 (Raring) and 13.10 (Saucy) systems. At the same time we have a CI system that builds Dart on a 32 bit machine regularly. It says currently Dart is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status. 
+We support Ubuntu 32 and 64 bit 12.04 (Precise), 12.10 (Quantal), 13.04 (Raring) and 13.10 (Saucy) systems. At the same time we have a CI system that builds DART on a 32 bit machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status. 
 
 ## Dependencies
 
