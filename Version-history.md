@@ -1,5 +1,9 @@
 ### Head
 
+- Implicit joint spring force and damping force are added.
+
+### Version 2.6
+
 - Renamed DART_INCLUDEDIR to the standard-compliant DART_INCLUDE_DIRS in CMake files. Users need to adapt their CMake files for this change.
 - Users no longer need to call find_package(DARTExt) in the CMake files. A call to find_package(DART) also finds its dependencies now.
 
