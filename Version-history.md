@@ -3,6 +3,8 @@
 - Fix self collision bug
   - Resolves [Issue #125](https://github.com/dartsim/dart/issues/125)
 - Implicit joint spring force and damping force
+- Recursive calculation of dynamics terms of equation of motion such as mass matrix, inverse mass matrix
+  - Resolves [Issue #87](https://github.com/dartsim/dart/issues/87)
 
 ### Version 2.6
 
