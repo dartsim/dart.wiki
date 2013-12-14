@@ -1,6 +1,8 @@
-### Head
+### Head (Version 4.0)
 
-- Implicit joint spring force and damping force are added.
+- Fix self collision bug
+  - Resolves [Issue #125](https://github.com/dartsim/dart/issues/125)
+- Implicit joint spring force and damping force
 
 ### Version 2.6
 
