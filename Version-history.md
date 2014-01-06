@@ -36,7 +36,9 @@
 - Added abstract CollisionDetector interface allowing for multiple different collision detector implementations.
 - Created math namespace
 - Added System class as base class to Skeleton and Joint
-- URDF loader: Removed ability to load nonstandard URDF files with an object tag
+- URDF loader:
+  - Removed ability to load nonstandard URDF files with an object tag
+  - Consider scaling factor for visualization meshes
 - Added support for multiple shapes per BodyNode
 - Made urdfdom a dependency instead of including it in the DART source
 - Added function to CollisionDetector to let user check a specific pair of BodyNodes for collision
