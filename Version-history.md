@@ -14,7 +14,22 @@
 
 ### Version 2.5 (2013-07-16)
 
-[...]
+- Replaced robotics::World with simulation::World
+- Removed robotics::Robot
+- Added simulation::SimWindow 
+- simulation::SimWindow classes
+- Some speed-up of Eigen calculations
+- Added abstract trajectory interface
+- ConstraintDynamics handles contact, joint limit and other constraint forces simultaneously
+- Improved Lemke algorithm for solving LCP
+- Renamed skeletonDynamics::getQDotVector() to getPoseVelocity()
+- Added abstract CollisionDetector interface allowing for multiple different collision detector implementations.
+- Created math namespace
+- Added System class as base class to Skeleton and Joint
+- URDF loader: Removed ability to load nonstandard URDF files with an object tag
+- Added support for multiple shapes per BodyNode
+- Made urdfdom a dependency instead of including it in the DART source
+- Added function to CollisionDetector to let user check a specific pair of BodyNodes for collision
 
 ### Version 2.4 (2013-03-05)
 
