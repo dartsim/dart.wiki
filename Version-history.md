@@ -7,16 +7,22 @@
   - Resolves [Issue #87](https://github.com/dartsim/dart/issues/87)
 - Added Bullet collision detector
 
-### Version 2.6
+### Version 3.0 (2013-11-04)
+
+[...]
+
+### Version 2.6 (2013-09-07)
 
 - Clean-up of build system:
   - Renamed DART_INCLUDEDIR to the standard-compliant DART_INCLUDE_DIRS in CMake files. Users need to adapt their CMake files for this change.
   - Users no longer need to call find_package(DARTExt) in the CMake files. A call to find_package(DART) also finds its dependencies now.
   - Allow user to overwrite installation prefix
-  - Add possibility to include DART files as '#include \<dart/dynamics/Skeleton.h\>' in addition to '#include \<dynamics/Skeleton.h\>'
+  - Add possibility to include DART header files as '#include \<dart/dynamics/Skeleton.h\>' in addition to '#include \<dynamics/Skeleton.h\>'
+  - Allow out-of-source builds
 
 - URDF loader:
-  - 
+  - Major clean-up
+  - Fix bug: Consider mesh scaling factor also for collision meshes instead of only for visualization meshes
 
 ### Version 2.5 (2013-07-16)
 
