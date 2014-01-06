@@ -19,7 +19,6 @@
   - Allow user to overwrite installation prefix
   - Add possibility to include DART header files as '#include \<dart/dynamics/Skeleton.h\>' in addition to '#include \<dynamics/Skeleton.h\>'
   - Allow out-of-source builds
-
 - URDF loader:
   - Major clean-up
   - Fix bug: Consider mesh scaling factor also for collision meshes instead of only for visualization meshes
