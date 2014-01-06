@@ -21,7 +21,7 @@
   - Allow out-of-source builds
 - URDF loader:
   - Major clean-up
-  - Fix bug: Consider mesh scaling factor also for collision meshes instead of only for visualization meshes
+  - Consider mesh scaling factor
 
 ### Version 2.5 (2013-07-16)
 
@@ -36,9 +36,7 @@
 - Added abstract CollisionDetector interface allowing for multiple different collision detector implementations.
 - Created math namespace
 - Added System class as base class to Skeleton and Joint
-- URDF loader:
-  - Removed ability to load nonstandard URDF files with an object tag
-  - Consider scaling factor for visualization meshes
+- URDF loader: Removed ability to load nonstandard URDF files with an object tag
 - Added support for multiple shapes per BodyNode
 - Made urdfdom a dependency instead of including it in the DART source
 - Added function to CollisionDetector to let user check a specific pair of BodyNodes for collision
