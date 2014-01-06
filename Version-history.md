@@ -16,8 +16,7 @@
 
 - Replaced robotics::World with simulation::World
 - Removed robotics::Robot
-- Added simulation::SimWindow 
-- simulation::SimWindow classes
+- Added simulation::SimWindow
 - Some speed-up of Eigen calculations
 - Added abstract trajectory interface
 - ConstraintDynamics handles contact, joint limit and other constraint forces simultaneously
