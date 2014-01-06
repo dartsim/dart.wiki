@@ -15,9 +15,7 @@
 - Add dart root namespace
 - A lot of function and variable renames
 - Add constraint namespace
-- Some parsers, unit tests and apps have not been adapted to the changes yet and are therefore currently excluded from building.
 - Add "common" namespace
-
 
 [...]
 
