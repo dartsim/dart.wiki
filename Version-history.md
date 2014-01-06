@@ -9,11 +9,14 @@
 
 ### Version 2.6
 
-- Build System:
-  - Some clean-up
+- Clean-up of build system:
   - Renamed DART_INCLUDEDIR to the standard-compliant DART_INCLUDE_DIRS in CMake files. Users need to adapt their CMake files for this change.
   - Users no longer need to call find_package(DARTExt) in the CMake files. A call to find_package(DART) also finds its dependencies now.
   - Allow user to overwrite installation prefix
+  - Add possibility to include DART files as '#include \<dart/dynamics/Skeleton.h\>' in addition to '#include \<dynamics/Skeleton.h\>'
+
+- URDF loader:
+  - 
 
 ### Version 2.5 (2013-07-16)
 
