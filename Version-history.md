@@ -5,6 +5,7 @@
 - Implicit joint spring force and damping force
 - Featherstone algorithm is now used to compute dynamics terms such as mass matrix and inverse mass matrix. These terms are used for constraint handling.
   - Resolved [Issue #87](https://github.com/dartsim/dart/issues/87)
+- Added computation of augmented mass matrix and inverse of the augmented mass matrix. The getters are `Skeleton::getAugMassMatrix()` and `Skeleton::getInvAugMassMatrix()`
 - (Pending) Added Bullet collision detector
 
 ### Version 3.0 (2013-11-04)
