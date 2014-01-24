@@ -10,7 +10,7 @@
 ### Version 3.0 (2013-11-04)
 
 - Removed Transformation classes. Their functionality is now included in joint classes.
-- Add Featherstone algorithm. Can currently only be used without collision handling. The old algortihm is still present and used for that case.
+- Added Featherstone algorithm. Can currently only be used without collision handling. The old algortihm is still present and used for that case.
 - Removed kinematics namespace. Functionality is moved to dynamics classes.
 - Added dart root namespace
 - A lot of function and variable renames
