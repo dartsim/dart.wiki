@@ -3,7 +3,7 @@
 - Fixed self collision bug
   - Resolved [Issue #125](https://github.com/dartsim/dart/issues/125)
 - Implicit joint spring force and damping force
-- Featherstone algorithm is now used to compute dynamics terms such as mass matrix, inverse mass matrix. These terms are used for constraint handling.
+- Featherstone algorithm is now used to compute dynamics terms such as mass matrix and inverse mass matrix. These terms are used for constraint handling.
   - Resolved [Issue #87](https://github.com/dartsim/dart/issues/87)
 - (Pending) Added Bullet collision detector
 
