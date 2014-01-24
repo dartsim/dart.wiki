@@ -1,21 +1,21 @@
 ### Head (Version 4.0)
 
-- Fix self collision bug
-  - Resolves [Issue #125](https://github.com/dartsim/dart/issues/125)
+- Fixed self collision bug
+  - Resolved [Issue #125](https://github.com/dartsim/dart/issues/125)
 - Implicit joint spring force and damping force
-- Recursive calculation of dynamics terms of equation of motion such as mass matrix, inverse mass matrix
-  - Resolves [Issue #87](https://github.com/dartsim/dart/issues/87)
-- (Pending) Add Bullet collision detector
+- Featherstone algorithm is now used to compute dynamics terms such as mass matrix, inverse mass matrix. These terms are used for constraint handling.
+  - Resolved [Issue #87](https://github.com/dartsim/dart/issues/87)
+- (Pending) Added Bullet collision detector
 
 ### Version 3.0 (2013-11-04)
 
-- Remove Transformation classes. Their functionality is now included in joint classes.
+- Removed Transformation classes. Their functionality is now included in joint classes.
 - Add Featherstone algorithm. Can currently only be used without collision handling. The old algortihm is still present and used for that case.
-- Remove kinematics namespace. Functionality is moved to dynamics classes.
-- Add dart root namespace
+- Removed kinematics namespace. Functionality is moved to dynamics classes.
+- Added dart root namespace
 - A lot of function and variable renames
-- Add constraint namespace
-- Add "common" namespace
+- Added constraint namespace
+- Added "common" namespace
 
 [...]
 
