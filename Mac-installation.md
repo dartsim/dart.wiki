@@ -54,9 +54,7 @@ If you really want to, you can manually install dependencies. You really won't g
 
 The rest of the dependencies can be installed with these scripts
 
-    brew install https://raw.github.com/dartsim/homebrew-dart/master/tinyxml.rb
     brew install https://raw.github.com/dartsim/homebrew-dart/master/tinyxml2.rb
-    brew install https://raw.github.com/dartsim/homebrew-dart/master/assimp3.rb
     brew install https://raw.github.com/dartsim/homebrew-dart/master/libccd.rb
     brew install https://raw.github.com/dartsim/homebrew-dart/master/fcl.rb
     brew install https://raw.github.com/dartsim/homebrew-dart/master/gtest.rb
