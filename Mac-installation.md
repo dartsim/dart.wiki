@@ -1,6 +1,6 @@
 ### Supported Platforms
 
-Dart has been tested to run with Lion 10.7 and Mountain Lion 10.8 with Clang and Xcode 4.5.X and 4.6.X headers/tools.
+Dart has been tested to run with Lion 10.7 and Mountain Lion 10.8 with Clang and Xcode 4.5.X and 4.6.X headers/tools. For Mavericks OSX, please first install homebrew and then follow "Manual installation with Homebrew" section below.
 
 ### Getting headers/developer tools
 
