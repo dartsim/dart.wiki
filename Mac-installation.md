@@ -42,7 +42,7 @@ Or if you you want the latest from the master branch
 
 ### Manual installation with Homebrew
 
-If you really want to, you can manually install dependencies. You really won't gain anything unless you need to use specific version of dependencies.
+If you are Mavericks users or you want to use specific version of dependencies, you can manually install dependencies.
 
     brew install git
     brew install cmake
