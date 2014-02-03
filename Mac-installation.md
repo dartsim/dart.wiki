@@ -12,11 +12,11 @@ Xcode is Apple's full-fledged development environment for Mac/iPhone/iPad apps, 
 
 ### The *best* way (with Homebrew stable)
 
-Install homebrew (http://mxcl.github.com/homebrew/). The install should look something like:
+Install homebrew (https://github.com/Homebrew/homebrew). The install should look something like:
 
-    ruby -e "$(curl -fsSL https://raw.github.com/mxcl/homebrew/go)"
+    ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
-But go to the brew homepage for the latest method. http://mxcl.github.com/homebrew/
+But go to the brew homepage for the latest method. https://github.com/Homebrew/homebrew
 
 **If you installed from the prior golems/dartsim,** uninstall dartsim and the tap:
 
