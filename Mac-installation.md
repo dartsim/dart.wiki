@@ -77,7 +77,7 @@ Navigate to the CMakeLists.txt file within fcl (full director should be /usr/loc
 Go to line 115, and delete the fatal error message, replacing it with:     	 
 	set(CCD_LIBRARIES "ccd")
     	 set(CCD_INCLUDE_DIRS "/usr/local/include/ccd")
-    	 set(CCD_LIBRARY_DIRS "/urs/local/lib”)
+    	 set(CCD_LIBRARY_DIRS "/usr/local/lib")
 create a folder within FCL called build
 inside Terminal, navigate to that folder (cd /usr/local/Cellar/fcl/build ) and enter the command: cmake .. (including the dots)
 once that finishes, enter the command: make
