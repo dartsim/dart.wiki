@@ -7,7 +7,7 @@
   - Resolved [Issue #87](https://github.com/dartsim/dart/issues/87)
 - Added computation of augmented mass matrix and inverse of the augmented mass matrix. The getters are `Skeleton::getAugMassMatrix()` and `Skeleton::getInvAugMassMatrix()`
 - (Pending) Added Bullet collision detector
-- Added skeleton's COM velocity, COM acceleration, COM Jacobian, COM Jacobian time derivative w.r.t. world frame.
+- Added computation of skeleton's COM velocity, COM acceleration, COM Jacobian, COM Jacobian time derivative w.r.t. world frame.
 - Added PlanarJoint
 
 ### Version 3.0 (2013-11-04)
