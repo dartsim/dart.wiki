@@ -1,15 +1,19 @@
 ### Head (Version 4.0)
 
-- Fixed self collision bug
-  - Resolved [Issue #125](https://github.com/dartsim/dart/issues/125)
-- Implicit joint spring force and damping force
-- Featherstone algorithm is now used to compute dynamics terms such as mass matrix and inverse mass matrix. These terms are used for constraint handling.
-  - Resolved [Issue #87](https://github.com/dartsim/dart/issues/87)
-- Added computation of augmented mass matrix and inverse of the augmented mass matrix. The getters are `Skeleton::getAugMassMatrix()` and `Skeleton::getInvAugMassMatrix()`
-- (Pending) Added Bullet collision detector
-- Added computation of skeleton's COM velocity, COM acceleration, COM Jacobian, COM Jacobian time derivative w.r.t. world frame.
-- Added `PlanarJoint`
-- Added deformable body dynamics
+1. Fixed self collision bug
+  * [Issue #125](https://github.com/dartsim/dart/issues/125)
+1. Improved collision handling using Featherstone algorithm
+  * [Issue #85](https://github.com/dartsim/dart/issues/87)
+1. Added implicit joint spring force and damping force
+1. Added planar joint
+1. Added initial implementation of soft body dynamics
+1. Added useful kinematical properties pertain to COM of skeleton
+1. Renewed optimizer interface and added nlopt solver
+  * [Pull request #152](https://github.com/dartsim/dart/pull/152)
+1. Added initial implementation of inverse kinematics functions
+  * [Pull request #154](https://github.com/dartsim/dart/pull/154)
+1. Added optional collision detector: BulletCollision.
+  * [Pull request #156](https://github.com/dartsim/dart/pull/156)
 
 ### Version 3.0 (2013-11-04)
 
