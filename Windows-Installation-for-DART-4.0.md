@@ -1,3 +1,5 @@
+## **[caution] This page is under development and is buggy**
+
 ### Supported Platforms
 
 1. Windows 7 32/64 bit, Visual Studio 2010 32 bit
