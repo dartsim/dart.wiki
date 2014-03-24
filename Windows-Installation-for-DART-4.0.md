@@ -14,6 +14,10 @@ You can also install a different boost version, but then the PATH environment va
 
 http://boostpro.com/download/boost_1_50_setup.exe
 
+##### nlopt
+
+Download precompiled 32-bit or 64-bit Windows DLL files from http://ab-initio.mit.edu/wiki/index.php/NLopt_on_Windows and extract the zip file to certain directory e.g., C:/dart-prerequisites/. When you configure cmake, set NLOPT_INCLUDE_DIRS and NLOPT_LIBRARY_DIRS to the directory.
+
 ##### Other Prerequisites
 
 The installer provided below installs prerequisites for DART and sets the PATH environment variable for boost.
