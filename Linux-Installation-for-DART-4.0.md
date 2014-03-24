@@ -18,16 +18,13 @@ DART requires the following dependencies:
 * urdfdom_headers
 * urdfdom
 * console_bridge
+* nlopt
 
 The installation procedure below will install all these dependencies. If you have any issues during installation refer the [[FAQ]] section.
 
 ## Install DART
 
-    sudo add-apt-repository ppa:libccd-debs/ppa
-    sudo add-apt-repository ppa:fcl-debs/ppa
-    sudo add-apt-repository ppa:dartsim/ppa
-    sudo apt-get update
-    sudo apt-get install libdart3-dev
+Installing DART using debian package is not supported yet.
 
 ### Making changes in DART
 
