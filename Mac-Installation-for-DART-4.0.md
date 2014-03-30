@@ -53,6 +53,7 @@ If you are Mavericks users or you want to use specific version of dependencies, 
     brew install boost
     brew install eigen
     brew install tinyxml2
+    brew install nlopt
 
 **NOTE:** Mac OS X ships with a default version of git in `/usr/bin`; unless you change your $PATH variable to load `/usr/local/bin` before `/usr/bin`, `which git` will continue to use the system version of git.
 
