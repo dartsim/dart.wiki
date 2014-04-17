@@ -4,8 +4,6 @@
 
 ```xml
 <skel>
- +- <description>
- +- <author>
  +- <world>
  |   +- <physics>
  |       +- <time_step>
