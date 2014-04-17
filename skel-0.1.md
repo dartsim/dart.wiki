@@ -128,7 +128,7 @@
             <transformation>
                 Description:
                 Required: 0
-                Type: SE3
+                Type: First three elements are translation and last three elements are XYZ-Euler angles.
                 Default: 0 0 0 0 0 0
             <body>
                 Description: We assume that the first body is the root body
@@ -151,7 +151,7 @@
                 <transformation>
                     Description: This is the transformation of the body reference frame, relative to the skeleton reference frame.
                     Required: 0
-                    Type: SE3
+                    Type: First three elements are translation and last three elements are XYZ-Euler angles.
                     Default: 0 0 0 0 0 0
                 <inertia>
                     Description: The inertia of the body.
@@ -208,7 +208,7 @@
                     <transformation>
                         Description:
                         Required: 0
-                        Type: SE3
+                        Type: Type: First three elements are translation and last three elements are XYZ-Euler angles.
                         Default: 0 0 0 0 0 0
                     <geometry>
                         Description: The shape of the visual.
@@ -253,7 +253,7 @@
                     <transformation>
                         Description:
                         Required: 0
-                        Type: SE3
+                        Type: Type: First three elements are translation and last three elements are XYZ-Euler angles.
                         Default: 0 0 0 0 0 0
                     <geometry>
                         Description: The shape of the visual.
@@ -313,9 +313,9 @@
                     Type: string
                     Default:
                 <transformation>
-                    Description: Transformation from child link frame.
+                    Description: Transformation from child link frame to joint frame.
                     Required: 0
-                    Type: SE3
+                    Type: Type: First three elements are translation and last three elements are XYZ-Euler angles.
                     Default: 0 0 0 0 0 0
                 <axis>
                     Description: The joint axis specified in the joint frame.
