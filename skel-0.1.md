@@ -1,5 +1,7 @@
 # skel file format v0.1
 
+**Caution: this document is under development and buggy.**
+
 ## Hierarchy
 
 ```xml
