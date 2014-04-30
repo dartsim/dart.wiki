@@ -51,30 +51,29 @@
          +- <axis>
          |   +- <xyz>
          |   +- <damping>
-         |   +- <friction>
          |   +- <limit>
          |       +- <lower>
          |       +- <upper>
-         |       +- <effort>
-         |       +- <velocity>
          +- <axis2>
          |   +- <xyz>
          |   +- <damping>
-         |   +- <friction>
          |   +- <limit>
          |       +- <lower>
          |       +- <upper>
-         |       +- <effort>
-         |       +- <velocity>
          +- <axis3>
-             +- <xyz>
-             +- <damping>
-             +- <friction>
-             +- <limit>
-                 +- <lower>
-                 +- <upper>
-                 +- <effort>
-                 +- <velocity>
+         |   +- <xyz>
+         |   +- <damping>
+         |   +- <limit>
+         |       +- <lower>
+         |       +- <upper>
+         +- <init_pos>
+         +- <init_vel>
+         +- <axis_order>
+         +- <plane>
+             +- <translation_axis1>
+                 +- <xyz>
+             +- <translation_axis2>
+                 +- <xyz>
 ```
 
 ## Details
@@ -426,4 +425,44 @@
                             ...
                         <velocity>
                             ...
+                <init_pos>
+                    Description: Initial joint position
+                    Required: 0
+                    Type: VectorXd. The X depends on the degrees of freedom of the joint.
+                <init_vel>
+                    Description: Initial joint velocity
+                    Required: 0
+                    Type: VectorXd. The X depends on the degrees of freedom of the joint.
+                <axis_order>
+                    Description: Axis order for euler joint
+                    Required: 0
+                    Type: string
+                    Default: xyz
+                <plane>
+                    Description: Plane information for planar joint
+                    Required: 0
+                    Type: string
+                    Default: xyz
+                    Attributes:
+                        type: The type of plane, which must be one of the following: xy, yz, zx, arbitrary. If the type if arbitrary, <translation_axis1> and <translation_axis2> should must be specified.
+                            Type: string
+                            Default: xy
+                    <translation_axis1>
+                        Description: First translational axis of planar joint
+                        Required: 1
+                        Type: n/a
+                        <xyz>
+                            Description: Represents the xyz components of a vector. The vector should be normalized.
+                            Required: 1
+                            Type: Vector3d
+                            Default: 1 0 0
+                    <translation_axis2>
+                        Description: Second translational axis of planar joint
+                        Required: 1
+                        Type: n/a
+                        <xyz>
+                            Description: Represents the xyz components of a vector. The vector should be normalized.
+                            Required: 1
+                            Type: Vector3d
+                            Default: 0 1 0
 ```
