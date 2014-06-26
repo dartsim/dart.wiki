@@ -8,11 +8,7 @@
 
 ##### Boost
 
-Install Boost 1.50 using the installer provided by boostpro linked below. The installer lets you choose which variants to install. Select at least "Visual C++ 10.0", "Multithreaded debug DLL" and "Multithreaded DLL". Do not change the install location.
-
-You can also install a different boost version, but then the PATH environment variable does not get set correctly by the prerequisites installer below.
-
-http://boostpro.com/download/boost_1_50_setup.exe
+Download Boost 1.50 (or higher) headers and binaries from http://sourceforge.net/projects/boost/files/boost-binaries/. (BoostPro is no longer offering boost binary packages) Select proper files for your Visual Studio version.
 
 ##### Other Prerequisites
 
