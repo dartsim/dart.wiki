@@ -73,7 +73,3 @@ Click "Generate"
 ### Build and Install
 
 The previous process should create Visual Studio project files. Open "[DART directory]\build\dart.sln". Choose the "Release" configuration. Right click on the "INSTALL" project and choose "Build". This will build and install DART in C:\Golems or the install location you chose. Do the same for the "Debug" configuration.
-
-### Install GRIP
-
-DART can be used on its own, but the easiest way to get started is by [installing GRIP](https://github.com/dartsim/grip/wiki/Windows-installation), a cross-platform user interface framework for developing applications that use DART.
