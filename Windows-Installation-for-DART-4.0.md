@@ -1,5 +1,3 @@
-## **[caution] This page is under development and is buggy**
-
 ### Supported Platforms
 
 1. Windows 7 32/64 bit, Visual Studio 2010 32 bit
@@ -14,9 +12,9 @@ Download Boost 1.55 headers and binaries from http://sourceforge.net/projects/bo
 
 The installer provided below installs prerequisites for DART and sets the PATH environment variable for boost.
 
-[DART prerequisites for Visual Studio 2010 (VS10)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS10-x86.msi)
-[DART prerequisites for Visual Studio 2012 (VS11)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS11-x86.msi)
-[DART prerequisites for Visual Studio 2013 (VS12)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS12-x86.msi)
+* [DART prerequisites for Visual Studio 2010 (VS10)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS10-x86.msi)
+* [DART prerequisites for Visual Studio 2012 (VS11)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS11-x86.msi)
+* [DART prerequisites for Visual Studio 2013 (VS12)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS12-x86.msi)
 
 The prerequisites installed by this installer are:
 - Assimp
