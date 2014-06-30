@@ -8,6 +8,8 @@
 
 Download Boost 1.55 headers and binaries from http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/. (BoostPro is no longer offering boost binary packages) Select proper files for your Visual Studio version.
 
+* Note: If CMake can not find boost properly, then set Boost_INCLUDE_DIR, Boost_SYSTEM_LIBRARY_DEBUG, and Boost_SYSTEM_LIBRARY_RELEASE manually.
+
 ##### Other Prerequisites
 
 The installer provided below installs prerequisites for DART and sets the PATH environment variable for boost.
