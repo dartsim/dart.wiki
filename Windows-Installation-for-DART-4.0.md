@@ -8,13 +8,15 @@
 
 ##### Boost
 
-Download Boost 1.50 (or higher) headers and binaries from http://sourceforge.net/projects/boost/files/boost-binaries/. (BoostPro is no longer offering boost binary packages) Select proper files for your Visual Studio version.
+Download Boost 1.55 headers and binaries from http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/. (BoostPro is no longer offering boost binary packages) Select proper files for your Visual Studio version.
 
 ##### Other Prerequisites
 
 The installer provided below installs prerequisites for DART and sets the PATH environment variable for boost.
 
-http://www.prism.gatech.edu/~tkunz3/DART-Prerequisites.msi
+[DART prerequisites for Visual Studio 2010 (VS10)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS10-x86.msi)
+[DART prerequisites for Visual Studio 2012 (VS11)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS11-x86.msi)
+[DART prerequisites for Visual Studio 2013 (VS12)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS12-x86.msi)
 
 The prerequisites installed by this installer are:
 - Assimp
