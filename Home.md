@@ -1,6 +1,6 @@
-* [[Version History]]
 * DART 4.0 Install [ [Windows](Windows Installation for DART 4.0) | [Linux](Linux Installation for DART 4.0) | [Mac](Mac Installation for DART 4.0) ]
 * DART 3.0 Install [ [Windows](Windows Installation for DART 3.0) | [Linux](Linux Installation for DART 3.0) | [Mac](Mac Installation for DART 3.0) ]
 * [skel file format](https://github.com/dartsim/dart/wiki/skel-0.1)
+* [Version History](https://github.com/dartsim/dart/blob/master/Changelog.md)
 * [Release Schedule](https://github.com/dartsim/dart/issues/milestones)
 * [[FAQ]]
