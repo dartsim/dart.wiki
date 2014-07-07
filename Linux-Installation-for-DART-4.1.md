@@ -50,7 +50,7 @@ sudo apt-get install libdart4-dev
 ```
 ### Making changes in DART
 
-If GRIP or the grip-samples fail to build, or if you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages. 
+If you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages. 
 
 First, install dependecies. Then download the most recent DART source code
 
@@ -87,7 +87,4 @@ For instance, to profile using `gprof` build with
 
 ### Install/Uninstall for expert users
 
-The Dart CMake supports `sudo make install` and `sudo make uninstall` commands.
-
-## Install GRIP
-DART can be used on its own, but the easiest way to get started is by [installing GRIP](https://github.com/dartsim/grip/wiki/Linux-installation), a cross-platform user interface framework for developing applications that use DART.
+The DART CMake supports `sudo make install` and `sudo make uninstall` commands.
