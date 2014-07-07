@@ -12,10 +12,10 @@ Download Boost 1.55 headers and binaries from http://sourceforge.net/projects/bo
 
 The installer provided below installs prerequisites for DART and sets the PATH environment variable for boost.
 
-* [DART prerequisites for Visual Studio 2010 (VS10) - Multi-threaded DLL](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS10-x86.msi)
-* [DART prerequisites for Visual Studio 2012 (VS11) - Multi-threaded DLL](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS11-x86.msi)
-* [DART prerequisites for Visual Studio 2012 (VS11) - Multi-threaded](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS11-x86-mt.msi)
-* [DART prerequisites for Visual Studio 2013 (VS12) - Multi-threaded DLL](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.0.0-Prerequisites-VS12-x86.msi)
+* [DART prerequisites for Visual Studio 2010 (VS10) - Multi-threaded DLL](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.1.0-Prerequisites-VS10-x86.msi)
+* [DART prerequisites for Visual Studio 2012 (VS11) - Multi-threaded DLL](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.1.0-Prerequisites-VS11-x86.msi)
+* [DART prerequisites for Visual Studio 2012 (VS11) - Multi-threaded](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.1.0-Prerequisites-VS11-x86-mt.msi)
+* [DART prerequisites for Visual Studio 2013 (VS12) - Multi-threaded DLL](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.1.0-Prerequisites-VS12-x86.msi)
 
 Reboot is required to finish installing `DART prerequisites` for updating environment variables for boost.
 
