@@ -1,23 +1,25 @@
 ## Supported Platforms
 
-We support Ubuntu 32 and 64 bit 12.04 (Precise), 12.10 (Quantal), 13.04 (Raring), 13.10 (Saucy), and 14.04 (Trusty) systems. At the same time we have a CI system that builds DART on a 32 bit machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status.
+We support Ubuntu 32 and 64 bit 12.04 (Precise), 12.10 (Quantal), 13.04 (Raring), 13.10 (Saucy), and 14.04 (Trusty) systems. At the same time we have a CI system that builds DART on a 32 bit 12.04 machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status.
 
 ## Dependencies
 
 DART requires the following dependencies:
 
-* Mandatory
+* Mandatory for core
   * OpenGL libraries
   * libassimp3, libassimp-dev (>=3.0)
   * libeigen3-dev
   * libboost-all-dev (=1.46 if precise or =1.49 if quantal)
-  * flann (>=1.8)
   * libccd (>=1.4) 
   * libfcl (>=0.2.7, compiled with boost 1.46 in precise and 1.49 in quantal) libraries
+* Mandatory for non-core
+  * flann (>=1.8)
   * urdfdom_headers
   * urdfdom
   * console_bridge
 * Optional
+  * libbullet-dev (>=2.81)
   * nlopt
   * ipopt
   * snopt
