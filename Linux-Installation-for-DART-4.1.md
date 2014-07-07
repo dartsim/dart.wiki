@@ -26,8 +26,28 @@ The installation procedure below will install all these dependencies. If you hav
 
 ## Install DART
 
-Installing DART using debian package is not supported yet.
+#### Adding Personal Package Archives (PPA's) for DART and dependencies
 
+```
+sudo apt-add-repository ppa:libccd-debs
+sudo apt-add-repository ppa:fcl-debs
+sudo apt-add-repository ppa:dartsim
+sudo apt-get update
+```
+
+Note that adding these PPA's may cause conflicts with ROS.
+
+#### Install DART-Core
+
+```
+sudo apt-get install libdart-core4-dev
+```
+
+#### Install DART
+
+```
+sudo apt-get install libdart4-dev
+```
 ### Making changes in DART
 
 If GRIP or the grip-samples fail to build, or if you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages. 
