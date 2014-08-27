@@ -52,6 +52,7 @@ If you are Mavericks users or you want to use specific version of dependencies, 
     brew install flann
     brew install boost
     brew install eigen
+    brew install tinyxml
     brew install tinyxml2
     brew install libccd
     brew install nlopt (optional)
