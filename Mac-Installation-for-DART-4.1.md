@@ -53,13 +53,13 @@ If you are Mavericks users or you want to use specific version of dependencies, 
     brew install boost
     brew install eigen
     brew install tinyxml2
-    brew install nlopt
+    brew install libccd
+    brew install nlopt (optional)
 
 **NOTE:** Mac OS X ships with a default version of git in `/usr/bin`; unless you change your $PATH variable to load `/usr/local/bin` before `/usr/bin`, `which git` will continue to use the system version of git.
 
 The rest of the dependencies can be installed with these scripts
 
-    brew install https://raw.github.com/dartsim/homebrew-dart/master/libccd.rb
     brew install https://raw.github.com/dartsim/homebrew-dart/master/fcl.rb
     brew install https://raw.github.com/dartsim/homebrew-dart/master/gtest.rb
 
