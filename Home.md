@@ -4,4 +4,5 @@
 * [skel file format](https://github.com/dartsim/dart/wiki/skel-0.1)
 * [Version History](https://github.com/dartsim/dart/blob/master/Changelog.md)
 * [Release Schedule](https://github.com/dartsim/dart/issues/milestones)
+* [[Using DART in Gazebo]]
 * [[FAQ]]
