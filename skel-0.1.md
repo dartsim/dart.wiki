@@ -301,6 +301,9 @@
                     type: The type of joint, which must be one of the following: (revolute) a hinge joint that rotates on a single axis
                         Type: string
                         Default:
+                    actuator: The actuator type of joint, which must be one of the following: "torque"/"passive"/"acceleration"/"velocity"
+                        Type: string
+                        Default: "torque"
                 <parent>
                     Description: Name of the parent body
                     Required: 1
