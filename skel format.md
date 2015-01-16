@@ -1,4 +1,4 @@
-# skel file format v0.1
+# skel file format
 
 **Caution: this document is under development and buggy.**
 
