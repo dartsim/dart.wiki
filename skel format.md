@@ -52,19 +52,31 @@
          +- <child>
          +- <axis>
          |   +- <xyz>
-         |   +- <damping>
+         |   +- <dynamics>
+         |       +- <damping>
+         |       +- <friction>
+         |       +- <spring_rest_position>
+         |       +- <spring_stiffness>
          |   +- <limit>
          |       +- <lower>
          |       +- <upper>
          +- <axis2>
          |   +- <xyz>
-         |   +- <damping>
+         |   +- <dynamics>
+         |       +- <damping>
+         |       +- <friction>
+         |       +- <spring_rest_position>
+         |       +- <spring_stiffness>
          |   +- <limit>
          |       +- <lower>
          |       +- <upper>
          +- <axis3>
          |   +- <xyz>
-         |   +- <damping>
+         |   +- <dynamics>
+         |       +- <damping>
+         |       +- <friction>
+         |       +- <spring_rest_position>
+         |       +- <spring_stiffness>
          |   +- <limit>
          |       +- <lower>
          |       +- <upper>
@@ -328,16 +340,31 @@
                         Required: 1
                         Type: Vector3d
                         Default: 1 0 0
-                    <damping>
-                        Description: The physical velocity dependent viscous damping coefficient of the joint.
+                    <dynamics>
+                        Description: An element specifying physical properties of the joint. These values are used to specify modeling properties of the joint, particularly useful for simulation.
                         Required: 0
-                        Type: double
-                        Default: 0
-                    <friction>
-                        Description: The physical static friction value of the joint.
-                        Required: 0
-                        Type: double
-                        Default: 0
+                        Type: n/a
+                        Default: n/a
+                        <damping>
+                            Description: The physical velocity dependent viscous damping coefficient of the joint.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <friction>
+                            Description: The physical static (Coulomb) friction value of the joint.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <sprint_rest_position>
+                            Description: The spring rest position for this joint axis.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <sprint_stiffness>
+                            Description: The spring stiffness for this joint axis.
+                            Required: 0
+                            Type: double
+                            Default: 0
                     <limit>
                         Description: specifies the limits of this joint
                         Required: 1
@@ -365,16 +392,31 @@
                         Required: 1
                         Type: Vector3d
                         Default: 1 0 0
-                    <damping>
-                        Description: The physical velocity dependent viscous damping coefficient of the joint.
+                    <dynamics>
+                        Description: An element specifying physical properties of the joint. These values are used to specify modeling properties of the joint, particularly useful for simulation.
                         Required: 0
-                        Type: double
-                        Default: 0
-                    <friction>
-                        Description: The physical static friction value of the joint.
-                        Required: 0
-                        Type: double
-                        Default: 0
+                        Type: n/a
+                        Default: n/a
+                        <damping>
+                            Description: The physical velocity dependent viscous damping coefficient of the joint.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <friction>
+                            Description: The physical static (Coulomb) friction value of the joint.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <sprint_rest_position>
+                            Description: The spring rest position for this joint axis.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <sprint_stiffness>
+                            Description: The spring stiffness for this joint axis.
+                            Required: 0
+                            Type: double
+                            Default: 0
                     <limit>
                         Description: specifies the limits of this joint
                         Required: 1
@@ -402,16 +444,31 @@
                         Required: 1
                         Type: Vector3d
                         Default: 1 0 0
-                    <damping>
-                        Description: The physical velocity dependent viscous damping coefficient of the joint.
+                    <dynamics>
+                        Description: An element specifying physical properties of the joint. These values are used to specify modeling properties of the joint, particularly useful for simulation.
                         Required: 0
-                        Type: double
-                        Default: 0
-                    <friction>
-                        Description: The physical static friction value of the joint.
-                        Required: 0
-                        Type: double
-                        Default: 0
+                        Type: n/a
+                        Default: n/a
+                        <damping>
+                            Description: The physical velocity dependent viscous damping coefficient of the joint.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <friction>
+                            Description: The physical static (Coulomb) friction value of the joint.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <sprint_rest_position>
+                            Description: The spring rest position for this joint axis.
+                            Required: 0
+                            Type: double
+                            Default: 0
+                        <sprint_stiffness>
+                            Description: The spring stiffness for this joint axis.
+                            Required: 0
+                            Type: double
+                            Default: 0
                     <limit>
                         Description: specifies the limits of this joint
                         Required: 1
