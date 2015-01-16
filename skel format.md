@@ -1,4 +1,6 @@
-# skel file format
+# SKEL file format
+
+SKEL file format is an XML format that describes characters, robots, and environments for DART. The basic structure is based on [SDF](http://sdformat.org/), and it also provides additional properties specialized to DART.
 
 **Caution: this document is under development and buggy.**
 
