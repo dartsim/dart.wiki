@@ -85,9 +85,18 @@ set(CCD_INCLUDE_DIRS "/usr/local/include/ccd")
 set(CCD_LIBRARY_DIRS "/usr/local/lib")
 ```
 create a folder within FCL called build
-inside Terminal, navigate to that folder (cd /usr/local/Cellar/fcl/build ) and enter the command: cmake .. (including the dots)
-once that finishes, enter the command: make
-and once that finishes, enter the command: make install
+inside Terminal, navigate to that folder (cd /usr/local/Cellar/fcl/build ) and enter the command: (including the dots)
+```
+cmake ..
+```
+once that finishes, enter the command: 
+```
+make
+```
+and once that finishes, enter the command: 
+```
+make install
+```
 After that, the process needs to be repeated (without the CMakeFile.txt edit) for a few more libraries.
 Return to https://github.com/dartsim , and download assimp, tinyxml, urdfdom_headers, console_bridge, and urdfdom.
 Drag them all into the /usr/local/Cellar folder, with all of your other libraries
