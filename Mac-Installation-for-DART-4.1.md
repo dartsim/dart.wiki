@@ -78,10 +78,12 @@ Open Finder, and find the “Go” menu at the top. Select “Go To Folder” an
 From there, navigate to Cellar, and you’ll see a list of all directories installed by home-brew.
 Go online to https://github.com/dartsim , and scroll down to the FCL library. Download it as a zip and drag it into the list of directories that home-brew has installed.
 Navigate to the CMakeLists.txt file within fcl (full director should be /usr/local/Cellar/fcl/CMakeLists.txt
-Go to line 115, and delete the fatal error message, replacing it with:     	 
-	set(CCD_LIBRARIES "ccd")
-    	 set(CCD_INCLUDE_DIRS "/usr/local/include/ccd")
-    	 set(CCD_LIBRARY_DIRS "/usr/local/lib")
+Go to line 115, and delete the fatal error message, replacing it with:  
+```   	 
+set(CCD_LIBRARIES "ccd")
+set(CCD_INCLUDE_DIRS "/usr/local/include/ccd")
+set(CCD_LIBRARY_DIRS "/usr/local/lib")
+```
 create a folder within FCL called build
 inside Terminal, navigate to that folder (cd /usr/local/Cellar/fcl/build ) and enter the command: cmake .. (including the dots)
 once that finishes, enter the command: make
@@ -94,6 +96,8 @@ Add a “build” folder to each of them.
 For each (preserving the order above), navigate to the build folder (using the cd command in Terminal) and enter the commands “cmake ..” “make” and “make install”. The order of makes has to be maintained to ensure dependencies are correctly found out during the installation.
 
 Finally, use the cd command to navigate to the folder where you want to store DART, and  enter the command:
+```
  git clone -b CS4496 https://github.com/dartsim/dart.git 
+```
 Create a build folder within your new download of DART, navigate to that folder within terminal, and enter the commands: ‘cmake ..’ and ‘make’. Don’t do make install.
 Everything should now be in place. Within your build (build/bin) folder there will be the executables for apps, and after editing them just remake the ‘apps’ folder of your build to test out changes. (cd ~/dart/build/apps and make)
