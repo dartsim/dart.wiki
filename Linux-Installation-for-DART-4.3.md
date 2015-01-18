@@ -1,6 +1,6 @@
 ## Supported Platforms
 
-We support Ubuntu 32 and 64 bit 12.04 (Precise), 12.10 (Quantal), 13.04 (Raring), 13.10 (Saucy), and 14.04 (Trusty) systems. At the same time we have a CI system that builds DART on a 32 bit 12.04 machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status.
+We support Ubuntu 32 and 64 bit 14.04 LTS (trusty) and 14.10 (utopic) systems. At the same time we have a CI system that builds DART on a 32 bit 12.04 LTS (with manually installed gcc 4.8 and boost 1.55) machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status.
 
 ## Dependencies
 
@@ -30,11 +30,11 @@ The installation procedure below will install all these dependencies. If you hav
 
 #### Adding Personal Package Archives (PPA's) for DART and dependencies
 
-DART debian packages are provided for [alive Ubuntu distributions](https://wiki.ubuntu.com/Releases): 12.04 (Precise), 13.10 (Saucy), and 14.04 (Trusty)
+DART debian packages are provided for [alive Ubuntu distributions](https://wiki.ubuntu.com/Releases): 14.04 LTS (trusty) and 14.10 (utopic)
 
 ```
-sudo apt-add-repository ppa:libccd-debs
-sudo apt-add-repository ppa:fcl-debs
+sudo apt-add-repository ppa:libccd-debs  # only for trusty
+sudo apt-add-repository ppa:fcl-debs     # only for trusty
 sudo apt-add-repository ppa:dartsim
 sudo apt-get update
 ```
@@ -67,11 +67,6 @@ You can leave this alone to get a clean and up-to-date version of dart, or you c
     cd build
     cmake ..
     make
-
-To build a debian package and install it
-
-    ../auto.sh debs <precise/quantal>
-    sudo dpkg -i *.deb (or the generated deb file)
 
 This will safely replace the package that you previously installed using apt-get. It will include any changes you made to DART. To uninstall, run
 
