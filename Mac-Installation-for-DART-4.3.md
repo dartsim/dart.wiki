@@ -60,6 +60,7 @@ brew install homebrew/science/libccd
 brew install ros/deps/urdfdom
 brew install ros/deps/urdfdom_headers
 brew install ros/deps/console_bridge
+brew install ros/deps/gtest
 ```
 #### Optional dependencies
 ```
