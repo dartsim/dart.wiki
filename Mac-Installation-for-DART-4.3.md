@@ -71,7 +71,6 @@ brew install nlopt
 The rest of the dependencies can be installed with these scripts
 
     brew install https://raw.github.com/dartsim/homebrew-dart/master/fcl.rb
-    brew install https://raw.github.com/dartsim/homebrew-dart/master/gtest.rb
 
 After this you should be able to clone the DART repository and compile it. If you don't need to work on DART development, you can install the latest stable version of DART through brew as well (preferred):
 
