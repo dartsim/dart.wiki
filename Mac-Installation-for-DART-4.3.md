@@ -47,19 +47,24 @@ Or if you you want the latest from the master branch
 
 If you are Mavericks users or you want to use specific version of dependencies, you can manually install dependencies.
 
-    brew install git
-    brew install cmake
-    brew install flann
-    brew install boost
-    brew install eigen
-    brew install tinyxml
-    brew install tinyxml2
-    brew install homebrew/science/libccd
-    brew install nlopt (optional)
-    brew install ros/deps/urdfdom
-    brew install ros/deps/urdfdom_headers
-    brew install ros/deps/console_bridge
-
+#### Mandatory dependencies
+```shell
+brew install git
+brew install cmake
+brew install flann
+brew install boost
+brew install eigen
+brew install tinyxml
+brew install tinyxml2
+brew install homebrew/science/libccd
+brew install ros/deps/urdfdom
+brew install ros/deps/urdfdom_headers
+brew install ros/deps/console_bridge
+```
+#### Optional dependencies
+```
+brew install nlopt
+```
 **NOTE:** Mac OS X ships with a default version of git in `/usr/bin`; unless you change your $PATH variable to load `/usr/local/bin` before `/usr/bin`, `which git` will continue to use the system version of git.
 
 The rest of the dependencies can be installed with these scripts
