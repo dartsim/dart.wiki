@@ -353,7 +353,7 @@ SKEL file format is an XML format that describes characters, robots, and environ
                             Type: double
                             Default: 0
                         <friction>
-                            Description: The physical static (Coulomb) friction value of the joint.
+                            Description: The physical Coulomb friction force (not impulse) of the joint.
                             Required: 0
                             Type: double
                             Default: 0
@@ -405,7 +405,7 @@ SKEL file format is an XML format that describes characters, robots, and environ
                             Type: double
                             Default: 0
                         <friction>
-                            Description: The physical static (Coulomb) friction value of the joint.
+                            Description: The physical Coulomb friction force (not impulse) of the joint.
                             Required: 0
                             Type: double
                             Default: 0
@@ -457,7 +457,7 @@ SKEL file format is an XML format that describes characters, robots, and environ
                             Type: double
                             Default: 0
                         <friction>
-                            Description: The physical static (Coulomb) friction value of the joint.
+                            Description: The physical Coulomb friction force (not impulse) of the joint.
                             Required: 0
                             Type: double
                             Default: 0
