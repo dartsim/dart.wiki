@@ -65,6 +65,23 @@ sudo apt-get install libflann-dev libboost-all-dev libtinyxml-dev libtinyxml2-de
 
 #### Optional Dependencies
 
+###### Bullet Collision Detector Support
+
+To use bullet's collision detection routine, bullet is needed.
+```
+sudo apt-get install libbullet-dev
+```
+
+###### NLopt Optimization Support
+```
+sudo apt-get install libnlopt-dev
+```
+
+###### IPopt Optimization Support
+```
+sudo apt-get install coinor-libipopt-dev
+```
+
 #### Build and Install DART
 
 1. Clone the repository into a directory in your home folder:
