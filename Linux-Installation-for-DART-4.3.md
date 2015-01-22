@@ -2,8 +2,6 @@
 
 We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **14.10 (utopic)** systems.
 
-At the same time we have a CI system that builds DART on a 32 bit 12.04 LTS (with manually installed gcc 4.8 and boost 1.55) machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status.
-
 ## Install DART using Ubuntu packages
 
 #### Adding Personal Package Archives (PPA's) for DART and dependencies
