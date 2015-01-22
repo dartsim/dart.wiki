@@ -4,7 +4,7 @@ We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **14.10 (utopic)** sy
 
 At the same time we have a CI system that builds DART on a 32 bit 12.04 LTS (with manually installed gcc 4.8 and boost 1.55) machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status.
 
-## Install DART
+## Install DART using Ubuntu packages
 
 #### Adding Personal Package Archives (PPA's) for DART and dependencies
 
@@ -35,11 +35,9 @@ sudo apt-get install libdart-core4-dev
 sudo apt-get install libdart4-dev
 ```
 
-### Making changes in DART
+## Install DART from source
 
-If you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages. 
-
-First, install dependecies. 
+First, install dependencies. 
 
 #### Dependencies
 
@@ -80,7 +78,7 @@ This will safely replace the package that you previously installed using apt-get
 
 ## Extras
 
-### Build flags on Linux
+#### Build flags on Linux
 
 Use the following flags to control how `cmake` builds the source:
 
@@ -90,6 +88,6 @@ For instance, to profile using `gprof` build with
 
     cmake -DCMAKE_BUILD_TYPE=Profile .
 
-### Install/Uninstall for expert users
+#### Install/Uninstall for expert users
 
 The DART CMake supports `sudo make install` and `sudo make uninstall` commands.
