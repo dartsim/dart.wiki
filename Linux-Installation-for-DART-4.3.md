@@ -47,6 +47,7 @@ sudo apt-get remove libdart*
 #### Install Required Dependencies
 
 Install prerequisites. A clean Ubuntu system will need:
+
 ***trusty***
 ```
 # dart-core
@@ -62,21 +63,36 @@ sudo apt-get install build-essential cmake pkg-config git libassimp-dev libccd-d
 sudo apt-get install libflann-dev libboost-all-dev libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev libgtest-dev
 ```
 
-Then download the most recent DART source code
+#### Optional Dependencies
 
-    git clone git://github.com/dartsim/dart.git
+#### Build and Install DART
 
-You can leave this alone to get a clean and up-to-date version of dart, or you can make any changes you find necessary. To compile dart
+1. Clone the repository into a directory in your home folder:
+    ```
+    git clone git://github.com/dartsim/dart.git -b release-4.3
+    ```
 
+2. Change directory to the DART repository and create a build directory:
+    ```
     cd dart
     mkdir build
     cd build
+    ```
+
+3. Configure and build dart:
+    ```
     cmake ..
     make
+    ```
 
-This will safely replace the package that you previously installed using apt-get. It will include any changes you made to DART. To uninstall, run
-
-    sudo apt-get remove dart
+4. Install DART:
+    ````
+    sudo make install
+    ```
+    Note: If you want to uninstall DART, then:
+    ```
+    sudo make uninstall
+    ```
 
 ## Extras
 
@@ -89,7 +105,3 @@ Use the following flags to control how `cmake` builds the source:
 For instance, to profile using `gprof` build with
 
     cmake -DCMAKE_BUILD_TYPE=Profile .
-
-#### Install/Uninstall for expert users
-
-The DART CMake supports `sudo make install` and `sudo make uninstall` commands.
