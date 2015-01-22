@@ -97,7 +97,12 @@ sudo apt-get install coinor-libipopt-dev
 3. Configure and build dart:
     ```
     cmake ..
-    make
+    make -j4
+    ```
+    Note: If you want build dart-core only, then:
+    ```
+    cmake .. -DBUILD_CORE_ONLY=On
+    make -j4
     ```
 
 4. Install DART:
