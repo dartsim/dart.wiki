@@ -31,7 +31,7 @@ Add the [dartsim/homebrew-dart repo](https://github.com/dartsim/homebrew-dart) a
 
     brew tap dartsim/dart
 
-Also add homebrew's science tap for the FLANN formula
+Also add homebrew's science tap for the [FLANN formula](https://github.com/Homebrew/homebrew-science/blob/master/flann.rb)
 
     brew tap homebrew/science
 
