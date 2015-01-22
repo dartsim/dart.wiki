@@ -30,16 +30,20 @@ The installation procedure below will install all these dependencies. If you hav
 
 #### Adding Personal Package Archives (PPA's) for DART and dependencies
 
-DART debian packages are provided for [alive Ubuntu distributions](https://wiki.ubuntu.com/Releases): 14.04 LTS (trusty) and 14.10 (utopic)
+DART debian packages are provided for 14.04 LTS (trusty) and 14.10 (utopic)
 
+***trusty***
 ```
-sudo apt-add-repository ppa:libccd-debs  # only for trusty
-sudo apt-add-repository ppa:fcl-debs     # only for trusty
+sudo apt-add-repository ppa:libccd-debs
+sudo apt-add-repository ppa:fcl-debs
 sudo apt-add-repository ppa:dartsim
 sudo apt-get update
 ```
-
-Note that adding these PPA's may cause conflicts with ROS.
+***utopic***
+```
+sudo apt-add-repository ppa:dartsim
+sudo apt-get update
+```
 
 #### Install DART-Core
 
