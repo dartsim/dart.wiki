@@ -15,7 +15,7 @@ Xcode is Apple's full-fledged development environment for Mac/iPhone/iPad apps, 
 
 ### The *best* way (with Homebrew stable)
 
-Install homebrew (http://brew.sh/). The install should look something like:
+Install [homebrew](http://brew.sh/). The install should look something like:
 
     ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
 
