@@ -27,7 +27,7 @@ But go to the brew homepage for the latest method. https://github.com/Homebrew/h
     brew untap golems/dart
     brew cleanup
 
-Add the dartsim/homebrew-dart repo as a tap so the formulae will be found
+Add the [dartsim/homebrew-dart repo](https://github.com/dartsim/homebrew-dart) as a tap so the formulae will be found
 
     brew tap dartsim/dart
 
