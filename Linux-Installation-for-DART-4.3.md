@@ -39,8 +39,6 @@ sudo apt-get install libdart4-dev
 
 First, install dependencies. 
 
-#### Dependencies
-
 * Mandatory for core
   * OpenGL libraries
   * libassimp3, libassimp-dev (>=3.0)
