@@ -37,26 +37,30 @@ sudo apt-get install libdart4-dev
 
 ## Install DART from source
 
-First, install dependencies. 
+#### Prerequisites
 
-* Mandatory for core
-  * OpenGL libraries
-  * libassimp3, libassimp-dev (>=3.0)
-  * libeigen3-dev (>=3.1)
-  * libboost-all-dev (=>1.55)
-  * libccd (>=1.5) 
-  * libfcl (>=0.3.0)
-* Mandatory for non-core
-  * flann (>=1.8)
-  * urdfdom_headers
-  * urdfdom
-  * console_bridge
-* Optional
-  * libbullet-dev (>=2.81)
-  * nlopt
-  * ipopt
-  * snopt
+Make sure you have removed the DART packages before installing from source:
+```
+sudo apt-get remove libdart*
+```
 
+#### Install Required Dependencies
+
+Install prerequisites. A clean Ubuntu system will need:
+***trusty***
+```
+# dart-core
+sudo apt-get install build-essential cmake pkg-config git libassimp-dev libccd-dev libfcl-dev libxi-dev libxmu-dev freeglut3-dev
+# dart
+sudo apt-get install libflann-dev libboost-all-dev libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev libgtest-dev
+```
+***utopic***
+```
+# dart-core
+sudo apt-get install build-essential cmake pkg-config git libassimp-dev libccd-dev libfcl-dev libxi-dev libxmu-dev freeglut3-dev
+# dart
+sudo apt-get install libflann-dev libboost-all-dev libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev libgtest-dev
+```
 
 Then download the most recent DART source code
 
