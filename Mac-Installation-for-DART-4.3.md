@@ -17,7 +17,7 @@ Xcode is Apple's full-fledged development environment for Mac/iPhone/iPad apps, 
 
 Install [homebrew](http://brew.sh/). The install should look something like:
 
-    ruby -e "$(curl -fsSL https://raw.github.com/Homebrew/homebrew/go/install)"
+    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
 But go to the brew homepage for the latest method. https://github.com/Homebrew/homebrew
 
@@ -48,24 +48,24 @@ Or if you you want the latest from the master branch
 If you are Mavericks users or you want to use specific version of dependencies, you can manually install dependencies.
 
 #### Mandatory dependencies
-```shell
-brew install git
-brew install cmake
-brew install flann
-brew install boost
-brew install eigen
-brew install tinyxml
-brew install tinyxml2
-brew install homebrew/science/libccd
-brew install ros/deps/urdfdom
-brew install ros/deps/urdfdom_headers
-brew install ros/deps/console_bridge
-brew install ros/deps/gtest
-```
+
+    brew install git
+    brew install cmake
+    brew install flann
+    brew install boost
+    brew install eigen
+    brew install tinyxml
+    brew install tinyxml2
+    brew install homebrew/science/libccd
+    brew install ros/deps/urdfdom
+    brew install ros/deps/urdfdom_headers
+    brew install ros/deps/console_bridge
+    brew install ros/deps/gtest
+
 #### Optional dependencies
-```
-brew install nlopt
-```
+
+    brew install nlopt
+
 **NOTE:** Mac OS X ships with a default version of git in `/usr/bin`; unless you change your $PATH variable to load `/usr/local/bin` before `/usr/bin`, `which git` will continue to use the system version of git.
 
 The rest of the dependencies can be installed with these scripts
