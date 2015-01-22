@@ -1,30 +1,8 @@
 ## Supported Platforms
 
-We support Ubuntu 32 and 64 bit 14.04 LTS (trusty) and 14.10 (utopic) systems. At the same time we have a CI system that builds DART on a 32 bit 12.04 LTS (with manually installed gcc 4.8 and boost 1.55) machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status.
+We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **14.10 (utopic)** systems.
 
-## Dependencies
-
-DART requires the following dependencies:
-
-* Mandatory for core
-  * OpenGL libraries
-  * libassimp3, libassimp-dev (>=3.0)
-  * libeigen3-dev (>=3.1)
-  * libboost-all-dev (=>1.55)
-  * libccd (>=1.5) 
-  * libfcl (>=0.3.0)
-* Mandatory for non-core
-  * flann (>=1.8)
-  * urdfdom_headers
-  * urdfdom
-  * console_bridge
-* Optional
-  * libbullet-dev (>=2.81)
-  * nlopt
-  * ipopt
-  * snopt
-
-The installation procedure below will install all these dependencies. If you have any issues during installation refer the [[FAQ]] section.
+At the same time we have a CI system that builds DART on a 32 bit 12.04 LTS (with manually installed gcc 4.8 and boost 1.55) machine regularly. It says currently DART is ![Build Status](https://api.travis-ci.org/golems/dart.png?branch=master) build status.
 
 ## Install DART
 
@@ -61,7 +39,30 @@ sudo apt-get install libdart4-dev
 
 If you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages. 
 
-First, install dependecies. Then download the most recent DART source code
+First, install dependecies. 
+
+#### Dependencies
+
+* Mandatory for core
+  * OpenGL libraries
+  * libassimp3, libassimp-dev (>=3.0)
+  * libeigen3-dev (>=3.1)
+  * libboost-all-dev (=>1.55)
+  * libccd (>=1.5) 
+  * libfcl (>=0.3.0)
+* Mandatory for non-core
+  * flann (>=1.8)
+  * urdfdom_headers
+  * urdfdom
+  * console_bridge
+* Optional
+  * libbullet-dev (>=2.81)
+  * nlopt
+  * ipopt
+  * snopt
+
+
+Then download the most recent DART source code
 
     git clone git://github.com/dartsim/dart.git
 
