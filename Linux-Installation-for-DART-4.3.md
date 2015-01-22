@@ -45,17 +45,18 @@ sudo apt-add-repository ppa:dartsim
 sudo apt-get update
 ```
 
-#### Install DART-Core
+#### Install DART
 
+***dart-core*** only
 ```
 sudo apt-get install libdart-core4-dev
 ```
 
-#### Install DART
-
+***dart*** (dart-core included)
 ```
 sudo apt-get install libdart4-dev
 ```
+
 ### Making changes in DART
 
 If you want to make changes to DART yourself, you will need to download the source and use it to build and install your own debian packages. 
