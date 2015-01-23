@@ -3,7 +3,8 @@
 **[[About]]**
 * [[Features]]
 * [[Licensing]]
-* [[Version History]]
+* [[History]]
+* [[Changelog]]
 * [Release Schedule](https://github.com/dartsim/dart/milestones)
 * [[Contributors]]
 
