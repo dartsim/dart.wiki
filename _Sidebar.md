@@ -1,3 +1,4 @@
+* [[Home]]
 * [[Installation]]
 * [[Version History]]
 * [SKEL format](https://github.com/dartsim/dart/wiki/skel-format)
