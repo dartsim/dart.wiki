@@ -1,5 +1,7 @@
 **[[Home]]**
 
+**[[News]]**
+
 **[[About]]**
 * [[Features]]
 * [[Licensing]]
@@ -14,3 +16,8 @@
 * [SKEL format](https://github.com/dartsim/dart/wiki/skel-format)
 * [[Using DART in Gazebo]]
 * [[FAQ]]
+
+**[[Gallery]]**
+* [[Use Cases]]
+* [[Screenshots]]
+* [[Videos]]
