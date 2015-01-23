@@ -3,4 +3,4 @@
 * 2012, DART 1.0 released
 * 2011, DART project started up by Georgia Tech Graphics Lab and Humanoid Robotics Lab
 * 2008, GRIP developed by Georgia Tech Humanoid Robotics Lab
-* 2008, RTQL8 developed by Georgia Tech Graphics Lab
+* 2008, [RTQL8](http://www.cc.gatech.edu/~karenliu/RTQL8.html) developed by Georgia Tech Graphics Lab
