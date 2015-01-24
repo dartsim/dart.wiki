@@ -1,3 +1,13 @@
+ **Table of Contents** 
+- [Introduction](#)     
+- [Concepts](#)
+  - [Body Nodes](#)
+  - [Joints](#)
+  - [Skeletons](#)
+  - [Shapes](#)
+
+---
+
 # Introduction
 
 DART is an open source library for developing kinematic and dynamic applications in
@@ -25,32 +35,14 @@ In addition, DART supports various joint types (ball-and-socket, universal, hing
 joints) and arbitrary meshes. DART also provides two explicit integration methods:
 first-order Runge-Kutta and fourth-order Runge Kutta.
 
-The rest of tutorial will go over the examples included in the source code. These examples
-demonstrate how to use DART for developing forward simulation, inverse kinematics, inverse
-dynamics, feedback control for a manipulator, under-actuated balance control for a biped
-system, and hybrid control for a mobile manipulator.
+---
 
-# Forward Simulation
+# Concepts
 
-In this section, we will build and simulate a simple chain of rigid bodies connected by ball
-joints. This example demonstrates how an articulated rigid body system is represented using
-DART data structures and how a simulation step is formulated using different numerical
-integration methods. Because this is the first example, we will examine the source code in
-more details.
+## Body Nodes
 
-## Skeleton data structures
+## Joints
 
-## A simple app with graphics and UI
+## Skeletons
 
-## Simulation
-
-### Initialization
-
-### Simulation step
-
-### Integration
-
-## Damping force
-
-# Contacts
-
+## Shapes
