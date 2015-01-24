@@ -60,7 +60,6 @@ If you are Mavericks users or you want to use specific version of dependencies, 
     brew install ros/deps/urdfdom
     brew install ros/deps/urdfdom_headers
     brew install ros/deps/console_bridge
-    brew install ros/deps/gtest
 
 #### Optional dependencies
 
