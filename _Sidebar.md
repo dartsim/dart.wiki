@@ -12,7 +12,6 @@
 
 **[[Documentation]]**
 * [[Installation]]
-* [Manual](DART 4.3 - Manual)
 * [[Tutorials]]
 * [API Documentation](http://dartsim.github.io/dart/)
 * [SKEL format](https://github.com/dartsim/dart/wiki/skel-format)
