@@ -1,13 +1,3 @@
- **Table of Contents** 
-- [Introduction](#)     
-- [Concepts](#)
-  - [Body Nodes](#)
-  - [Joints](#)
-  - [Skeletons](#)
-  - [Shapes](#)
-
----
-
 # Introduction
 
 DART is an open source library for developing kinematic and dynamic applications in
