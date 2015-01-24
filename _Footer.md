@@ -1,1 +1,1 @@
-[[Home]] | [[About]] | [[Documentation]]
+[[Home]] | [[About]] | [[Documentation]] | [[Gallery]]
