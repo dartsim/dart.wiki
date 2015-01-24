@@ -51,15 +51,15 @@ If you are Mavericks users or you want to use specific version of dependencies, 
 
     brew install git
     brew install cmake
-    brew install flann
-    brew install boost
     brew install eigen
+    brew install assimp
+    brew install boost
+    brew install homebrew/science/libccd
+    brew install fcl
+    brew install flann
     brew install tinyxml
     brew install tinyxml2
-    brew install homebrew/science/libccd
     brew install ros/deps/urdfdom
-    brew install ros/deps/urdfdom_headers
-    brew install ros/deps/console_bridge
 
 #### Optional dependencies
 
