@@ -37,7 +37,7 @@ Also add homebrew's science tap for the [FLANN formula](https://github.com/Homeb
 
 Now you can install dart!
 
-    brew install dartsim
+    brew install dartsim/dart/dartsim
 
 Or if you you want the latest from the master branch
 
@@ -55,7 +55,7 @@ If you are Mavericks users or you want to use specific version of dependencies, 
     brew install assimp
     brew install boost
     brew install homebrew/science/libccd
-    brew install fcl
+    brew install dartsim/dart/fcl
     brew install flann
     brew install tinyxml
     brew install tinyxml2
