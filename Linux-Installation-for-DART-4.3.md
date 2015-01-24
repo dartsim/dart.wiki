@@ -84,7 +84,7 @@ sudo apt-get install coinor-libipopt-dev
 
 1. Clone the repository into a directory in your home folder:
     ```
-    git clone git://github.com/dartsim/dart.git -b release-4.3
+    git clone git://github.com/dartsim/dart.git -b tags/v4.3.3
     ```
 
 2. Change directory to the DART repository and create a build directory:
