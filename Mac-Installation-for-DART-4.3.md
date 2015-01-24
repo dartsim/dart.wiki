@@ -46,7 +46,7 @@ Or if you you want the latest from the master branch
 
 #### Install Required Dependencies
 
-If you are Mavericks users or you want to use specific version of dependencies, you can manually install dependencies.
+If you want to use specific version of dependencies, you can manually install dependencies.
 
 ***dart-core***:
 
