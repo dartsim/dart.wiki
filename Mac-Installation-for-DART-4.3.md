@@ -56,7 +56,7 @@ If you are Mavericks users or you want to use specific version of dependencies, 
     brew install boost
     brew install homebrew/science/libccd
     brew install dartsim/dart/fcl
-    brew install flann
+    brew install homebrew/science/flann
     brew install tinyxml
     brew install tinyxml2
     brew install ros/deps/urdfdom
