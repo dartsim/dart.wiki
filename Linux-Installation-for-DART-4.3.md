@@ -8,9 +8,11 @@ We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **14.10 (utopic)** sy
 
 # Install DART using Ubuntu packages
 
-If you want to use dart as a dependent library for your development, then installing dart using Ubuntu packages is the most convenient way. DART 4.3 debian packages are provided for 14.04 LTS (trusty) and 14.10 (utopic).
+If you want to use dart as a dependent library for your development, then installing dart using Ubuntu packages is the most convenient way. 
 
 #### Adding Personal Package Archives (PPA's) for DART and dependencies
+
+DART 4.3 debian packages are provided for 14.04 LTS (trusty) and 14.10 (utopic).
 
 * trusty
 ```
