@@ -1,97 +1,120 @@
 # Build Environments
 
-#### Supported Platforms
+### Supported Platforms
 
 DART has been tested to run on OS X Yosemite‎ (version 10.10) with [clang](http://clang.llvm.org/).
 
-#### Getting headers/developer tools
+### Getting headers/developer tools
 
 Mac OS does not ship with system headers and compiler tools by default; the easiest way to get it all is by installing Xcode through the app store.
 
 Xcode is Apple's full-fledged development environment for Mac/iPhone/iPad apps, but can also be used for developing in a number of standard languages (C, C++, Ruby, web languages, etc.), so it's a great IDE to have installed anyway.
 
+
+
 # Install DART using Homebrew
 
-If you want to use dart as a dependent library of your development, then installing dart using [Homebrew](http://brew.sh/) is the most convenient way.
+If you want to use dart as a dependent library for your development, then installing dart using [Homebrew](http://brew.sh/) is the most convenient way.
 
-First, install Homebrew. You can find the install command in [Homebrew's website](http://brew.sh/). It should look something like:
+### Clean up
 
-    ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+Note: If you're going to install Homebrew as a first time, then please skip this step.
 
-**If you installed dart from the prior golems/dartsim,** uninstall dartsim and the tap:
+1. If you installed dart from the prior golems/dartsim, uninstall dartsim and the tap:
+  ```
+  brew uninstall dart
+  brew untap golems/dart
+  ```
 
-    brew uninstall dart
-    brew untap golems/dart
-    brew cleanup
+1. Make sure that Homebrew is healthy before you go to next steps with:
+  ```
+  brew update
+  brew cleanup
+  brew doctor
+  ```
 
-and recommended making sure that Homebrew is healthy before you go to next steps with:
+### Install Homebrew
 
-    brew update
-    brew doctor
+You can find the install command in [Homebrew's website](http://brew.sh/). It should look something like:
 
-Add the [dartsim/homebrew-dart repo](https://github.com/dartsim/homebrew-dart) as a tap so the formulae will be found
+```
+ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
+```
 
-    brew tap dartsim/dart
+### Tabbing Required Tabs
 
-Also add homebrew's science tap for [libccd formula](https://github.com/Homebrew/homebrew-science/blob/master/libccd.rb) and [flann formula](https://github.com/Homebrew/homebrew-science/blob/master/flann.rb)
+1. Add [dartsim/dart](https://github.com/dartsim/homebrew-dart) tap so formulae of dart and the dependencies will be found
+  ```
+  brew tap dartsim/dart
+  ```
 
-    brew tap homebrew/science
+1. Also add [homebrew/science](https://github.com/Homebrew/homebrew-science) tap for [libccd formula](https://github.com/Homebrew/homebrew-science/blob/master/libccd.rb) and [flann formula](https://github.com/Homebrew/homebrew-science/blob/master/flann.rb)
+  ```
+  brew tap homebrew/science
+  ```
 
-Now you can install dart!
+### Install DART
 
-    brew install dartsim
+Now you can install dart with the following command:
+```
+brew install dartsim
+```
 
-Or if you want the latest from the master branch
+  * If you want the latest version from the master branch
+  ```
+  brew install dartsim --HEAD
+  ```
 
-    brew install dartsim --HEAD
-
-Or if you want dart-core only
-
-    brew install dartsim --core-only
+  * If you want dart-core only
+  ```
+  brew install dartsim --core-only
+  ```
 
 
 
 # Install DART from source using Homebrew
 
-#### Install Required Dependencies
+### Install Required Dependencies
 
-If you want to use specific version of dependencies, you can manually install dependencies.
+* dart-core
+  ````
+  brew install git
+  brew install cmake
+  brew install eigen
+  brew install assimp
+  brew install boost
+  brew install homebrew/science/libccd
+  brew install dartsim/dart/fcl
+  ````
 
-***dart-core***:
+* dart
+  ```
+  brew install homebrew/science/flann
+  brew install tinyxml
+  brew install tinyxml2
+  brew install ros/deps/urdfdom
+  ```
 
-    brew install git
-    brew install cmake
-    brew install eigen
-    brew install assimp
-    brew install boost
-    brew install homebrew/science/libccd
-    brew install dartsim/dart/fcl
+### Optional Dependencies
 
-***dart***:
+* Bullet Collision Detector Support
 
-    brew install homebrew/science/flann
-    brew install tinyxml
-    brew install tinyxml2
-    brew install ros/deps/urdfdom
+  To use bullet's collision detection routine, bullet is needed.
+  ```
+  brew install bullet
+  ```
 
-#### Optional Dependencies
+* NLopt Optimization Support
+  ```
+  brew install homebrew/science/nlopt
+  ```
 
-###### Bullet Collision Detector Support
+* IPopt Optimization Support
+  ```
+  brew install homebrew/science/ipopt
+  ```
 
-To use bullet's collision detection routine, bullet is needed.
-
-    brew install bullet
-
-###### NLopt Optimization Support
-
-    brew install homebrew/science/nlopt
-
-###### IPopt Optimization Support
-
-    brew install homebrew/science/ipopt
-
-
-#### Build and Install DART
+### Build and Install DART
 
 After this you should be able to clone the DART repository and compile it.
 
