@@ -95,7 +95,7 @@ brew install dartsim
   brew install ros/deps/urdfdom
   ```
 
-### Optional Dependencies
+### Install Optional Dependencies
 
 * Bullet Collision Detector Support
 
