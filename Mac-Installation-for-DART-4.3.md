@@ -119,33 +119,53 @@ brew install dartsim
 After this you should be able to clone the DART repository and compile it.
 
 1. Clone the repository into a directory in your home folder:
+
     ```
-    git clone git://github.com/dartsim/dart.git -b tags/v4.3.3
+    git clone git://github.com/dartsim/dart.git
     ```
 
-2. Change directory to the DART repository and create a build directory:
+1. Change directory to the DART repository and change branch to `tags/v4.3.4:
+
     ```
     cd dart
+    git checkout tags/v4.3.4
+    ```
+
+1. Create a build directory:
+
+    ```
     mkdir build
     cd build
     ```
 
-3. Configure and build dart:
+1. Configure and build dart:
+
     ```
     cmake ..
     make -j4
     ```
-    Note: If you want build dart-core only, then:
-    ```
-    cmake .. -DBUILD_CORE_ONLY=On
-    make -j4
-    ```
+    * Build Options
 
-4. Install DART:
+      * DART core
+        If you want to build `dart-core` only then use the following flags:
+        ```
+        cmake .. -DBUILD_CORE_ONLY=ON
+        ```
+
+      * Build Type
+        You can specify the build type [ Debug | Release | RelWithDebInfo | Profile ] as:
+        ```
+        cmake .. -DCMAKE_BUILD_TYPE=Debug
+        ```
+        The default build type is `Release`.
+
+1. Install DART:
+
     ````
     sudo make install
     ```
-    Note: If you want to uninstall DART, then:
+    
+    If you want to uninstall DART, then:
     ```
     sudo make uninstall
     ```
