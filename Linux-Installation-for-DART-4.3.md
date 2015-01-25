@@ -107,23 +107,27 @@ Install prerequisites. A clean Ubuntu system will need:
 ### Build and Install DART
 
 1. Clone the repository into a directory in your home folder:
+
     ```
     git clone git://github.com/dartsim/dart.git
     ```
 
 1. Change directory to the DART repository and change branch to `tags/v4.3.4:
+
     ```
     cd dart
     git checkout tags/v4.3.4
     ```
 
 1. Create a build directory:
+
     ```
     mkdir build
     cd build
     ```
 
 1. Configure and build dart:
+
     ```
     cmake ..
     make -j4
@@ -132,12 +136,14 @@ Install prerequisites. A clean Ubuntu system will need:
     * Build Options
 
       * DART core
+
         If you want to build `dart-core` only then use the following flags:
         ```
         cmake .. -DBUILD_CORE_ONLY=ON
         ```
 
       * Build Type
+
         You can specify the build type [ Debug | Release | RelWithDebInfo | Profile ] as:
         ```
         cmake .. -DCMAKE_BUILD_TYPE=Debug
