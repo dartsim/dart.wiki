@@ -1,6 +1,6 @@
 # Build Environments
 
-#### Supported Platforms
+### Supported Platforms
 
 We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **14.10 (utopic)** systems.
 
@@ -10,7 +10,7 @@ We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **14.10 (utopic)** sy
 
 If you want to use dart as a dependent library for your development, then installing dart using Ubuntu packages is the most convenient way. 
 
-#### Adding Personal Package Archives (PPA's) for DART and dependencies
+### Adding Personal Package Archives (PPA's) for DART and dependencies
 
 DART 4.3 debian packages are provided for 14.04 LTS (trusty) and 14.10 (utopic).
 
@@ -28,7 +28,7 @@ sudo apt-add-repository ppa:dartsim
 sudo apt-get update
 ```
 
-#### Install DART
+### Install DART
 
 * dart-core only
 ```
@@ -44,7 +44,7 @@ sudo apt-get install libdart4-dev
 
 # Install DART from source
 
-#### Install Required Dependencies
+### Install Required Dependencies
 
 Make sure you have removed the DART packages:
   ```
@@ -85,7 +85,7 @@ Install prerequisites. A clean Ubuntu system will need:
     sudo apt-get install liburdfdom-dev liburdfdom-headers-dev
     ```
 
-#### Install Optional Dependencies
+### Install Optional Dependencies
 
 * Bullet Collision Detector Support
 
@@ -104,7 +104,7 @@ Install prerequisites. A clean Ubuntu system will need:
   sudo apt-get install coinor-libipopt-dev
   ```
 
-#### Build and Install DART
+### Build and Install DART
 
 1. Clone the repository into a directory in your home folder:
     ```
