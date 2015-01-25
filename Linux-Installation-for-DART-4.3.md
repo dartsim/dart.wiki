@@ -42,50 +42,61 @@ If you want to use dart as a dependent library for your development, then instal
 
 # Install DART from source
 
-#### Prerequisites
-
-Make sure you have removed the DART packages before installing from source:
-```
-sudo apt-get remove libdart*
-```
-
 #### Install Required Dependencies
+
+Make sure you have removed the DART packages:
+  ```
+  sudo apt-get remove libdart*
+  ```
 
 Install prerequisites. A clean Ubuntu system will need:
 
-***trusty***
-```
-# dart-core
-sudo apt-get install build-essential cmake pkg-config git libassimp-dev libccd-dev libfcl-dev libxi-dev libxmu-dev freeglut3-dev
-# dart
-sudo apt-get install libflann-dev libboost-all-dev libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev
-```
-***utopic***
-```
-# dart-core
-sudo apt-get install build-essential cmake pkg-config git libassimp-dev libccd-dev libfcl-dev libxi-dev libxmu-dev freeglut3-dev
-# dart
-sudo apt-get install libflann-dev libboost-all-dev libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev
-```
+  * trusty
+
+    * dart-core
+    ```
+    sudo apt-get install build-essential cmake pkg-config git
+    sudo apt-get install libassimp-dev libccd-dev libfcl-dev libxi-dev libxmu-dev freeglut3-dev
+    ```
+
+    * dart
+    ```
+    sudo apt-get install libflann-dev libboost-all-dev 
+    sudo apt-get install libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev
+    ```
+
+  * utopic
+
+    * dart-core
+    ```
+    sudo apt-get install build-essential cmake pkg-config git
+    sudo apt-get install libassimp-dev libccd-dev libfcl-dev libxi-dev libxmu-dev freeglut3-dev
+    ```
+
+    * dart
+    ```
+    sudo apt-get install libflann-dev libboost-all-dev 
+    sudo apt-get install libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev
+    ```
 
 #### Optional Dependencies
 
-###### Bullet Collision Detector Support
+* Bullet Collision Detector Support
 
-To use bullet's collision detection routine, bullet is needed.
-```
-sudo apt-get install libbullet-dev
-```
+  To use bullet's collision detection routine, bullet is needed.
+  ```
+  sudo apt-get install libbullet-dev
+  ```
 
-###### NLopt Optimization Support
-```
-sudo apt-get install libnlopt-dev
-```
+* NLopt Optimization Support
+  ```
+  sudo apt-get install libnlopt-dev
+  ```
 
-###### IPopt Optimization Support
-```
-sudo apt-get install coinor-libipopt-dev
-```
+* IPopt Optimization Support
+  ```
+  sudo apt-get install coinor-libipopt-dev
+  ```
 
 #### Build and Install DART
 
@@ -108,7 +119,7 @@ sudo apt-get install coinor-libipopt-dev
     ```
     Note: If you want build dart-core only, then:
     ```
-    cmake .. -DBUILD_CORE_ONLY=On
+    cmake .. -DBUILD_CORE_ONLY=ON
     make -j4
     ```
 
@@ -123,12 +134,14 @@ sudo apt-get install coinor-libipopt-dev
 
 #### Extras
 
-###### Build flags on Linux
+* Build flags on Linux
 
-Use the following flags to control how `cmake` builds the source:
+  Use the following flags to control how `cmake` builds the source:
+  ```
+  Debug Release RelWithDebInfo Profile
+  ```
 
-    Debug Release RelWithDebInfo Profile
-
-For instance, to profile using `gprof` build with
-
-    cmake -DCMAKE_BUILD_TYPE=Profile .
+  For instance, to profile using `gprof` build with
+  ```
+  cmake -DCMAKE_BUILD_TYPE=Profile .
+  ```
