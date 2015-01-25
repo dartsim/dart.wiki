@@ -83,7 +83,7 @@ Install prerequisites. A clean Ubuntu system will need:
     sudo apt-get install liburdfdom-dev liburdfdom-headers-dev
     ```
 
-#### Optional Dependencies
+#### Install Optional Dependencies
 
 * Bullet Collision Detector Support
 
