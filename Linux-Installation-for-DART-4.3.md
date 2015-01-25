@@ -106,7 +106,9 @@ Install prerequisites. A clean Ubuntu system will need:
 
 1. Clone the repository into a directory in your home folder:
     ```
-    git clone git://github.com/dartsim/dart.git -b tags/v4.3.3
+    git clone git://github.com/dartsim/dart.git
+    cd dart
+    git checkout tags/v4.3.3
     ```
 
 2. Change directory to the DART repository and create a build directory:
