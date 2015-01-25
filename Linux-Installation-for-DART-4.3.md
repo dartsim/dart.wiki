@@ -10,33 +10,33 @@ We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **14.10 (utopic)** sy
 
 If you want to use dart as a dependent library for your development, then installing dart using Ubuntu packages is the most convenient way. DART 4.3 debian packages are provided for 14.04 LTS (trusty) and 14.10 (utopic).
 
-1. Adding Personal Package Archives (PPA's) for DART and dependencies
+#### Adding Personal Package Archives (PPA's) for DART and dependencies
 
-  * trusty
-  ```
-  sudo apt-add-repository ppa:libccd-debs
-  sudo apt-add-repository ppa:fcl-debs
-  sudo apt-add-repository ppa:dartsim
-  sudo apt-get update
-  ```
+* trusty
+```
+sudo apt-add-repository ppa:libccd-debs
+sudo apt-add-repository ppa:fcl-debs
+sudo apt-add-repository ppa:dartsim
+sudo apt-get update
+```
 
-  * utopic
-  ```
-  sudo apt-add-repository ppa:dartsim
-  sudo apt-get update
-  ```
+* utopic
+```
+sudo apt-add-repository ppa:dartsim
+sudo apt-get update
+```
 
-2. Install DART
+#### Install DART
 
-  * dart-core only
-  ```
-  sudo apt-get install libdart-core4-dev
-  ```
+* dart-core only
+```
+sudo apt-get install libdart-core4-dev
+```
 
-  * dart
-  ```
-  sudo apt-get install libdart4-dev
-  ```
+* dart
+```
+sudo apt-get install libdart4-dev
+```
 
 
 
