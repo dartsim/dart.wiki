@@ -74,6 +74,7 @@ brew install dartsim
 
 # Install DART from source using Homebrew
 
+First, install Homebrew by following [the previous instruction](https://github.com/dartsim/dart/wiki/Mac%20Installation%20for%20DART%204.3#install-homebrew).
 ### Install Required Dependencies
 
 * dart-core
