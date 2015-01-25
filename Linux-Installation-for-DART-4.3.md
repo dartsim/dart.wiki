@@ -1,8 +1,12 @@
-## Supported Platforms
+# Build Environments
+
+#### Supported Platforms
 
 We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **14.10 (utopic)** systems.
 
-## Install DART using Ubuntu packages
+
+
+# Install DART using Ubuntu packages
 
 #### Adding Personal Package Archives (PPA's) for DART and dependencies
 
@@ -33,7 +37,9 @@ sudo apt-get install libdart-core4-dev
 sudo apt-get install libdart4-dev
 ```
 
-## Install DART from source
+
+
+# Install DART from source
 
 #### Prerequisites
 
@@ -114,9 +120,9 @@ sudo apt-get install coinor-libipopt-dev
     sudo make uninstall
     ```
 
-## Extras
+#### Extras
 
-#### Build flags on Linux
+###### Build flags on Linux
 
 Use the following flags to control how `cmake` builds the source:
 
