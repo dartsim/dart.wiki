@@ -126,31 +126,29 @@ Install prerequisites. A clean Ubuntu system will need:
     cmake ..
     make -j4
     ```
-    Note: If you want build dart-core only, then:
-    ```
-    cmake .. -DBUILD_CORE_ONLY=ON
-    make -j4
-    ```
+
+    * Build Options
+
+      * DART core
+        If you want to build `dart-core` only then use the following flags:
+        ```
+        cmake .. -DBUILD_CORE_ONLY=ON
+        ```
+
+      * Build Type
+        You can specify the build type [ Debug | Release | RelWithDebInfo | Profile ] as:
+        ```
+        cmake .. -DCMAKE_BUILD_TYPE=Debug
+        ```
+        The default build type is `Release`.
 
 1. Install DART:
+    
     ````
     sudo make install
     ```
-    Note: If you want to uninstall DART, then:
+    
+    If you want to uninstall DART, then:
     ```
     sudo make uninstall
     ```
-
-#### Extras
-
-* Build flags on Linux
-
-  Use the following flags to control how `cmake` builds the source:
-  ```
-  Debug Release RelWithDebInfo Profile
-  ```
-
-  For instance, to profile using `gprof` build with
-  ```
-  cmake -DCMAKE_BUILD_TYPE=Profile .
-  ```
