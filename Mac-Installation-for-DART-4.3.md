@@ -12,23 +12,28 @@ Xcode is Apple's full-fledged development environment for Mac/iPhone/iPad apps, 
 
 # Install DART using Homebrew
 
-#### Installing [Homebrew](http://brew.sh/)
+If you want to use dart as a dependent library of your development, then installing dart using [Homebrew](http://brew.sh/) is the most convenient way.
 
-The install should look something like:
+First, install Homebrew. You can find the install command in [Homebrew's website](http://brew.sh/). It should look something like:
 
     ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"
 
-Note: **If you installed from the prior golems/dartsim,** uninstall dartsim and the tap:
+**If you installed dart from the prior golems/dartsim,** uninstall dartsim and the tap:
 
     brew uninstall dart
     brew untap golems/dart
     brew cleanup
 
+and recommended making sure that Homebrew is healthy before you go to next steps with:
+
+    brew update
+    brew doctor
+
 Add the [dartsim/homebrew-dart repo](https://github.com/dartsim/homebrew-dart) as a tap so the formulae will be found
 
     brew tap dartsim/dart
 
-Also add homebrew's science tap for the [FLANN formula](https://github.com/Homebrew/homebrew-science/blob/master/flann.rb)
+Also add homebrew's science tap for [libccd formula](https://github.com/Homebrew/homebrew-science/blob/master/libccd.rb) and [flann formula](https://github.com/Homebrew/homebrew-science/blob/master/flann.rb)
 
     brew tap homebrew/science
 
@@ -36,9 +41,13 @@ Now you can install dart!
 
     brew install dartsim
 
-Or if you you want the latest from the master branch
+Or if you want the latest from the master branch
 
-    brew install --HEAD dartsim
+    brew install dartsim --HEAD
+
+Or if you want dart-core only
+
+    brew install dartsim --core-only
 
 
 
