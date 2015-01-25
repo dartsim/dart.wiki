@@ -56,13 +56,15 @@ Install prerequisites. A clean Ubuntu system will need:
     * dart-core
     ```
     sudo apt-get install build-essential cmake pkg-config git
-    sudo apt-get install libassimp-dev libccd-dev libfcl-dev libxi-dev libxmu-dev freeglut3-dev
+    sudo apt-get install libassimp-dev libccd-dev libfcl-dev
+    sudo apt-get install libxi-dev libxmu-dev freeglut3-dev
     ```
 
     * dart
     ```
     sudo apt-get install libflann-dev libboost-all-dev 
-    sudo apt-get install libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev
+    sudo apt-get install libtinyxml-dev libtinyxml2-dev
+    sudo apt-get install liburdfdom-dev liburdfdom-headers-dev
     ```
 
   * utopic
@@ -70,13 +72,15 @@ Install prerequisites. A clean Ubuntu system will need:
     * dart-core
     ```
     sudo apt-get install build-essential cmake pkg-config git
-    sudo apt-get install libassimp-dev libccd-dev libfcl-dev libxi-dev libxmu-dev freeglut3-dev
+    sudo apt-get install libassimp-dev libccd-dev libfcl-dev
+    sudo apt-get install libxi-dev libxmu-dev freeglut3-dev
     ```
 
     * dart
     ```
     sudo apt-get install libflann-dev libboost-all-dev 
-    sudo apt-get install libtinyxml-dev libtinyxml2-dev liburdfdom-dev liburdfdom-headers-dev
+    sudo apt-get install libtinyxml-dev libtinyxml2-dev
+    sudo apt-get install liburdfdom-dev liburdfdom-headers-dev
     ```
 
 #### Optional Dependencies
