@@ -145,15 +145,26 @@ After this you should be able to clone the DART repository and compile it.
     cmake ..
     make -j4
     ```
+
     * Build Options
 
+      * Build system 
+
+        If you want to use Xcode to build DART, use cmake's generator option:
+        ```
+        cmake .. -G Xcode
+        ```  
+        You can find the list of generators you can use with `cmake --help`.
+
       * DART core
+
         If you want to build `dart-core` only then use the following flags:
         ```
         cmake .. -DBUILD_CORE_ONLY=ON
         ```
 
       * Build Type
+
         You can specify the build type [ Debug | Release | RelWithDebInfo | Profile ] as:
         ```
         cmake .. -DCMAKE_BUILD_TYPE=Debug
