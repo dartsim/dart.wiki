@@ -79,17 +79,15 @@ First, install Homebrew by following [the previous instruction](https://github.c
 
 * dart-core
   ````
-  brew install git
-  brew install cmake
   brew install eigen
   brew install assimp
-  brew install boost
   brew install homebrew/science/libccd
   brew install dartsim/dart/fcl
   ````
 
 * dart
   ```
+  brew install boost
   brew install homebrew/science/flann
   brew install tinyxml
   brew install tinyxml2
