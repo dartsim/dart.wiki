@@ -53,23 +53,7 @@ Make sure you have removed the DART packages:
 
 Install prerequisites. A clean Ubuntu system will need:
 
-  * trusty
-
-    * dart-core
-    ```
-    sudo apt-get install build-essential cmake pkg-config git
-    sudo apt-get install libassimp-dev libccd-dev libfcl-dev
-    sudo apt-get install libxi-dev libxmu-dev freeglut3-dev
-    ```
-
-    * dart
-    ```
-    sudo apt-get install libflann-dev libboost-all-dev 
-    sudo apt-get install libtinyxml-dev libtinyxml2-dev
-    sudo apt-get install liburdfdom-dev liburdfdom-headers-dev
-    ```
-
-  * utopic
+  * trusty, utopic
 
     * dart-core
     ```
