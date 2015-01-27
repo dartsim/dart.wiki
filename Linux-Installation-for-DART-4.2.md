@@ -14,15 +14,7 @@ If you want to use dart as a dependent library for your development, then instal
 
 DART 4.3 debian packages are provided for 12.04 LTS (precise), 14.04 LTS (trusty) and 14.10 (utopic).
 
-* precise
-```
-sudo apt-add-repository ppa:libccd-debs
-sudo apt-add-repository ppa:fcl-debs
-sudo apt-add-repository ppa:dartsim
-sudo apt-get update
-```
-
-* trusty
+* precise, trusty
 ```
 sudo apt-add-repository ppa:libccd-debs
 sudo apt-add-repository ppa:fcl-debs
