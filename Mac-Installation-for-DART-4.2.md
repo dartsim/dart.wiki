@@ -124,11 +124,11 @@ After this you should be able to clone the DART repository and compile it.
     git clone git://github.com/dartsim/dart.git
     ```
 
-1. Change directory to the DART repository and change branch to `tags/v4.2.1:
+1. Change directory to the DART repository and change branch to **`tags/v4.2.2`**:
 
     ```
     cd dart
-    git checkout tags/v4.2.1
+    git checkout tags/v4.2.2
     ```
 
 1. Create a build directory:
