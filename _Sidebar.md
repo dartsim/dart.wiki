@@ -1,7 +1,5 @@
 **[[Home]]**
 
-**[[News]]**
-
 **[[About]]**
 * [[Features]]
 * [[Licensing]]
