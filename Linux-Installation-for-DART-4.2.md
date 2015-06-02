@@ -58,7 +58,7 @@ Install prerequisites. A clean Ubuntu system will need:
     * dart-core
     ```
     sudo apt-get install build-essential cmake pkg-config git
-    sudo apt-get install libassimp-dev libccd-dev libfcl-dev
+    sudo apt-get install libeigen3-dev libassimp-dev libccd-dev libfcl-dev
     sudo apt-get install libxi-dev libxmu-dev freeglut3-dev
     ```
 
