@@ -4,7 +4,7 @@ Versions: [4.3](Linux Installation for DART 4.3) | [4.2](Linux Installation for 
 
 ## Mac
 
-Versions: [4.3](Mac Installation for DART 4.3) | [4.2](Mac Installation for DART 4.2) | [4.1](Mac Installation for DART 4.1) | [4.0](Mac Installation for DART 4.0) | [3.0](Mac Installation for DART 3.0)
+Versions: [5](Mac Installation for DART 5) | [4.3](Mac Installation for DART 4.3) | [4.2](Mac Installation for DART 4.2) | [4.1](Mac Installation for DART 4.1) | [4.0](Mac Installation for DART 4.0) | [3.0](Mac Installation for DART 3.0)
 
 ## Windows
 
