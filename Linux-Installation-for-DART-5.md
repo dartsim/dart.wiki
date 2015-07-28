@@ -12,7 +12,7 @@ If you want to use dart as a dependent library for your development, then instal
 
 ### Adding Personal Package Archives (PPA's) for DART and dependencies
 
-DART 5 debian packages are provided for 14.04 LTS (trusty), 14.10 (utopic), and 15.04 (vivid).
+DART 5 debian packages are provided for 14.04 LTS (trusty), 14.10 (utopic), and 15.04 (vivid). Note that [the service of utopic was ended by July 23, 2015](https://wiki.ubuntu.com/Releases) so we cannot provide debian packages of DART that is released after that for utopic.
 
 * trusty
 ```
