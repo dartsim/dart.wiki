@@ -3,3 +3,6 @@
 3. debuild -jX -S
 4. This will generate a .dsc package located in X/..
 5. dput ppa:dartsim/ppa <source.changes>
+
+External links:
+[Tutorial](https://wiki.debian.org/IntroDebianPackaging)
