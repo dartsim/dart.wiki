@@ -7,7 +7,7 @@ DART (Dynamic Animation and Robotics Toolkit) is a collaborative, cross-platform
 * [[Features]]
 * [[Licensing]]
 * [[History]]
-* [[Changelog]]
+* [Changelog](https://github.com/dartsim/dart/blob/master/Changelog.md)
 * [Roadmap and Release Schedule](https://github.com/dartsim/dart/milestones)
 * [Contributors](https://github.com/dartsim/dart/graphs/contributors)
 
