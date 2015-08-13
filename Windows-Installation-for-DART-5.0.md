@@ -4,20 +4,13 @@
 
 ### Prerequisites 
 
-##### Boost
+The installer provided below installs prerequisites for DART and sets the PATH environment variable.
 
-Download Boost (>= 1.55) headers and binaries (32 bit) from http://sourceforge.net/projects/boost/files/boost-binaries/. 
-
-* Visual Studio 2013: [boost_1_58_0-msvc-12.0-32.exe](http://sourceforge.net/projects/boost/files/boost-binaries/1.58.0/boost_1_58_0-msvc-12.0-32.exe/download)
-
-##### Other Prerequisites
-
-The installer provided below installs prerequisites for DART and sets the PATH environment variable for boost.
-
-http://www.prism.gatech.edu/~tkunz3/DART-Prerequisites.msi
+[DART 5.0-prerequisites-msvc12-md-32bit.msi](https://github.com/dartsim/dart-prerequisites-windows/blob/v5.0.0/DART%205.0-prerequisites-msvc12-md-32bit.msi)
 
 The prerequisites installed by this installer are:
 - Assimp
+- Boost 1.58 (components: regex, systems)
 - libccd
 - Eigen
 - FCL
@@ -30,7 +23,7 @@ The prerequisites installed by this installer are:
 - urdfdom_headers
 - console_bridge
 
-We recommend not changing the default install location.
+We recommend not changing the default install location (C:/Golems/).
 
 ##### CMake
 
