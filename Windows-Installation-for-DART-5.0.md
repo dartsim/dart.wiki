@@ -17,7 +17,6 @@ The prerequisites installed by this installer are:
 - FCL
 - FLANN
 - GLUT
-- googletest
 - tinyxml
 - tinyxml2
 - urdfdom
