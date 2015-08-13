@@ -7,7 +7,7 @@
 The installer provided below installs prerequisites for DART and sets the PATH environment variable.
 
 [DART 5.0-prerequisites-msvc12-md-32bit.msi]
-(https://github.com/dartsim/dart-prerequisites-windows/blob/bb40650b702b05b5b7ce62711fbdedf727a6ea17/DART%205.0-prerequisites-msvc12-md-32bit.msi?raw=true)
+(https://github.com/dartsim/dart-prerequisites-windows/raw/bfb42e9e8271bc99f8b070715bd407cb5988c322/DART%205.0-prerequisites-msvc12-md-32bit.msi)
 
 The prerequisites installed by this installer are:
 - Assimp
