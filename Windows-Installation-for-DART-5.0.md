@@ -6,11 +6,9 @@
 
 ##### Boost
 
-Download Boost 1.55 (or higher) headers and binaries (32 bit) from http://sourceforge.net/projects/boost/files/boost-binaries/1.55.0-build2/. Select proper files for your Visual Studio version.
+Download Boost (>= 1.55) headers and binaries (32 bit) from http://sourceforge.net/projects/boost/files/boost-binaries/. 
 
-* Visual Studio 2013: boost_1_58_0-msvc-12.0-32.exe
-
-
+* Visual Studio 2013: [boost_1_58_0-msvc-12.0-32.exe](http://sourceforge.net/projects/boost/files/boost-binaries/1.58.0/boost_1_58_0-msvc-12.0-32.exe/download)
 
 ##### Other Prerequisites
 
