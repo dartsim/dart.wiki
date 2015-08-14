@@ -12,7 +12,7 @@ Download Boost 1.55 (or higher) headers and binaries from http://sourceforge.net
 
 The installer provided below installs prerequisites for DART and sets the PATH environment variable for boost.
 
-~~* [DART prerequisites for Visual Studio 2013 (VS12) - Multi-threaded DLL (/MD)](http://www.prism.gatech.edu/~jlee3043/dart/DART%204.1.0-Prerequisites-VS12-x86-md.msi)~~
+* [DART prerequisites for Visual Studio 2013 (VS12) - Multi-threaded DLL (/MD)](https://github.com/dartsim/dart-prerequisites-windows/raw/bfb42e9e8271bc99f8b070715bd407cb5988c322/DART%205.0-prerequisites-msvc12-md-32bit.msi)
 
 Reboot is required to finish installing `DART prerequisites` for updating environment variables for boost.
 
