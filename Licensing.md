@@ -6,7 +6,7 @@ Directed by:
   - Prof. C. Karen Liu <karenliu@cc.gatech.edu>
   - Prof. Mike Stilman <mstilman@cc.gatech.edu>
 
-This file is provided under the following "BSD-style" License:
+This file is provided under the following **BSD-style** License:
 
 ```
 Redistribution and use in source and binary forms, with or without
