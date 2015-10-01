@@ -1,3 +1,5 @@
+NOTE: This page is outdated.
+
 ### Linux
 
 #### I get Boost errors in FCL while compiling Dart.
