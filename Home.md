@@ -13,7 +13,7 @@ DART (Dynamic Animation and Robotics Toolkit) is a collaborative, cross-platform
 
 **[[Documentation]]**
 * [[Installation]]
-* [Tutorials](http://dart.readthedocs.org/en/tutorials/)
+* [Tutorials](http://dart.readthedocs.org/en/release-5.1/)
 * [API Documentation](http://dartsim.github.io/dart/)
 * [SKEL format](https://github.com/dartsim/dart/wiki/skel-format)
 * [[Using DART in Gazebo]]
