@@ -1,3 +1,4 @@
+* 2015, DART 5.0 released
 * 2014, DART 4.0 with Gazebo 4.0 released
 * 2012, DART selected as an optional physics engine for Gazebo
 * 2012, DART 1.0 released
