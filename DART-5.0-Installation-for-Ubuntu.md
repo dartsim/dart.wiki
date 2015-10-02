@@ -62,7 +62,7 @@ Install prerequisites. A clean Ubuntu system will need:
     sudo apt-get install libxi-dev libxmu-dev freeglut3-dev
     ```
 
-    * dart
+    * dart (install first the prerequisites of `dart-core`)
     ```
     sudo apt-get install libflann-dev libboost-all-dev 
     sudo apt-get install libtinyxml-dev libtinyxml2-dev
