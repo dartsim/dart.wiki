@@ -22,7 +22,7 @@ sudo apt-add-repository ppa:dartsim
 sudo apt-get update
 ```
 
-* utopic and vivid
+* vivid
 ```
 sudo apt-add-repository ppa:dartsim
 sudo apt-get update
