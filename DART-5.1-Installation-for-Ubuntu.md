@@ -88,6 +88,11 @@ Install prerequisites. A clean Ubuntu system will need:
   sudo apt-get install coinor-libipopt-dev
   ```
 
+* osgDart Support
+  ```
+  sudo apt-get install libopenscenegraph-dev
+  ```
+
 ### Build and Install DART
 
 1. Clone the repository into a directory in your home folder:
