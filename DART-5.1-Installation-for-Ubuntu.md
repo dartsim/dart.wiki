@@ -2,7 +2,7 @@
 
 ### Supported Platforms
 
-We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)** and **15.04 (vivid)** systems.
+We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)**, **15.04 (vivid)**, and **15.10 (wily)** systems.
 
 
 
@@ -12,7 +12,7 @@ If you want to use dart as a dependent library for your development, then instal
 
 ### Adding Personal Package Archives (PPA's) for DART and dependencies
 
-DART 5 debian packages are provided for 14.04 LTS (trusty) and 15.04 (vivid).
+DART 5 Debian packages are provided for 14.04 LTS (trusty), 15.04 (vivid), and 15.10 (wily).
 
 * trusty
 ```
@@ -22,7 +22,7 @@ sudo apt-add-repository ppa:dartsim
 sudo apt-get update
 ```
 
-* vivid
+* vivid and wily
 ```
 sudo apt-add-repository ppa:dartsim
 sudo apt-get update
@@ -53,7 +53,7 @@ Make sure you have removed the DART packages:
 
 Install prerequisites. A clean Ubuntu system will need:
 
-  * trusty, utopic, and vivid
+  * trusty, vivid, and wily
 
     * dart-core
     ```
