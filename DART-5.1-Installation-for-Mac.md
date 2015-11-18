@@ -2,7 +2,7 @@
 
 ### Supported Platforms
 
-DART has been tested to run on OS X Mavericks (10.9), Yosemite‎ (10.10), and El Capitan (10.11) with [clang](http://clang.llvm.org/).
+DART 5.1 has been tested to run on OS X Mavericks (10.9), Yosemite‎ (10.10), and El Capitan (10.11) with [clang](http://clang.llvm.org/).
 
 ### Getting headers/developer tools
 
