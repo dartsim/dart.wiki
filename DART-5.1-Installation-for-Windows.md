@@ -1,6 +1,6 @@
-### Supported Platforms
+### Supported Platforms and Compilers
 
-1. Windows 7 32/64 bit, Visual Studio 2013 32 bit
+Windows 7/10 32/64-bit, Visual Studio 2013 32/64-bit. Please make sure that your Visual Studio is up to date.
 
 ### Prerequisites 
 
@@ -33,7 +33,7 @@ http://www.cmake.org/cmake/resources/software.html
 
 ##### nlopt (optional)
 
-Download precompiled 32-bit or 64-bit Windows DLL files from http://ab-initio.mit.edu/wiki/index.php/NLopt_on_Windows and extract the zip file to certain directory e.g., C:/dart-prerequisites/. When you configure cmake, set NLOPT_INCLUDE_DIRS and NLOPT_LIBRARY_DIRS to the directory.
+Download precompiled 32-bit or 64-bit Windows DLL files from http://ab-initio.mit.edu/wiki/index.php/NLopt_on_Windows and extract the zip file to a particular directory, e.g., C:/dart-prerequisites/. When you configure cmake, set NLOPT_INCLUDE_DIRS and NLOPT_LIBRARY_DIRS to the directory.
 
 ##### TortoiseGit or SmartGit (optional)
 
@@ -61,7 +61,7 @@ Run CMake (cmake-gui). Select the directory where you downloaded DART. Name a di
 
 Click "Configure" and choose your development environment (Visual Studio 12).
 
-If you did not install the DART prerequisites in the default install location, you need to change CMAKE_INSTALL_PREFIX to your install location, and click "Configure" again.
+If you did not install the DART prerequisites in the default install location, you need to change CMAKE_INSTALL_PREFIX to your install location and click "Configure" again.
 
 Click "Generate"
 
