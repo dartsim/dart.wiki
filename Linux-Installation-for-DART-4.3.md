@@ -96,11 +96,11 @@ Install prerequisites. A clean Ubuntu system will need:
     git clone git://github.com/dartsim/dart.git
     ```
 
-1. Change directory to the DART repository and change branch to `tags/v4.3.4:
+1. Change directory to the DART repository and change branch to `tags/v4.3.5:
 
     ```
     cd dart
-    git checkout tags/v4.3.4
+    git checkout tags/v4.3.5
     ```
 
 1. Create a build directory:
