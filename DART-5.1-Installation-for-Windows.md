@@ -27,7 +27,7 @@ We recommend not changing the default install location (C:/Golems/).
 
 ##### CMake
 
-You will also need CMake to create the build environment for your system. Download the latest binaries for CMake for your system here:
+You will also need CMake to create the build environment for your system. Download CMake 3.1.3 or later for your system here:
 
 http://www.cmake.org/cmake/resources/software.html
 
