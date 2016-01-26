@@ -6,8 +6,13 @@ Windows 7/10 32/64-bit, Visual Studio 2013 32/64-bit. Please make sure that your
 
 The installer provided below installs prerequisites for DART and sets the PATH environment variable.
 
-[DART 5.0-prerequisites-msvc12-md-32bit.msi]
+**Visual Studio 2013**
+* [DART 5.0-prerequisites-msvc12-md-32bit.msi]
 (https://github.com/dartsim/dart-prerequisites-windows/raw/3e34167fd29fcc870ebed50bf318f3f31f491e6a/DART%205.0-prerequisites-msvc12-md-32bit.msi)
+
+**Visual Studio 2015**
+* [DART-dependencies-msvc14-md-32bit.msi]
+(https://github.com/dartsim/dart-prerequisites-windows-installers/raw/master/02/DART-dependencies-msvc14-md-32bit.msi)
 
 The prerequisites installed by this installer are:
 - Assimp
