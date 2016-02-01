@@ -42,13 +42,14 @@ SKEL file format is an XML format that describes characters, robots, and environ
      |   +- <collision_shape>
      |       +- <transformation>
      |       +- <geometry>
-     |           +- <box>
-     |           |   +- <size>
-     |           +- <ellipsoid>
-     |           |   +- <size>
-     |           +- <cylinder>
-     |               +- <radius>
-     |               +- <length>
+     |       |   +- <box>
+     |       |   |   +- <size>
+     |       |   +- <ellipsoid>
+     |       |   |   +- <size>
+     |       |   +- <cylinder>
+     |       |       +- <radius>
+     |       |       +- <length>
+     |       +- <collision>
      +- <joint>
          +- <parent>
          +- <child>
@@ -259,6 +260,11 @@ SKEL file format is an XML format that describes characters, robots, and environ
                                 Required: 0
                                 Type: double
                                 Default: 1
+                    <collision>
+                        Description: Collision mode. This shape will collide with other collision shape nodes if true. This value can be on/off anytime.
+                        Required: 0
+                        Type: bool
+                        Default: 1 (true)
                 <collision_shape>
                     Description: none
                     Required: +1
