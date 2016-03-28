@@ -20,4 +20,4 @@
 * [[Use Cases]]
 
 **External Links**
-* [PyDart: Python binding for DART](https://github.com/sehoon
+* [PyDart: Python binding for DART](https://github.com/sehoonha/pydart)
