@@ -24,3 +24,11 @@ DART (Dynamic Animation and Robotics Toolkit) is a collaborative, cross-platform
 
 **External Links**
 * [PyDart: Python binding for DART](https://github.com/sehoonha/pydart)
+
+#### Project Statistics
+
+| Measurement            | v2.6 | v3.0 | v4.3 | v5.1 |
+| ---------------------- | ---- | ---- | ---- | ---- |
+| Lines of code          |  26k |  24k |  39k |  58k |
+| Lines of comments      |  10k |  10k |  18k |  26k |
+| Test function coverage |   -  |   -  |   -  |   -  |
