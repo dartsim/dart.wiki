@@ -5,7 +5,7 @@
 * [[Licensing]]
 * [[History]]
 * [Changelog](https://github.com/dartsim/dart/blob/master/Changelog.md)
-* [Release Schedule](https://github.com/dartsim/dart/milestones)
+* [Roadmap and Release Schedule](https://github.com/dartsim/dart/milestones)
 * [Contributors](https://github.com/dartsim/dart/graphs/contributors)
 
 **[[Documentation]]**
@@ -20,4 +20,4 @@
 * [[Use Cases]]
 
 **External Links**
-* [PyDart](https://github.com/sehoonha/pydart)
+* [PyDart: Python binding for DART](https://github.com/sehoon
