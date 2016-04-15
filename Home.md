@@ -18,6 +18,9 @@
 
 **[[Documentation]]**
 * [[Installation]]
+  * Ubuntu: [5.1](DART 5.1 Installation for Ubuntu) | [4.3](Linux Installation for DART 4.3) | [3.0](Linux Installation for DART 3.0)
+  * Mac: [5.1](DART 5.1 Installation for Mac) | [4.3](Mac Installation for DART 4.3) | [3.0](Mac Installation for DART 3.0)
+  * Windows: [5.1](DART 5.1 Installation for Windows) | [4.3](Windows Installation for DART 4.3) | [3.0](Windows Installation for DART 3.0)
 * [Tutorials](http://dart.readthedocs.org/en/release-5.1/)
 * [API Documentation](http://dartsim.github.io/dart/)
 * [SKEL format](https://github.com/dartsim/dart/wiki/skel-format)
