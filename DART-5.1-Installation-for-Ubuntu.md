@@ -22,7 +22,7 @@ sudo apt-add-repository ppa:dartsim
 sudo apt-get update
 ```
 
-* vivid and wily
+* wily and xenial
 ```
 sudo apt-add-repository ppa:dartsim
 sudo apt-get update
