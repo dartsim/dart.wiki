@@ -2,7 +2,7 @@
 
 ### Supported Platforms
 
-We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)**, **15.04 (vivid)**, and **15.10 (wily)** systems.
+We support Ubuntu 32 and 64 bit **14.04 LTS (trusty)**, **15.10 (wily)**, and **16.04 (xenial)** systems.
 
 
 
