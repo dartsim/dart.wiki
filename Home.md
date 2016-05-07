@@ -7,6 +7,9 @@
 
 [DART](http://dartsim.github.io/) (Dynamic Animation and Robotics Toolkit) is a collaborative, cross-platform, open source library created by the [Georgia Tech](http://www.gatech.edu/) [Graphics Lab](http://www.cc.gatech.edu/~karenliu/Home.html) and [Humanoid Robotics Lab](http://www.golems.org/). The library provides data structures and algorithms for kinematic and dynamic applications in robotics and computer animation.
 
+> **Wiki Search** 
+> Unfortunately, Github doesn't support search functionality for the wiki. Please check [this web browser extension](https://github.com/linyows/github-wiki-search) in order to enable the search.
+
 **[[About]]**
 * [[Features]]
 * [[Dependencies]]
