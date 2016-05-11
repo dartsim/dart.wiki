@@ -16,7 +16,7 @@
 * [[Licensing]]
 * [[History]]
 * [[Project Status]]
-* [Changelog](https://github.com/dartsim/dart/blob/master/Changelog.md)
+* [Changelog](https://github.com/dartsim/dart/blob/master/CHANGELOG.md)
 * [Roadmap and Release Schedule](https://github.com/dartsim/dart/milestones)
 * [Contributors](https://github.com/dartsim/dart/graphs/contributors)
 
