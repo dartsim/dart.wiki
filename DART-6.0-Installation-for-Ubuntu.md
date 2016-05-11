@@ -30,11 +30,22 @@ sudo apt-get update
 
 ### Install DART
 
+* Install the core library
 ```
-sudo apt-get install libdart5-dev
+sudo apt-get install libdart6-dev
 ```
 
+* Install optional components
 
+  e.g., installing planning component:
+```
+sudo apt-get install libdart6-planning-dev
+```
+
+* Install everything
+```
+sudo apt-get install libdart6-all-dev
+```
 
 # Install DART from source
 
