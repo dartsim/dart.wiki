@@ -94,34 +94,34 @@ sudo apt-get install libopenscenegraph-dev
 
 1. Clone the repository into a directory in your home folder:
 
-```
-git clone git://github.com/dartsim/dart.git
-```
+  ```
+  git clone git://github.com/dartsim/dart.git
+  ```
 
 1. Change directory to the DART repository and change branch to `release-6.0`:
 
-```
-cd dart
-git checkout release-6.0
-```
+  ```
+  cd dart
+  git checkout release-6.0
+  ```
 
 1. Create a build directory:
 
-```
-mkdir build
-cd build
-```
+  ```
+  mkdir build
+  cd build
+  ```
 
 1. Configure and build dart:
 
-```
-cmake ..
-make -j4
-```
+  ```
+  cmake ..
+  make -j4
+  ```
 
-* Build Options
+  * Build Options
 
-  * DART tests, tutorials, examples
+    * DART tests, tutorials, examples
 
     If you want to build the tests, tutorials, or examples:
     ```
@@ -140,11 +140,11 @@ make -j4
 
 1. Install DART:
     
-````
-sudo make install
-```
+  ````
+  sudo make install
+  ```
     
-If you want to uninstall DART, then:
-```
-sudo make uninstall
-```
+  If you want to uninstall DART, then:
+  ```
+  sudo make uninstall
+  ```
