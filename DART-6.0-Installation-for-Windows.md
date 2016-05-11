@@ -1,0 +1,1 @@
+:warning: Since Visual Studio doesn't support the complete C++11 features yet, DART is not able to be built on Windows. Please see [#599](https://github.com/dartsim/dart/issues/599) for the details.
