@@ -53,7 +53,7 @@ Make sure you have removed the DART packages:
 
 Install prerequisites. A clean Ubuntu system will need:
 
-  * trusty, vivid, and wily
+  * trusty, wily, and xenial
 
     * dart-core
     ```
