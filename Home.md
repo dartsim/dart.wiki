@@ -35,7 +35,7 @@
 * [[Use Cases]]
 
 **External Links**
-* [PyDart: Python binding for DART](https://github.com/sehoonha/pydart)
+* [PyDart2: Python binding for DART](https://github.com/sehoonha/pydart2)
 * [AIKIDO](https://github.com/personalrobotics/aikido) - a C++ library, complete with Python bindings, for solving robotic motion
 planning and decision making problems. This library is tightly integrated with
 [DART](http://dartsim.github.io/) for kinematic/dynamics calculations and [OMPL](http://ompl.kavrakilab.org/) for motion planning.
