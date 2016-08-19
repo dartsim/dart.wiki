@@ -2,7 +2,7 @@
 
 ### Supported Platforms
 
-DART 6.0 has been tested to run on OS X El Capitan (10.11) with [clang](http://clang.llvm.org/).
+DART 6.0 has been tested to run on OS X Mavericks (10.9) with [clang](http://clang.llvm.org/) (Apple LLVM version 6.0).
 
 ### Getting headers/developer tools
 
