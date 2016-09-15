@@ -101,11 +101,11 @@ Install prerequisites. A clean Ubuntu system will need:
     git clone git://github.com/dartsim/dart.git
     ```
 
-1. Change directory to the DART repository and change branch to `release-5.1`:
+1. Change directory to the DART repository and checkout the latest tag of DART 5, `v5.1.2`:
 
     ```
     cd dart
-    git checkout release-5.1
+    git checkout tags/v5.1.2
     ```
 
 1. Create a build directory:
